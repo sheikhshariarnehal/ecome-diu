@@ -1,0 +1,2547 @@
+{
+    "message": "products",
+    "data": {
+        "total": 43,
+        "products": [
+            {
+                "id": 12,
+                "slug": "quos-ducimus-molestias-delectus",
+                "is_digital": false,
+                "name": "Electric-Heater",
+                "short_description": "Eligendi aspernatur deleniti molestias est pariatur modi quas.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png",
+                "price": 111,
+                "discount_price": 111,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "1",
+                "total_sold": "8",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 17,
+                "slug": "totam-et-sit-alias",
+                "is_digital": false,
+                "name": "Winter-Coat",
+                "short_description": "Reprehenderit reiciendis exercitationem velit doloremque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png",
+                "price": 68.02,
+                "discount_price": 68.02,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "4",
+                "total_sold": "7",
+                "quantity": 100000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": "Gucci",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 28,
+                "slug": "dolorem-quas-dolor-commodi",
+                "is_digital": false,
+                "name": "Vitamin C Serum (These Skincare Products)",
+                "short_description": "Cum quos sint sed.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Vitamin C Serum (These Skincare Products).jpg",
+                "price": 45,
+                "discount_price": 45,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 3,
+                "total_reviews": "1",
+                "total_sold": "4",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 4,
+                        "name": "Yellow",
+                        "color_code": "#ffff00",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 34,
+                "slug": "velit-voluptatem-rem-aut",
+                "is_digital": false,
+                "name": "Coconut Oil Shower Gel (300 ml)",
+                "short_description": "At quo et perspiciatis ipsum facilis neque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg",
+                "price": 27,
+                "discount_price": 27,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 1.5,
+                "total_reviews": "2",
+                "total_sold": "8",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 42,
+                "slug": "ipsam-recusandae",
+                "is_digital": false,
+                "name": "Microwave",
+                "short_description": "Nulla nisi odit quisquam autem.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Microwave.png",
+                "price": 149,
+                "discount_price": 149,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 2,
+                "total_reviews": "1",
+                "total_sold": "5",
+                "quantity": 10000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 54,
+                "slug": "voluptatem-sequi-veritatis-ducimus",
+                "is_digital": false,
+                "name": "Blender",
+                "short_description": "Nobis non nulla adipisci accusantium.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Blender.png",
+                "price": 39,
+                "discount_price": 39,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 2,
+                "total_reviews": "2",
+                "total_sold": "2",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 3,
+                        "name": "Blue",
+                        "color_code": "#0000ff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 73,
+                "slug": "quos-vel-similique",
+                "is_digital": false,
+                "name": "223 Pcs Stem Learning Block Preschool Educational Toys",
+                "short_description": "Id maiores autem sed laudantium non et non.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/223 Pcs Stem Learning Block Preschool Educational Toys.jpg",
+                "price": 25,
+                "discount_price": 25,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 2.7,
+                "total_reviews": "3",
+                "total_sold": "2",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    }
+                ],
+                "colors": [],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 107,
+                "slug": "quia-et-eum",
+                "is_digital": false,
+                "name": "Full Face Flip Up Motorcycle Modular Helmet",
+                "short_description": "Ullam mollitia rerum autem ipsum quo quos neque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Helmet (1).jpg",
+                "price": 32.95,
+                "discount_price": 32.95,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "6",
+                "quantity": 1000000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 2,
+                        "name": "Green",
+                        "color_code": "#00ff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 3,
+                        "name": "Blue",
+                        "color_code": "#0000ff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": "Adidas",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 110,
+                "slug": "cumque-rem",
+                "is_digital": false,
+                "name": "Car Audio Player",
+                "short_description": "Consequatur earum dolorum in vitae unde.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Car audio-1.jpg",
+                "price": 74.75,
+                "discount_price": 74.75,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 1,
+                "total_reviews": "1",
+                "total_sold": "5",
+                "quantity": 10000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": "LG",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 127,
+                "slug": "qui-recusandae",
+                "is_digital": false,
+                "name": "Organifi Immunity - Organic Superfood",
+                "short_description": "Voluptatem quisquam esse voluptatibus iure iusto illo.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/health -1.jpg",
+                "price": 15.15,
+                "discount_price": 15.15,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 2.8,
+                "total_reviews": "4",
+                "total_sold": "6",
+                "quantity": 10000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 131,
+                "slug": "ut-sunt-qui-vel",
+                "is_digital": false,
+                "name": "First Aid Kit 185-Piece Emergency Essentials",
+                "short_description": "Nemo ut error praesentium quidem.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/medic-1.jpg",
+                "price": 40.99,
+                "discount_price": 40.99,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "1",
+                "total_sold": "4",
+                "quantity": 100000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 4,
+                        "name": "Yellow",
+                        "color_code": "#ffff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 133,
+                "slug": "beatae-magni",
+                "is_digital": false,
+                "name": "Gold Neckless Set (22 Karat)",
+                "short_description": "Sunt mollitia vel illum doloribus hic.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg",
+                "price": 83.03,
+                "discount_price": 83.03,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "1",
+                "total_sold": "3",
+                "quantity": 99999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 147,
+                "slug": "adobe-after-effects-2025",
+                "is_digital": true,
+                "name": "Adobe After Effects-2025",
+                "short_description": "Adobe After Effects 2025 \u2014 create stunning motion graphics, visual effects, and cinematic animations with professional precision",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/comic.png",
+                "price": 700,
+                "discount_price": 595,
+                "discount_percentage": 15,
+                "discount_type": 0,
+                "discount": 15,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": null,
+                "brand": "Adidas",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 149,
+                "slug": "early-bird-hamper-1-1",
+                "is_digital": false,
+                "name": "Early Bird Hamper #1",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 400.99,
+                "discount_price": 352.87,
+                "discount_percentage": 12,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 24,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 8,
+                    "name": "box"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 150,
+                "slug": "signature-gift-box-2-2",
+                "is_digital": false,
+                "name": "Signature Gift Box #2",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 228.99,
+                "discount_price": 217.54,
+                "discount_percentage": 5,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 72,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 3,
+                    "name": "g"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 151,
+                "slug": "signature-gift-box-3-3",
+                "is_digital": false,
+                "name": "Signature Gift Box #3",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 393.99,
+                "discount_price": 354.59,
+                "discount_percentage": 10,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 47,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 9,
+                    "name": "bottle"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 45,
+                "slug": "facere-vero",
+                "is_digital": false,
+                "name": "Washing-machine",
+                "short_description": "Voluptas cumque sunt quo ratione assumenda consectetur.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Washing-machine.png",
+                "price": 199,
+                "discount_price": 199,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 3.7,
+                "total_reviews": "3",
+                "total_sold": "5",
+                "quantity": 9999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 12,
+                        "name": "Brown",
+                        "color_code": "#a52a2a",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 48,
+                "slug": "maxime-laborum-inventore",
+                "is_digital": false,
+                "name": "Mini Charging Table Fan",
+                "short_description": "Eius minima ex ducimus laudantium provident voluptas et.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Fan.png",
+                "price": 39,
+                "discount_price": 39,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "2",
+                "total_sold": "3",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 2,
+                        "name": "Green",
+                        "color_code": "#00ff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 8,
+                    "name": "box"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 89,
+                "slug": "aut-vel",
+                "is_digital": false,
+                "name": "Roller-Blades",
+                "short_description": "Deserunt et vel corporis aliquam ut nihil.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Roller-blades.png",
+                "price": 49,
+                "discount_price": 49,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 3,
+                "total_reviews": "3",
+                "total_sold": "8",
+                "quantity": 99999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 3,
+                        "name": "Blue",
+                        "color_code": "#0000ff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 9,
+                    "name": "bottle"
+                },
+                "brand": "Gucci",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 134,
+                "slug": "quaerat-vel",
+                "is_digital": false,
+                "name": "Regal Eternity Moissanite Diamond Ring",
+                "short_description": "Pariatur corrupti laboriosam est aliquam.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Regal Eternity Moissanite Diamond Ring.jpg",
+                "price": 99,
+                "discount_price": 99,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "4",
+                "quantity": 999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 152,
+                "slug": "farm-fresh-crate-4-4",
+                "is_digital": false,
+                "name": "Farm Fresh Crate #4",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 144.99,
+                "discount_price": 0,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 48,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 9,
+                    "name": "bottle"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 153,
+                "slug": "limited-edition-combo-5-5",
+                "is_digital": false,
+                "name": "Limited Edition Combo #5",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 341.99,
+                "discount_price": 318.05,
+                "discount_percentage": 7,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 48,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 8,
+                    "name": "box"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 154,
+                "slug": "premium-reserve-bundle-6-6",
+                "is_digital": false,
+                "name": "Premium Reserve Bundle #6",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 351.99,
+                "discount_price": 0,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 36,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 2,
+                    "name": "kg"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 97,
+                "slug": "qui-qui-sapiente-est",
+                "is_digital": false,
+                "name": "Iron",
+                "short_description": "Rerum repellat officia voluptates nostrum accusamus sint quibusdam.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/3/Iron.png",
+                "price": 29.53,
+                "discount_price": 29.53,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 1,
+                "total_reviews": "1",
+                "total_sold": "2",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 2,
+                    "name": "kg"
+                },
+                "brand": "Canon",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 3,
+                    "name": "Shop Verse",
+                    "address": "26467 Raven LakeCornellstad, CT 22189",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 155,
+                "slug": "exclusive-launch-item-7-7",
+                "is_digital": false,
+                "name": "Exclusive Launch Item #7",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 482.99,
+                "discount_price": 0,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 60,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 3,
+                    "name": "g"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 3,
+                    "name": "Shop Verse",
+                    "address": "26467 Raven LakeCornellstad, CT 22189",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 156,
+                "slug": "farm-fresh-crate-8-8",
+                "is_digital": false,
+                "name": "Farm Fresh Crate #8",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 326.99,
+                "discount_price": 261.59,
+                "discount_percentage": 20,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 115,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 3,
+                    "name": "Shop Verse",
+                    "address": "26467 Raven LakeCornellstad, CT 22189",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 157,
+                "slug": "signature-gift-box-9-9",
+                "is_digital": false,
+                "name": "Signature Gift Box #9",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 298.99,
+                "discount_price": 248.16,
+                "discount_percentage": 17,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 88,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 3,
+                    "name": "Shop Verse",
+                    "address": "26467 Raven LakeCornellstad, CT 22189",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 143,
+                "slug": "et-nulla-sequi",
+                "is_digital": false,
+                "name": "Regal Eternity Moissanite Gold Ring",
+                "short_description": "Perspiciatis nisi laudantium assumenda et doloremque dolor.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/4/Regal Eternity Moissanite Diamond Ring.jpg",
+                "price": 69.34,
+                "discount_price": 69.34,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 1.7,
+                "total_reviews": "3",
+                "total_sold": "10",
+                "quantity": 1000000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 12,
+                        "name": "Brown",
+                        "color_code": "#a52a2a",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": "H&M",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 4,
+                    "name": "Auyora",
+                    "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                    "rating": 2.8,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 158,
+                "slug": "exclusive-launch-item-10-10",
+                "is_digital": false,
+                "name": "Exclusive Launch Item #10",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 441.99,
+                "discount_price": 384.53,
+                "discount_percentage": 13,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 56,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 4,
+                    "name": "Auyora",
+                    "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                    "rating": 2.8,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 159,
+                "slug": "farm-fresh-crate-11-11",
+                "is_digital": false,
+                "name": "Farm Fresh Crate #11",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 460.99,
+                "discount_price": 424.11,
+                "discount_percentage": 8,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 36,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 4,
+                    "name": "Auyora",
+                    "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                    "rating": 2.8,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 160,
+                "slug": "early-bird-hamper-12-12",
+                "is_digital": false,
+                "name": "Early Bird Hamper #12",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 437.99,
+                "discount_price": 385.43,
+                "discount_percentage": 12,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 113,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 4,
+                    "name": "Auyora",
+                    "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                    "rating": 2.8,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 137,
+                "slug": "nam-totam-modi-sint",
+                "is_digital": false,
+                "name": "Jewelry-Sets",
+                "short_description": "Deleniti libero quia qui ex eligendi aut culpa.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/5/Jewelry-Sets.png",
+                "price": 72.61,
+                "discount_price": 72.61,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 100000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 2,
+                    "name": "kg"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 5,
+                    "name": "NovaMart",
+                    "address": "82500 Tomasa GlensConnellyfort, AL 18497-0946",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 161,
+                "slug": "exclusive-launch-item-13-13",
+                "is_digital": false,
+                "name": "Exclusive Launch Item #13",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 214.99,
+                "discount_price": 0,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 103,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 3,
+                    "name": "g"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 5,
+                    "name": "NovaMart",
+                    "address": "82500 Tomasa GlensConnellyfort, AL 18497-0946",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 162,
+                "slug": "pre-order-special-basket-14-14",
+                "is_digital": false,
+                "name": "Pre-order Special Basket #14",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 389.99,
+                "discount_price": 370.49,
+                "discount_percentage": 5,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 25,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 5,
+                    "name": "NovaMart",
+                    "address": "82500 Tomasa GlensConnellyfort, AL 18497-0946",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 163,
+                "slug": "pre-order-special-basket-15-15",
+                "is_digital": false,
+                "name": "Pre-order Special Basket #15",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 412.99,
+                "discount_price": 379.95,
+                "discount_percentage": 8,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 110,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 5,
+                    "name": "NovaMart",
+                    "address": "82500 Tomasa GlensConnellyfort, AL 18497-0946",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                    "rating": 2.6,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 33,
+                "slug": "dolorem-officia-ut-est",
+                "is_digital": false,
+                "name": "Vitamin D Serum (These Skincare Products)",
+                "short_description": "Eius cum sint magni minima rerum et quo mollitia.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/6/Vitamin C Serum (These Skincare Products).jpg",
+                "price": 26.24,
+                "discount_price": 26.24,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "4",
+                "total_sold": "4",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 4,
+                        "name": "Yellow",
+                        "color_code": "#ffff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 7,
+                    "name": "dozen"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 6,
+                    "name": "Pickora",
+                    "address": "4276 Watsica OrchardMedhurstbury, NY 72328-8766",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                    "rating": 3.5,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 164,
+                "slug": "farm-fresh-crate-16-16",
+                "is_digital": false,
+                "name": "Farm Fresh Crate #16",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 183.99,
+                "discount_price": 150.87,
+                "discount_percentage": 18,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 55,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 2,
+                    "name": "kg"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": true,
+                "shop": {
+                    "id": 6,
+                    "name": "Pickora",
+                    "address": "4276 Watsica OrchardMedhurstbury, NY 72328-8766",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                    "rating": 3.5,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 165,
+                "slug": "farm-fresh-crate-17-17",
+                "is_digital": false,
+                "name": "Farm Fresh Crate #17",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 269.99,
+                "discount_price": 226.79,
+                "discount_percentage": 16,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 103,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 6,
+                    "name": "Pickora",
+                    "address": "4276 Watsica OrchardMedhurstbury, NY 72328-8766",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                    "rating": 3.5,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 166,
+                "slug": "early-bird-hamper-18-18",
+                "is_digital": false,
+                "name": "Early Bird Hamper #18",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 98.99,
+                "discount_price": 82.16,
+                "discount_percentage": 17,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 79,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 6,
+                    "name": "Pickora",
+                    "address": "4276 Watsica OrchardMedhurstbury, NY 72328-8766",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                    "rating": 3.5,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 148,
+                "slug": "macbook-air-m4-13",
+                "is_digital": false,
+                "name": "MacBook Air M4 (13\")",
+                "short_description": "Elegant dark finish with all-day battery life.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/14/electronics/Screenshot_34.png",
+                "price": 130000000,
+                "discount_price": 123500000,
+                "discount_percentage": 5,
+                "discount_type": 0,
+                "discount": 5,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": "https://webreadyecommerce.razinsoft.com/storage/files/14/electronics/Screenshot_34.png"
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": "Adidas",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 14,
+                    "name": "ABCDEFGH",
+                    "address": "shop@yopmail.com",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                    "rating": 5,
+                    "estimated_delivery_time": "2-3 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 185,
+                "slug": "deluxe-starter-pack-37-37",
+                "is_digital": false,
+                "name": "Deluxe Starter Pack #37",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 297.99,
+                "discount_price": 238.39,
+                "discount_percentage": 20,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 77,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 14,
+                    "name": "ABCDEFGH",
+                    "address": "shop@yopmail.com",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                    "rating": 5,
+                    "estimated_delivery_time": "2-3 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 186,
+                "slug": "premium-reserve-bundle-38-38",
+                "is_digital": false,
+                "name": "Premium Reserve Bundle #38",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 485.99,
+                "discount_price": 393.65,
+                "discount_percentage": 19,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 71,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 9,
+                    "name": "bottle"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 14,
+                    "name": "ABCDEFGH",
+                    "address": "shop@yopmail.com",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                    "rating": 5,
+                    "estimated_delivery_time": "2-3 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 187,
+                "slug": "deluxe-starter-pack-39-39",
+                "is_digital": false,
+                "name": "Deluxe Starter Pack #39",
+                "short_description": "Demo pre-order product.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "price": 452.99,
+                "discount_price": 0,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "0",
+                "quantity": 29,
+                "is_favorite": false,
+                "sizes": [],
+                "colors": [],
+                "unit": {
+                    "id": 2,
+                    "name": "kg"
+                },
+                "brand": null,
+                "is_preorder": true,
+                "is_prepay": false,
+                "shop": {
+                    "id": 14,
+                    "name": "ABCDEFGH",
+                    "address": "shop@yopmail.com",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                    "rating": 5,
+                    "estimated_delivery_time": "2-3 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            }
+        ],
+        "filters": {
+            "sizes": [
+                {
+                    "id": 1,
+                    "name": "S",
+                    "price": 0
+                },
+                {
+                    "id": 2,
+                    "name": "M",
+                    "price": 0
+                },
+                {
+                    "id": 3,
+                    "name": "L",
+                    "price": 0
+                },
+                {
+                    "id": 4,
+                    "name": "XL",
+                    "price": 0
+                },
+                {
+                    "id": 5,
+                    "name": "XXL",
+                    "price": 0
+                },
+                {
+                    "id": 6,
+                    "name": "XXXL",
+                    "price": 0
+                }
+            ],
+            "colors": [
+                {
+                    "id": 1,
+                    "name": "Red",
+                    "color_code": "#ff0000",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 2,
+                    "name": "Green",
+                    "color_code": "#00ff00",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 3,
+                    "name": "Blue",
+                    "color_code": "#0000ff",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 4,
+                    "name": "Yellow",
+                    "color_code": "#ffff00",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 5,
+                    "name": "Black",
+                    "color_code": "#000000",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 6,
+                    "name": "White",
+                    "color_code": "#ffffff",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 7,
+                    "name": "Orange",
+                    "color_code": "#ffa500",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 8,
+                    "name": "Multicolour",
+                    "color_code": "#ffffff",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 9,
+                    "name": "Grey",
+                    "color_code": "#808080",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 10,
+                    "name": "Pink",
+                    "color_code": "#ffc0cb",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 11,
+                    "name": "Purple",
+                    "color_code": "#800080",
+                    "price": 0,
+                    "img": ""
+                },
+                {
+                    "id": 12,
+                    "name": "Brown",
+                    "color_code": "#a52a2a",
+                    "price": 0,
+                    "img": ""
+                }
+            ],
+            "brands": [
+                {
+                    "id": 2,
+                    "slug": "adidas",
+                    "name": "Adidas",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/adds.jpg"
+                },
+                {
+                    "id": 3,
+                    "slug": "apple",
+                    "name": "Apple",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Apple__1_-removebg-preview.png"
+                },
+                {
+                    "id": 6,
+                    "slug": "hp",
+                    "name": "HP",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/HP.jpg"
+                },
+                {
+                    "id": 7,
+                    "slug": "dell",
+                    "name": "Dell",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Dell.jpg"
+                },
+                {
+                    "id": 8,
+                    "slug": "lenovo",
+                    "name": "Lenovo",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Lenovo.jpg"
+                },
+                {
+                    "id": 9,
+                    "slug": "canon",
+                    "name": "Canon",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Canon.jpg"
+                },
+                {
+                    "id": 10,
+                    "slug": "lg",
+                    "name": "LG",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/LG.jpg"
+                },
+                {
+                    "id": 13,
+                    "slug": "hm",
+                    "name": "H&M",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/H&M.jpg"
+                },
+                {
+                    "id": 15,
+                    "slug": "gucci",
+                    "name": "Gucci",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Gucci.jpg"
+                },
+                {
+                    "id": 17,
+                    "slug": "honda",
+                    "name": "Honda",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Honda.jpg"
+                },
+                {
+                    "id": 18,
+                    "slug": "bmw",
+                    "name": "BMW",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/BMW.jpg"
+                },
+                {
+                    "id": 19,
+                    "slug": "mercedes-benz",
+                    "name": "Mercedes-Benz",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brand/Mercedes-Benz.jpg"
+                }
+            ],
+            "min_price": 15,
+            "max_price": 130000000
+        }
+    }
+}

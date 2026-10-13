@@ -1,0 +1,881 @@
+[
+    {
+        "id": 1,
+        "slug": "electronics",
+        "name": "Electronics",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Electronics-Icon.png",
+        "banner": null,
+        "description": "Explore premium Electronics products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 1,
+                "slug": "mobile-phones",
+                "name": "Mobile Phones",
+                "short_description": "Browse Mobile Phones picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Mobile-Phones.png"
+            },
+            {
+                "id": 2,
+                "slug": "laptops",
+                "name": "Laptops",
+                "short_description": "Browse Laptops picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Laptops.png"
+            },
+            {
+                "id": 3,
+                "slug": "headphones",
+                "name": "Headphones",
+                "short_description": "Browse Headphones picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Headphones.png"
+            },
+            {
+                "id": 4,
+                "slug": "smart-watches",
+                "name": "Smart Watches",
+                "short_description": "Browse Smart Watches picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Smart-Watches.png"
+            },
+            {
+                "id": 5,
+                "slug": "cameras",
+                "name": "Cameras",
+                "short_description": "Browse Cameras picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Cameras.png"
+            },
+            {
+                "id": 6,
+                "slug": "accessories",
+                "name": "Accessories",
+                "short_description": "Browse Accessories picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Accessories.png"
+            },
+            {
+                "id": 7,
+                "slug": "tablets",
+                "name": "Tablets",
+                "short_description": "Browse Tablets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Tablets.png"
+            },
+            {
+                "id": 8,
+                "slug": "gaming-consoles",
+                "name": "Gaming Consoles",
+                "short_description": "Browse Gaming Consoles picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Gaming-Consoles.png"
+            },
+            {
+                "id": 9,
+                "slug": "televisions",
+                "name": "Televisions",
+                "short_description": "Browse Televisions picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Televisions.png"
+            },
+            {
+                "id": 10,
+                "slug": "speakers",
+                "name": "Speakers",
+                "short_description": "Browse Speakers picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Speakers.png"
+            },
+            {
+                "id": 11,
+                "slug": "power-banks",
+                "name": "Power Banks",
+                "short_description": "Browse Power Banks picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Power-Banks.png"
+            },
+            {
+                "id": 12,
+                "slug": "computer-components",
+                "name": "Computer Components",
+                "short_description": "Browse Computer Components picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Computer-Components.png"
+            },
+            {
+                "id": 13,
+                "slug": "networking-devices",
+                "name": "Networking Devices",
+                "short_description": "Browse Networking Devices picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Networking-Devices.png"
+            },
+            {
+                "id": 14,
+                "slug": "printers-scanners",
+                "name": "Printers & Scanners",
+                "short_description": "Browse Printers & Scanners picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Printers-&-Scanners.png"
+            },
+            {
+                "id": 15,
+                "slug": "wearable-devices",
+                "name": "Wearable Devices",
+                "short_description": "Browse Wearable Devices picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Accessories.png"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "slug": "fashion-clothing",
+        "name": "Fashion & Clothing",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Cloth-Icon.png",
+        "banner": null,
+        "description": "Explore premium Fashion & Clothing products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 16,
+                "slug": "mens-wear",
+                "name": "Men's Wear",
+                "short_description": "Browse Men's Wear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Men's-Wear.png"
+            },
+            {
+                "id": 17,
+                "slug": "womens-wear",
+                "name": "Women's Wear",
+                "short_description": "Browse Women's Wear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Plus-Size-Fashion.png"
+            },
+            {
+                "id": 18,
+                "slug": "kids-fashion",
+                "name": "Kids Fashion",
+                "short_description": "Browse Kids Fashion picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Innerwear.png"
+            },
+            {
+                "id": 19,
+                "slug": "footwear",
+                "name": "Footwear",
+                "short_description": "Browse Footwear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Footwear.png"
+            },
+            {
+                "id": 20,
+                "slug": "bags",
+                "name": "Bags",
+                "short_description": "Browse Bags picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+            },
+            {
+                "id": 21,
+                "slug": "watches",
+                "name": "Watches",
+                "short_description": "Browse Watches picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Watches.png"
+            },
+            {
+                "id": 22,
+                "slug": "ethnic-wear",
+                "name": "Ethnic Wear",
+                "short_description": "Browse Ethnic Wear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Ethnic-Wear.png"
+            },
+            {
+                "id": 23,
+                "slug": "winter-clothing",
+                "name": "Winter Clothing",
+                "short_description": "Browse Winter Clothing picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png"
+            },
+            {
+                "id": 24,
+                "slug": "sports-fashion",
+                "name": "Sports Fashion",
+                "short_description": "Browse Sports Fashion picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Winter-Clothing.png"
+            },
+            {
+                "id": 25,
+                "slug": "innerwear",
+                "name": "Innerwear",
+                "short_description": "Browse Innerwear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shorts.png"
+            },
+            {
+                "id": 26,
+                "slug": "plus-size-fashion",
+                "name": "Plus Size Fashion",
+                "short_description": "Browse Plus Size Fashion picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shorts.png"
+            },
+            {
+                "id": 27,
+                "slug": "travel-bags",
+                "name": "Travel Bags",
+                "short_description": "Browse Travel Bags picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Travel-Bags.png"
+            },
+            {
+                "id": 28,
+                "slug": "jewelry-sets",
+                "name": "Jewelry Sets",
+                "short_description": "Browse Jewelry Sets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Jewelry & Accessories.png"
+            },
+            {
+                "id": 29,
+                "slug": "sunglasses",
+                "name": "Sunglasses",
+                "short_description": "Browse Sunglasses picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+            },
+            {
+                "id": 30,
+                "slug": "belts-wallets",
+                "name": "Belts & Wallets",
+                "short_description": "Browse Belts & Wallets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Belts-&-Wallets.png"
+            },
+            {
+                "id": 144,
+                "slug": "mobility-aids",
+                "name": "Mobility Aids",
+                "short_description": "Browse Mobility Aids picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Lip-Gloss.png"
+            },
+            {
+                "id": 150,
+                "slug": "therapy-equipment",
+                "name": "Therapy Equipment",
+                "short_description": "Browse Therapy Equipment picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/med-2.jpg"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "slug": "beauty-personal-care",
+        "name": "Beauty & Personal Care",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Beauty-Icon.png",
+        "banner": null,
+        "description": "Explore premium Beauty & Personal Care products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 31,
+                "slug": "skincare",
+                "name": "Skincare",
+                "short_description": "Browse Skincare picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Margosa-oil-shampoo-food.png"
+            },
+            {
+                "id": 32,
+                "slug": "makeup",
+                "name": "Makeup",
+                "short_description": "Browse Makeup picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+            },
+            {
+                "id": 33,
+                "slug": "hair-care",
+                "name": "Hair Care",
+                "short_description": "Browse Hair Care picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg"
+            },
+            {
+                "id": 34,
+                "slug": "fragrances",
+                "name": "Fragrances",
+                "short_description": "Browse Fragrances picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Facial-spray.png"
+            },
+            {
+                "id": 35,
+                "slug": "bath-body",
+                "name": "Bath & Body",
+                "short_description": "Browse Bath & Body picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg"
+            },
+            {
+                "id": 36,
+                "slug": "personal-care-tools",
+                "name": "Personal Care Tools",
+                "short_description": "Browse Personal Care Tools picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/straw-hat.png"
+            },
+            {
+                "id": 39,
+                "slug": "beauty-devices",
+                "name": "Beauty Devices",
+                "short_description": "Browse Beauty Devices picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+            },
+            {
+                "id": 40,
+                "slug": "face-masks",
+                "name": "Face Masks",
+                "short_description": "Browse Face Masks picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Vitamin C Serum (These Skincare Products).jpg"
+            },
+            {
+                "id": 41,
+                "slug": "organic-beauty",
+                "name": "Organic Beauty",
+                "short_description": "Browse Organic Beauty picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Toner.png"
+            },
+            {
+                "id": 42,
+                "slug": "sun-care",
+                "name": "Sun Care",
+                "short_description": "Browse Sun Care picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Cosmetics-Cream.png"
+            },
+            {
+                "id": 43,
+                "slug": "lip-care",
+                "name": "Lip Care",
+                "short_description": "Browse Lip Care picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Lip-Gloss.png"
+            },
+            {
+                "id": 44,
+                "slug": "body-lotions",
+                "name": "Body Lotions",
+                "short_description": "Browse Body Lotions picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Margosa-oil-shampoo-food.png"
+            },
+            {
+                "id": 45,
+                "slug": "salon-essentials",
+                "name": "Salon Essentials",
+                "short_description": "Browse Salon Essentials picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Mascaras.png"
+            },
+            {
+                "id": 145,
+                "slug": "sleep-support",
+                "name": "Sleep Support",
+                "short_description": "Browse Sleep Support picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Mirror.png"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "slug": "home-living",
+        "name": "Home & Living",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Home-Appliance-Icon.png",
+        "banner": null,
+        "description": "Explore premium Home & Living products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 46,
+                "slug": "furniture",
+                "name": "Furniture",
+                "short_description": "Browse Furniture picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/A-Charming-Floral-Armchair-that-Elegantly.png"
+            },
+            {
+                "id": 47,
+                "slug": "home-decor",
+                "name": "Home Decor",
+                "short_description": "Browse Home Decor picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shoes.png"
+            },
+            {
+                "id": 48,
+                "slug": "kitchen-dining",
+                "name": "Kitchen & Dining",
+                "short_description": "Browse Kitchen & Dining picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brown-wooden-table-and-four-Windsor-chairs-dining-set.png"
+            },
+            {
+                "id": 49,
+                "slug": "bedding",
+                "name": "Bedding",
+                "short_description": "Browse Bedding picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Air-Conditioner.png"
+            },
+            {
+                "id": 50,
+                "slug": "lighting",
+                "name": "Lighting",
+                "short_description": "Browse Lighting picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bluetooth-Mouse.png"
+            },
+            {
+                "id": 51,
+                "slug": "storage-organization",
+                "name": "Storage & Organization",
+                "short_description": "Browse Storage & Organization picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Power-Bank.png"
+            },
+            {
+                "id": 52,
+                "slug": "curtains-blinds",
+                "name": "Curtains & Blinds",
+                "short_description": "Browse Curtains & Blinds picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Blender.png"
+            },
+            {
+                "id": 53,
+                "slug": "bathroom-accessories",
+                "name": "Bathroom Accessories",
+                "short_description": "Browse Bathroom Accessories picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png"
+            },
+            {
+                "id": 54,
+                "slug": "home-appliances",
+                "name": "Home Appliances",
+                "short_description": "Browse Home Appliances picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Air-Conditioner.png"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "slug": "grocery-essentials",
+        "name": "Grocery & Essentials",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Groceries-&-Essentials-Icon.png",
+        "banner": null,
+        "description": "Explore premium Grocery & Essentials products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 61,
+                "slug": "beverages",
+                "name": "Beverages",
+                "short_description": "Browse Beverages picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Snacks and brevarege/Beverages icon.png.png"
+            },
+            {
+                "id": 62,
+                "slug": "snacks",
+                "name": "Snacks",
+                "short_description": "Browse Snacks picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Snacks and brevarege/Doughnuts.png.png"
+            },
+            {
+                "id": 63,
+                "slug": "cooking-essentials",
+                "name": "Cooking Essentials",
+                "short_description": "Browse Cooking Essentials picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Fruits-Icon.png.png"
+            },
+            {
+                "id": 64,
+                "slug": "dairy-eggs",
+                "name": "Dairy & Eggs",
+                "short_description": "Browse Dairy & Eggs picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Chicken Eggs.png"
+            },
+            {
+                "id": 67,
+                "slug": "rice-grains",
+                "name": "Rice & Grains",
+                "short_description": "Browse Rice & Grains picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Coriander-Seed-Powder.png.png"
+            },
+            {
+                "id": 68,
+                "slug": "spices-seasonings",
+                "name": "Spices & Seasonings",
+                "short_description": "Browse Spices & Seasonings picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Red-Chillies-Masala.png.png"
+            },
+            {
+                "id": 69,
+                "slug": "frozen-foods",
+                "name": "Frozen Foods",
+                "short_description": "Browse Frozen Foods picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Butter.png.png"
+            },
+            {
+                "id": 70,
+                "slug": "fresh-produce",
+                "name": "Fresh Produce",
+                "short_description": "Browse Fresh Produce picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Lays-Potato-Chips.png"
+            },
+            {
+                "id": 71,
+                "slug": "bakery-items",
+                "name": "Bakery Items",
+                "short_description": "Browse Bakery Items picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Dairy Milk.png"
+            },
+            {
+                "id": 72,
+                "slug": "canned-foods",
+                "name": "Canned Foods",
+                "short_description": "Browse Canned Foods picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Cottage Cheese.png"
+            },
+            {
+                "id": 73,
+                "slug": "breakfast-foods",
+                "name": "Breakfast Foods",
+                "short_description": "Browse Breakfast Foods picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Bananas.png"
+            },
+            {
+                "id": 74,
+                "slug": "pet-supplies",
+                "name": "Pet Supplies",
+                "short_description": "Browse Pet Supplies picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/pet/Magic-CoCo-Coconut-Cat.png"
+            },
+            {
+                "id": 75,
+                "slug": "laundry-care",
+                "name": "Laundry Care",
+                "short_description": "Browse Laundry Care picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Orange.png"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "slug": "toys-games",
+        "name": "Toys & Games",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Toys-&-Games.png",
+        "banner": null,
+        "description": "Explore premium Toys & Games products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 76,
+                "slug": "educational-toys",
+                "name": "Educational Toys",
+                "short_description": "Browse Educational Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Toy-Gun.png"
+            },
+            {
+                "id": 77,
+                "slug": "action-figures",
+                "name": "Action Figures",
+                "short_description": "Browse Action Figures picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+            },
+            {
+                "id": 78,
+                "slug": "board-games",
+                "name": "Board Games",
+                "short_description": "Browse Board Games picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Pinwheel.png"
+            },
+            {
+                "id": 79,
+                "slug": "puzzles",
+                "name": "Puzzles",
+                "short_description": "Browse Puzzles picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Toy-Gun.png"
+            },
+            {
+                "id": 80,
+                "slug": "remote-control-toys",
+                "name": "Remote Control Toys",
+                "short_description": "Browse Remote Control Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Scooter.png"
+            },
+            {
+                "id": 81,
+                "slug": "outdoor-play",
+                "name": "Outdoor Play",
+                "short_description": "Browse Outdoor Play picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Duck-toys.png"
+            },
+            {
+                "id": 82,
+                "slug": "dolls-playsets",
+                "name": "Dolls & Playsets",
+                "short_description": "Browse Dolls & Playsets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Kite-toys.png"
+            },
+            {
+                "id": 83,
+                "slug": "building-blocks",
+                "name": "Building Blocks",
+                "short_description": "Browse Building Blocks picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Scooter.png"
+            },
+            {
+                "id": 84,
+                "slug": "pretend-play",
+                "name": "Pretend Play",
+                "short_description": "Browse Pretend Play picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Pinwheel.png"
+            },
+            {
+                "id": 85,
+                "slug": "ride-on-toys",
+                "name": "Ride On Toys",
+                "short_description": "Browse Ride On Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Bicycle-toys.png"
+            },
+            {
+                "id": 86,
+                "slug": "stem-toys",
+                "name": "STEM Toys",
+                "short_description": "Browse STEM Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+            },
+            {
+                "id": 87,
+                "slug": "baby-toys",
+                "name": "Baby Toys",
+                "short_description": "Browse Baby Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Duck-toys.png"
+            },
+            {
+                "id": 88,
+                "slug": "card-games",
+                "name": "Card Games",
+                "short_description": "Browse Card Games picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+            },
+            {
+                "id": 89,
+                "slug": "toy-vehicles",
+                "name": "Toy Vehicles",
+                "short_description": "Browse Toy Vehicles picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Car-toys.png"
+            },
+            {
+                "id": 90,
+                "slug": "musical-toys",
+                "name": "Musical Toys",
+                "short_description": "Browse Musical Toys picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Teddy-bear.png"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "slug": "sports-outdoors",
+        "name": "Sports & Outdoors",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Sports-&-Outdo..png",
+        "banner": null,
+        "description": "Explore premium Sports & Outdoors products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 91,
+                "slug": "fitness-equipment",
+                "name": "Fitness Equipment",
+                "short_description": "Browse Fitness Equipment picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Football.png"
+            },
+            {
+                "id": 92,
+                "slug": "sportswear",
+                "name": "Sportswear",
+                "short_description": "Browse Sportswear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sports-Fashion.png"
+            },
+            {
+                "id": 93,
+                "slug": "camping-gear",
+                "name": "Camping Gear",
+                "short_description": "Browse Camping Gear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Basket-ball.png"
+            },
+            {
+                "id": 94,
+                "slug": "cycling",
+                "name": "Cycling",
+                "short_description": "Browse Cycling picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bat.png"
+            },
+            {
+                "id": 95,
+                "slug": "team-sports",
+                "name": "Team Sports",
+                "short_description": "Browse Team Sports picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Wickets.png"
+            },
+            {
+                "id": 96,
+                "slug": "outdoor-accessories",
+                "name": "Outdoor Accessories",
+                "short_description": "Browse Outdoor Accessories picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sports-Fashion.png"
+            },
+            {
+                "id": 97,
+                "slug": "running-gear",
+                "name": "Running Gear",
+                "short_description": "Browse Running Gear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/BOB-MARTIN-Sensitive-Skin-Shampoo-with-tea-tree-oil.png"
+            },
+            {
+                "id": 98,
+                "slug": "yoga-supplies",
+                "name": "Yoga Supplies",
+                "short_description": "Browse Yoga Supplies picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sponge.png"
+            },
+            {
+                "id": 99,
+                "slug": "hiking-equipment",
+                "name": "Hiking Equipment",
+                "short_description": "Browse Hiking Equipment picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Innerwear.png"
+            },
+            {
+                "id": 100,
+                "slug": "fishing-gear",
+                "name": "Fishing Gear",
+                "short_description": "Browse Fishing Gear picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Meow-Meow-Can-Tuna-Topping-Chicken-in-Jelly-Cat-Wet-Food.png"
+            },
+            {
+                "id": 101,
+                "slug": "water-sports",
+                "name": "Water Sports",
+                "short_description": "Browse Water Sports picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Snowboard.png"
+            },
+            {
+                "id": 102,
+                "slug": "winter-sports",
+                "name": "Winter Sports",
+                "short_description": "Browse Winter Sports picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Shuttlecock.png"
+            },
+            {
+                "id": 103,
+                "slug": "exercise-machines",
+                "name": "Exercise Machines",
+                "short_description": "Browse Exercise Machines picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Snowboard.png"
+            },
+            {
+                "id": 104,
+                "slug": "sports-protection",
+                "name": "Sports Protection",
+                "short_description": "Browse Sports Protection picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Hockey-Stick.png"
+            },
+            {
+                "id": 149,
+                "slug": "sanitary-care",
+                "name": "Sanitary Care",
+                "short_description": "Browse Sanitary Care picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/223 Pcs Stem Learning Block Preschool Educational Toys.jpg"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "slug": "jewelry-accessories",
+        "name": "Jewelry & Accessories",
+        "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+        "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Jewelry & Accessories.png",
+        "banner": null,
+        "description": "Explore premium Jewelry & Accessories products chosen for quality, value, and everyday convenience.",
+        "sub_categories": [
+            {
+                "id": 29,
+                "slug": "sunglasses",
+                "name": "Sunglasses",
+                "short_description": "Browse Sunglasses picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+            },
+            {
+                "id": 151,
+                "slug": "necklaces",
+                "name": "Necklaces",
+                "short_description": "Browse Necklaces picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+            },
+            {
+                "id": 152,
+                "slug": "earrings",
+                "name": "Earrings",
+                "short_description": "Browse Earrings picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+            },
+            {
+                "id": 153,
+                "slug": "rings",
+                "name": "Rings",
+                "short_description": "Browse Rings picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+            },
+            {
+                "id": 154,
+                "slug": "bracelets",
+                "name": "Bracelets",
+                "short_description": "Browse Bracelets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Jewelry-Sets.png"
+            },
+            {
+                "id": 155,
+                "slug": "wallets",
+                "name": "Wallets",
+                "short_description": "Browse Wallets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Belts-&-Wallets.png"
+            },
+            {
+                "id": 156,
+                "slug": "anklets",
+                "name": "Anklets",
+                "short_description": "Browse Anklets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Winter-Clothing.png"
+            },
+            {
+                "id": 157,
+                "slug": "brooches",
+                "name": "Brooches",
+                "short_description": "Browse Brooches picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Nail-polish.png"
+            },
+            {
+                "id": 158,
+                "slug": "hair-accessories",
+                "name": "Hair Accessories",
+                "short_description": "Browse Hair Accessories picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Toner.png"
+            },
+            {
+                "id": 159,
+                "slug": "handbags",
+                "name": "Handbags",
+                "short_description": "Browse Handbags picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Handbag.png"
+            },
+            {
+                "id": 160,
+                "slug": "scarves",
+                "name": "Scarves",
+                "short_description": "Browse Scarves picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Cosmetics-Cream.png"
+            },
+            {
+                "id": 161,
+                "slug": "keychains",
+                "name": "Keychains",
+                "short_description": "Browse Keychains picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Facial-spray.png"
+            },
+            {
+                "id": 162,
+                "slug": "cufflinks",
+                "name": "Cufflinks",
+                "short_description": "Browse Cufflinks picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+            },
+            {
+                "id": 163,
+                "slug": "luxury-accessories",
+                "name": "Luxury Accessories",
+                "short_description": "Browse Luxury Accessories picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg"
+            },
+            {
+                "id": 164,
+                "slug": "gift-sets",
+                "name": "Gift Sets",
+                "short_description": "Browse Gift Sets picks designed for reliable use, style, and smart shopping.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg"
+            }
+        ]
+    }
+]

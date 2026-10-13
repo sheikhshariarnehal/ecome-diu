@@ -1,0 +1,540 @@
+{
+    "message": "Master data",
+    "data": {
+        "currency": {
+            "name": "USD",
+            "symbol": "$",
+            "rate": 1,
+            "position": "prefix"
+        },
+        "currencies": [
+            {
+                "id": 1,
+                "name": "USD",
+                "symbol": "$",
+                "rate": 1,
+                "rate_from_default": 1,
+                "is_default": true
+            },
+            {
+                "id": 2,
+                "name": "EUR",
+                "symbol": "\u20ac",
+                "rate": 1,
+                "rate_from_default": 1,
+                "is_default": false
+            }
+        ],
+        "app_name": "ReadyEcommerce",
+        "app_locale": "El",
+        "cash_on_delivery": true,
+        "online_payment": true,
+        "show_download_app": true,
+        "google_playstore_link": null,
+        "app_store_link": null,
+        "payment_gateways": [
+            {
+                "id": 1,
+                "title": "Stripe",
+                "name": "stripe",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Stripe.png",
+                "is_active": true
+            },
+            {
+                "id": 2,
+                "title": "PayPal",
+                "name": "paypal",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/PayPal.png",
+                "is_active": true
+            },
+            {
+                "id": 3,
+                "title": "Razorpay",
+                "name": "razorpay",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Razorpay.png",
+                "is_active": true
+            },
+            {
+                "id": 4,
+                "title": "Paystack",
+                "name": "paystack",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/PayStack.png",
+                "is_active": true
+            },
+            {
+                "id": 5,
+                "title": "aamarPay",
+                "name": "aamarpay",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/AamarPay.png",
+                "is_active": true
+            },
+            {
+                "id": 6,
+                "title": "BKash",
+                "name": "bKash",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Bkash.png",
+                "is_active": true
+            },
+            {
+                "id": 7,
+                "title": "PayTabs",
+                "name": "paytabs",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/PayTabs.png",
+                "is_active": true
+            },
+            {
+                "id": 8,
+                "title": "QiCard",
+                "name": "qicard",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/QiCard.png",
+                "is_active": true
+            },
+            {
+                "id": 9,
+                "title": "PayU",
+                "name": "payu",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/PayU.png",
+                "is_active": true
+            },
+            {
+                "id": 10,
+                "title": "CashFree",
+                "name": "cashfree",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/CashFree.png",
+                "is_active": true
+            },
+            {
+                "id": 11,
+                "title": "JazzCash",
+                "name": "jazzcash",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/JazzCash.png",
+                "is_active": true
+            },
+            {
+                "id": 12,
+                "title": "Nagad",
+                "name": "nagad",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Nagad.png",
+                "is_active": true
+            },
+            {
+                "id": 13,
+                "title": "Rocket",
+                "name": "rocket",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Rocket.png",
+                "is_active": true
+            },
+            {
+                "id": 14,
+                "title": "SSLCommerz",
+                "name": "sslcommerz",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/gateway/Sslcommerz.png",
+                "is_active": true
+            }
+        ],
+        "multi_vendor": true,
+        "mobile": "+880123456789",
+        "address": "Dhaka, Bangladesh",
+        "web_show_footer": true,
+        "web_footer_text": "All right reserved by company",
+        "web_logo": "https://webreadyecommerce.razinsoft.com/assets/logo.png",
+        "web_dark_logo": "https://webreadyecommerce.razinsoft.com/assets/logo.png",
+        "web_footer_logo": "https://webreadyecommerce.razinsoft.com/assets/logo.png",
+        "app_logo": "https://webreadyecommerce.razinsoft.com/assets/favicon.png",
+        "footer_qr": null,
+        "footer_payment_img": null,
+        "footer_bg_image": null,
+        "social_links": [
+            {
+                "id": 1,
+                "name": "Facebook",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/facebook.png",
+                "link": null
+            },
+            {
+                "id": 2,
+                "name": "LinkedIn",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/linkedin.png",
+                "link": "https://www.linkedin.com/company/razinsoft"
+            },
+            {
+                "id": 3,
+                "name": "Instagram",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/instagram.png",
+                "link": null
+            },
+            {
+                "id": 4,
+                "name": "YouTube",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/youtube.png",
+                "link": "https://www.youtube.com/@razinsoft"
+            },
+            {
+                "id": 5,
+                "name": "WhatsApp",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/whatsapp.png",
+                "link": null
+            },
+            {
+                "id": 6,
+                "name": "Twitter",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/twitter.png",
+                "link": null
+            },
+            {
+                "id": 7,
+                "name": "Telegram",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/telegram.png",
+                "link": null
+            },
+            {
+                "id": 8,
+                "name": "Google Plus",
+                "logo": "https://webreadyecommerce.razinsoft.com/assets/social/google-plus.png",
+                "link": null
+            }
+        ],
+        "theme_colors": {
+            "primary": "#EE456B",
+            "primary50": "#FFF1F3",
+            "primary100": "#FEE5E8",
+            "primary200": "#FCCFD6",
+            "primary300": "#FAA7B5",
+            "primary400": "#F7758F",
+            "primary500": "#EE456B",
+            "primary600": "#DD2C5C",
+            "primary700": "#B91747",
+            "primary800": "#9B1642",
+            "primary900": "#84173E",
+            "primary950": "#4A071D"
+        },
+        "pusher_app_key": "a3cbadc04a202a7746fc",
+        "pusher_app_cluster": "mt1",
+        "app_environment": "local",
+        "register_otp_verify": false,
+        "register_otp_type": "email",
+        "forgot_otp_type": "email",
+        "order_place_account_verify": false,
+        "phone_required": false,
+        "phone_min_length": 9,
+        "phone_max_length": 16,
+        "languages": [
+            {
+                "id": 1,
+                "title": "El",
+                "name": "El",
+                "direction": "ltr"
+            },
+            {
+                "id": 2,
+                "title": "In",
+                "name": "In",
+                "direction": "ltr"
+            },
+            {
+                "id": 3,
+                "title": "Arabic",
+                "name": "ar",
+                "direction": "ltr"
+            },
+            {
+                "id": 4,
+                "title": "English",
+                "name": "en",
+                "direction": "ltr"
+            }
+        ],
+        "social_auths": {
+            "google": {
+                "name": "Google",
+                "client_id": "624695883390-4s3vbj7v43es32lfkh1kp1eq9opcnl30.apps.googleusercontent.com",
+                "is_active": false,
+                "redirect_url": "postmessage"
+            },
+            "facebook": {
+                "name": "Facebook",
+                "client_id": "",
+                "is_active": false,
+                "redirect_url": ""
+            },
+            "apple": {
+                "name": "Apple",
+                "client_id": "com.readyecommerce.web",
+                "is_active": false,
+                "redirect_url": null
+            }
+        },
+        "menus": [
+            {
+                "id": 1,
+                "name": "Home",
+                "title": "Home",
+                "url": "/",
+                "target": "_self",
+                "is_external": false
+            },
+            {
+                "id": 2,
+                "name": "Products",
+                "title": "Products",
+                "url": "/products",
+                "target": "_self",
+                "is_external": false
+            },
+            {
+                "id": 3,
+                "name": "Shops",
+                "title": "Shops",
+                "url": "/shops",
+                "target": "_self",
+                "is_external": false
+            },
+            {
+                "id": 4,
+                "name": "Brands",
+                "title": "Brands",
+                "url": "/brands",
+                "target": "_self",
+                "is_external": false
+            },
+            {
+                "id": 5,
+                "name": "Contact",
+                "title": "Contact",
+                "url": "/contact-us",
+                "target": "_self",
+                "is_external": false
+            },
+            {
+                "id": 6,
+                "name": "Blogs",
+                "title": "Blogs",
+                "url": "/blogs",
+                "target": "_self",
+                "is_external": false
+            }
+        ],
+        "footers": [
+            {
+                "id": 1,
+                "position": 0,
+                "title": null,
+                "items": [
+                    {
+                        "id": 1,
+                        "type": "logo",
+                        "title": null,
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    },
+                    {
+                        "id": 2,
+                        "type": "text",
+                        "title": "The ultimate all-in-one solution for your eCommerce business worldwide.",
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    },
+                    {
+                        "id": 3,
+                        "type": "phone",
+                        "title": "+880123456789",
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    },
+                    {
+                        "id": 4,
+                        "type": "email",
+                        "title": "admin@example.com",
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    },
+                    {
+                        "id": 5,
+                        "type": "social_links",
+                        "title": null,
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "position": 1,
+                "title": "Shop",
+                "items": [
+                    {
+                        "id": 6,
+                        "type": "link",
+                        "title": "All Products",
+                        "icon": "layout-grid",
+                        "url": "/products",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 7,
+                        "type": "link",
+                        "title": "Digital Products",
+                        "icon": "monitor",
+                        "url": "/",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 8,
+                        "type": "link",
+                        "title": "Top Rated Products",
+                        "icon": "star",
+                        "url": "/most-popular",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 9,
+                        "type": "link",
+                        "title": "Best Deals",
+                        "icon": "tag",
+                        "url": "/best-deal",
+                        "target": "_self"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "position": 2,
+                "title": "Customer Service",
+                "items": [
+                    {
+                        "id": 13,
+                        "type": "link",
+                        "title": "Help Center",
+                        "icon": "headset",
+                        "url": "/support",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 15,
+                        "type": "link",
+                        "title": "Easy Returns",
+                        "icon": "refresh-cw",
+                        "url": "/return-policy",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 16,
+                        "type": "link",
+                        "title": "Shipping Policy",
+                        "icon": "truck",
+                        "url": "/shipping-policy",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 17,
+                        "type": "link",
+                        "title": "Payment Methods",
+                        "icon": "credit-card",
+                        "url": "/",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 18,
+                        "type": "link",
+                        "title": "FAQ",
+                        "icon": "circle-help",
+                        "url": "/",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 19,
+                        "type": "link",
+                        "title": "Contact Us",
+                        "icon": "mail",
+                        "url": "/contact-us",
+                        "target": "_self"
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "position": 3,
+                "title": "Company",
+                "items": [
+                    {
+                        "id": 20,
+                        "type": "link",
+                        "title": "About Us",
+                        "icon": "users",
+                        "url": "/about-us",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 22,
+                        "type": "link",
+                        "title": "Blog",
+                        "icon": "file-text",
+                        "url": "/blogs",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 23,
+                        "type": "link",
+                        "title": "Terms & Conditions",
+                        "icon": "scroll-text",
+                        "url": "/terms-and-conditions",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 24,
+                        "type": "link",
+                        "title": "Privacy Policy",
+                        "icon": "shield-check",
+                        "url": "/privacy-policy",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 25,
+                        "type": "link",
+                        "title": "Return & Refund Policy",
+                        "icon": "rotate-ccw",
+                        "url": "/return-policy",
+                        "target": "_self"
+                    },
+                    {
+                        "id": 26,
+                        "type": "link",
+                        "title": "Become a Seller",
+                        "icon": "store",
+                        "url": "/shop/register",
+                        "target": "_blank"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "position": 4,
+                "title": "Download Our App",
+                "items": [
+                    {
+                        "id": 27,
+                        "type": "app_store",
+                        "title": null,
+                        "icon": null,
+                        "url": null,
+                        "target": "_self"
+                    }
+                ]
+            }
+        ],
+        "return_order_within_days": 3,
+        "show_product_stock": false,
+        "show_address_map": false,
+        "default_phone_code": "",
+        "baseUrl": "https://webreadyecommerce.razinsoft.com",
+        "preOrder": true,
+        "preOrderPolicy": "Learn how pre-orders work, including payment terms, estimated delivery dates, cancellations, and order conditions",
+        "preOrderRefundPolicy": "Understand pre-order refund eligibility, cancellation rules, refund methods, and processing timelines",
+        "purchase": true
+    }
+}

@@ -1,0 +1,3190 @@
+{
+    "message": "home",
+    "data": {
+        "banners": [
+            {
+                "id": 45,
+                "title": "et",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/banner/watch banner.png",
+                "url": null
+            },
+            {
+                "id": 46,
+                "title": "saepe",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/banner/Banner-2.png",
+                "url": null
+            }
+        ],
+        "ads": [
+            {
+                "id": 2,
+                "title": "ads-2",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/banner/Banner-2.png",
+                "url": null
+            },
+            {
+                "id": 1,
+                "title": "ads-1",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/ads-1.png",
+                "url": null
+            }
+        ],
+        "support_items": [
+            {
+                "id": 1,
+                "icon": "https://webreadyecommerce.razinsoft.com/assets/icons/secure-payment.svg",
+                "title": "Secure Payments",
+                "description": "100% safe & trusted"
+            },
+            {
+                "id": 2,
+                "icon": "https://webreadyecommerce.razinsoft.com/assets/icons/truck-time.svg",
+                "title": "Free Delivery",
+                "description": "On orders over 999"
+            },
+            {
+                "id": 3,
+                "icon": "https://webreadyecommerce.razinsoft.com/assets/icons/card_support.svg",
+                "title": "100% Authentic",
+                "description": "Genuine products only"
+            },
+            {
+                "id": 4,
+                "icon": "https://webreadyecommerce.razinsoft.com/assets/icons/support.svg",
+                "title": "24/7 Support",
+                "description": "We are always here"
+            },
+            {
+                "id": 5,
+                "icon": "https://webreadyecommerce.razinsoft.com/assets/icons/easy-return.svg",
+                "title": "Easy Returns",
+                "description": "Hassle free returns"
+            }
+        ],
+        "categories": [
+            {
+                "id": 1,
+                "slug": "electronics",
+                "name": "Electronics",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Electronics-Icon.png",
+                "banner": null,
+                "description": "Explore premium Electronics products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 1,
+                        "slug": "mobile-phones",
+                        "name": "Mobile Phones",
+                        "short_description": "Browse Mobile Phones picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Mobile-Phones.png"
+                    },
+                    {
+                        "id": 2,
+                        "slug": "laptops",
+                        "name": "Laptops",
+                        "short_description": "Browse Laptops picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Laptops.png"
+                    },
+                    {
+                        "id": 3,
+                        "slug": "headphones",
+                        "name": "Headphones",
+                        "short_description": "Browse Headphones picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Headphones.png"
+                    },
+                    {
+                        "id": 4,
+                        "slug": "smart-watches",
+                        "name": "Smart Watches",
+                        "short_description": "Browse Smart Watches picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Smart-Watches.png"
+                    },
+                    {
+                        "id": 5,
+                        "slug": "cameras",
+                        "name": "Cameras",
+                        "short_description": "Browse Cameras picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Cameras.png"
+                    },
+                    {
+                        "id": 6,
+                        "slug": "accessories",
+                        "name": "Accessories",
+                        "short_description": "Browse Accessories picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Accessories.png"
+                    },
+                    {
+                        "id": 7,
+                        "slug": "tablets",
+                        "name": "Tablets",
+                        "short_description": "Browse Tablets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Tablets.png"
+                    },
+                    {
+                        "id": 8,
+                        "slug": "gaming-consoles",
+                        "name": "Gaming Consoles",
+                        "short_description": "Browse Gaming Consoles picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Gaming-Consoles.png"
+                    },
+                    {
+                        "id": 9,
+                        "slug": "televisions",
+                        "name": "Televisions",
+                        "short_description": "Browse Televisions picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Televisions.png"
+                    },
+                    {
+                        "id": 10,
+                        "slug": "speakers",
+                        "name": "Speakers",
+                        "short_description": "Browse Speakers picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Speakers.png"
+                    },
+                    {
+                        "id": 11,
+                        "slug": "power-banks",
+                        "name": "Power Banks",
+                        "short_description": "Browse Power Banks picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Power-Banks.png"
+                    },
+                    {
+                        "id": 12,
+                        "slug": "computer-components",
+                        "name": "Computer Components",
+                        "short_description": "Browse Computer Components picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Computer-Components.png"
+                    },
+                    {
+                        "id": 13,
+                        "slug": "networking-devices",
+                        "name": "Networking Devices",
+                        "short_description": "Browse Networking Devices picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Networking-Devices.png"
+                    },
+                    {
+                        "id": 14,
+                        "slug": "printers-scanners",
+                        "name": "Printers & Scanners",
+                        "short_description": "Browse Printers & Scanners picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Printers-&-Scanners.png"
+                    },
+                    {
+                        "id": 15,
+                        "slug": "wearable-devices",
+                        "name": "Wearable Devices",
+                        "short_description": "Browse Wearable Devices picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Electronics su-cstegory/Accessories.png"
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "slug": "fashion-clothing",
+                "name": "Fashion & Clothing",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Cloth-Icon.png",
+                "banner": null,
+                "description": "Explore premium Fashion & Clothing products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 16,
+                        "slug": "mens-wear",
+                        "name": "Men's Wear",
+                        "short_description": "Browse Men's Wear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Men's-Wear.png"
+                    },
+                    {
+                        "id": 17,
+                        "slug": "womens-wear",
+                        "name": "Women's Wear",
+                        "short_description": "Browse Women's Wear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Plus-Size-Fashion.png"
+                    },
+                    {
+                        "id": 18,
+                        "slug": "kids-fashion",
+                        "name": "Kids Fashion",
+                        "short_description": "Browse Kids Fashion picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Innerwear.png"
+                    },
+                    {
+                        "id": 19,
+                        "slug": "footwear",
+                        "name": "Footwear",
+                        "short_description": "Browse Footwear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Footwear.png"
+                    },
+                    {
+                        "id": 20,
+                        "slug": "bags",
+                        "name": "Bags",
+                        "short_description": "Browse Bags picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+                    },
+                    {
+                        "id": 21,
+                        "slug": "watches",
+                        "name": "Watches",
+                        "short_description": "Browse Watches picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Watches.png"
+                    },
+                    {
+                        "id": 22,
+                        "slug": "ethnic-wear",
+                        "name": "Ethnic Wear",
+                        "short_description": "Browse Ethnic Wear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Ethnic-Wear.png"
+                    },
+                    {
+                        "id": 23,
+                        "slug": "winter-clothing",
+                        "name": "Winter Clothing",
+                        "short_description": "Browse Winter Clothing picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png"
+                    },
+                    {
+                        "id": 24,
+                        "slug": "sports-fashion",
+                        "name": "Sports Fashion",
+                        "short_description": "Browse Sports Fashion picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Winter-Clothing.png"
+                    },
+                    {
+                        "id": 25,
+                        "slug": "innerwear",
+                        "name": "Innerwear",
+                        "short_description": "Browse Innerwear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shorts.png"
+                    },
+                    {
+                        "id": 26,
+                        "slug": "plus-size-fashion",
+                        "name": "Plus Size Fashion",
+                        "short_description": "Browse Plus Size Fashion picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shorts.png"
+                    },
+                    {
+                        "id": 27,
+                        "slug": "travel-bags",
+                        "name": "Travel Bags",
+                        "short_description": "Browse Travel Bags picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Travel-Bags.png"
+                    },
+                    {
+                        "id": 28,
+                        "slug": "jewelry-sets",
+                        "name": "Jewelry Sets",
+                        "short_description": "Browse Jewelry Sets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Jewelry & Accessories.png"
+                    },
+                    {
+                        "id": 29,
+                        "slug": "sunglasses",
+                        "name": "Sunglasses",
+                        "short_description": "Browse Sunglasses picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+                    },
+                    {
+                        "id": 30,
+                        "slug": "belts-wallets",
+                        "name": "Belts & Wallets",
+                        "short_description": "Browse Belts & Wallets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Belts-&-Wallets.png"
+                    },
+                    {
+                        "id": 144,
+                        "slug": "mobility-aids",
+                        "name": "Mobility Aids",
+                        "short_description": "Browse Mobility Aids picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Lip-Gloss.png"
+                    },
+                    {
+                        "id": 150,
+                        "slug": "therapy-equipment",
+                        "name": "Therapy Equipment",
+                        "short_description": "Browse Therapy Equipment picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/med-2.jpg"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "slug": "beauty-personal-care",
+                "name": "Beauty & Personal Care",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Beauty-Icon.png",
+                "banner": null,
+                "description": "Explore premium Beauty & Personal Care products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 31,
+                        "slug": "skincare",
+                        "name": "Skincare",
+                        "short_description": "Browse Skincare picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Margosa-oil-shampoo-food.png"
+                    },
+                    {
+                        "id": 32,
+                        "slug": "makeup",
+                        "name": "Makeup",
+                        "short_description": "Browse Makeup picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+                    },
+                    {
+                        "id": 33,
+                        "slug": "hair-care",
+                        "name": "Hair Care",
+                        "short_description": "Browse Hair Care picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg"
+                    },
+                    {
+                        "id": 34,
+                        "slug": "fragrances",
+                        "name": "Fragrances",
+                        "short_description": "Browse Fragrances picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Facial-spray.png"
+                    },
+                    {
+                        "id": 35,
+                        "slug": "bath-body",
+                        "name": "Bath & Body",
+                        "short_description": "Browse Bath & Body picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg"
+                    },
+                    {
+                        "id": 36,
+                        "slug": "personal-care-tools",
+                        "name": "Personal Care Tools",
+                        "short_description": "Browse Personal Care Tools picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/straw-hat.png"
+                    },
+                    {
+                        "id": 39,
+                        "slug": "beauty-devices",
+                        "name": "Beauty Devices",
+                        "short_description": "Browse Beauty Devices picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+                    },
+                    {
+                        "id": 40,
+                        "slug": "face-masks",
+                        "name": "Face Masks",
+                        "short_description": "Browse Face Masks picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Vitamin C Serum (These Skincare Products).jpg"
+                    },
+                    {
+                        "id": 41,
+                        "slug": "organic-beauty",
+                        "name": "Organic Beauty",
+                        "short_description": "Browse Organic Beauty picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Toner.png"
+                    },
+                    {
+                        "id": 42,
+                        "slug": "sun-care",
+                        "name": "Sun Care",
+                        "short_description": "Browse Sun Care picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Cosmetics-Cream.png"
+                    },
+                    {
+                        "id": 43,
+                        "slug": "lip-care",
+                        "name": "Lip Care",
+                        "short_description": "Browse Lip Care picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Lip-Gloss.png"
+                    },
+                    {
+                        "id": 44,
+                        "slug": "body-lotions",
+                        "name": "Body Lotions",
+                        "short_description": "Browse Body Lotions picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Margosa-oil-shampoo-food.png"
+                    },
+                    {
+                        "id": 45,
+                        "slug": "salon-essentials",
+                        "name": "Salon Essentials",
+                        "short_description": "Browse Salon Essentials picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Mascaras.png"
+                    },
+                    {
+                        "id": 145,
+                        "slug": "sleep-support",
+                        "name": "Sleep Support",
+                        "short_description": "Browse Sleep Support picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Mirror.png"
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "slug": "home-living",
+                "name": "Home & Living",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Home-Appliance-Icon.png",
+                "banner": null,
+                "description": "Explore premium Home & Living products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 46,
+                        "slug": "furniture",
+                        "name": "Furniture",
+                        "short_description": "Browse Furniture picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/A-Charming-Floral-Armchair-that-Elegantly.png"
+                    },
+                    {
+                        "id": 47,
+                        "slug": "home-decor",
+                        "name": "Home Decor",
+                        "short_description": "Browse Home Decor picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/shoes.png"
+                    },
+                    {
+                        "id": 48,
+                        "slug": "kitchen-dining",
+                        "name": "Kitchen & Dining",
+                        "short_description": "Browse Kitchen & Dining picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Brown-wooden-table-and-four-Windsor-chairs-dining-set.png"
+                    },
+                    {
+                        "id": 49,
+                        "slug": "bedding",
+                        "name": "Bedding",
+                        "short_description": "Browse Bedding picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Air-Conditioner.png"
+                    },
+                    {
+                        "id": 50,
+                        "slug": "lighting",
+                        "name": "Lighting",
+                        "short_description": "Browse Lighting picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bluetooth-Mouse.png"
+                    },
+                    {
+                        "id": 51,
+                        "slug": "storage-organization",
+                        "name": "Storage & Organization",
+                        "short_description": "Browse Storage & Organization picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Power-Bank.png"
+                    },
+                    {
+                        "id": 52,
+                        "slug": "curtains-blinds",
+                        "name": "Curtains & Blinds",
+                        "short_description": "Browse Curtains & Blinds picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Blender.png"
+                    },
+                    {
+                        "id": 53,
+                        "slug": "bathroom-accessories",
+                        "name": "Bathroom Accessories",
+                        "short_description": "Browse Bathroom Accessories picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png"
+                    },
+                    {
+                        "id": 54,
+                        "slug": "home-appliances",
+                        "name": "Home Appliances",
+                        "short_description": "Browse Home Appliances picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Air-Conditioner.png"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "slug": "grocery-essentials",
+                "name": "Grocery & Essentials",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Groceries-&-Essentials-Icon.png",
+                "banner": null,
+                "description": "Explore premium Grocery & Essentials products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 61,
+                        "slug": "beverages",
+                        "name": "Beverages",
+                        "short_description": "Browse Beverages picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Snacks and brevarege/Beverages icon.png.png"
+                    },
+                    {
+                        "id": 62,
+                        "slug": "snacks",
+                        "name": "Snacks",
+                        "short_description": "Browse Snacks picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Snacks and brevarege/Doughnuts.png.png"
+                    },
+                    {
+                        "id": 63,
+                        "slug": "cooking-essentials",
+                        "name": "Cooking Essentials",
+                        "short_description": "Browse Cooking Essentials picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Fruits-Icon.png.png"
+                    },
+                    {
+                        "id": 64,
+                        "slug": "dairy-eggs",
+                        "name": "Dairy & Eggs",
+                        "short_description": "Browse Dairy & Eggs picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Chicken Eggs.png"
+                    },
+                    {
+                        "id": 67,
+                        "slug": "rice-grains",
+                        "name": "Rice & Grains",
+                        "short_description": "Browse Rice & Grains picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Coriander-Seed-Powder.png.png"
+                    },
+                    {
+                        "id": 68,
+                        "slug": "spices-seasonings",
+                        "name": "Spices & Seasonings",
+                        "short_description": "Browse Spices & Seasonings picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Red-Chillies-Masala.png.png"
+                    },
+                    {
+                        "id": 69,
+                        "slug": "frozen-foods",
+                        "name": "Frozen Foods",
+                        "short_description": "Browse Frozen Foods picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Butter.png.png"
+                    },
+                    {
+                        "id": 70,
+                        "slug": "fresh-produce",
+                        "name": "Fresh Produce",
+                        "short_description": "Browse Fresh Produce picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Lays-Potato-Chips.png"
+                    },
+                    {
+                        "id": 71,
+                        "slug": "bakery-items",
+                        "name": "Bakery Items",
+                        "short_description": "Browse Bakery Items picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Dairy Milk.png"
+                    },
+                    {
+                        "id": 72,
+                        "slug": "canned-foods",
+                        "name": "Canned Foods",
+                        "short_description": "Browse Canned Foods picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Cottage Cheese.png"
+                    },
+                    {
+                        "id": 73,
+                        "slug": "breakfast-foods",
+                        "name": "Breakfast Foods",
+                        "short_description": "Browse Breakfast Foods picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Bananas.png"
+                    },
+                    {
+                        "id": 74,
+                        "slug": "pet-supplies",
+                        "name": "Pet Supplies",
+                        "short_description": "Browse Pet Supplies picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/pet/Magic-CoCo-Coconut-Cat.png"
+                    },
+                    {
+                        "id": 75,
+                        "slug": "laundry-care",
+                        "name": "Laundry Care",
+                        "short_description": "Browse Laundry Care picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Grocery/Orange.png"
+                    }
+                ]
+            },
+            {
+                "id": 6,
+                "slug": "toys-games",
+                "name": "Toys & Games",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Toys-&-Games.png",
+                "banner": null,
+                "description": "Explore premium Toys & Games products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 76,
+                        "slug": "educational-toys",
+                        "name": "Educational Toys",
+                        "short_description": "Browse Educational Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Toy-Gun.png"
+                    },
+                    {
+                        "id": 77,
+                        "slug": "action-figures",
+                        "name": "Action Figures",
+                        "short_description": "Browse Action Figures picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+                    },
+                    {
+                        "id": 78,
+                        "slug": "board-games",
+                        "name": "Board Games",
+                        "short_description": "Browse Board Games picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Pinwheel.png"
+                    },
+                    {
+                        "id": 79,
+                        "slug": "puzzles",
+                        "name": "Puzzles",
+                        "short_description": "Browse Puzzles picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Toy-Gun.png"
+                    },
+                    {
+                        "id": 80,
+                        "slug": "remote-control-toys",
+                        "name": "Remote Control Toys",
+                        "short_description": "Browse Remote Control Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Scooter.png"
+                    },
+                    {
+                        "id": 81,
+                        "slug": "outdoor-play",
+                        "name": "Outdoor Play",
+                        "short_description": "Browse Outdoor Play picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Duck-toys.png"
+                    },
+                    {
+                        "id": 82,
+                        "slug": "dolls-playsets",
+                        "name": "Dolls & Playsets",
+                        "short_description": "Browse Dolls & Playsets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Kite-toys.png"
+                    },
+                    {
+                        "id": 83,
+                        "slug": "building-blocks",
+                        "name": "Building Blocks",
+                        "short_description": "Browse Building Blocks picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Scooter.png"
+                    },
+                    {
+                        "id": 84,
+                        "slug": "pretend-play",
+                        "name": "Pretend Play",
+                        "short_description": "Browse Pretend Play picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Pinwheel.png"
+                    },
+                    {
+                        "id": 85,
+                        "slug": "ride-on-toys",
+                        "name": "Ride On Toys",
+                        "short_description": "Browse Ride On Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Bicycle-toys.png"
+                    },
+                    {
+                        "id": 86,
+                        "slug": "stem-toys",
+                        "name": "STEM Toys",
+                        "short_description": "Browse STEM Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+                    },
+                    {
+                        "id": 87,
+                        "slug": "baby-toys",
+                        "name": "Baby Toys",
+                        "short_description": "Browse Baby Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Duck-toys.png"
+                    },
+                    {
+                        "id": 88,
+                        "slug": "card-games",
+                        "name": "Card Games",
+                        "short_description": "Browse Card Games picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Colorful-Plastic-Building-Blocks-Toy.png"
+                    },
+                    {
+                        "id": 89,
+                        "slug": "toy-vehicles",
+                        "name": "Toy Vehicles",
+                        "short_description": "Browse Toy Vehicles picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Car-toys.png"
+                    },
+                    {
+                        "id": 90,
+                        "slug": "musical-toys",
+                        "name": "Musical Toys",
+                        "short_description": "Browse Musical Toys picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Toy/Teddy-bear.png"
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "slug": "sports-outdoors",
+                "name": "Sports & Outdoors",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Icon/Sports-&-Outdo..png",
+                "banner": null,
+                "description": "Explore premium Sports & Outdoors products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 91,
+                        "slug": "fitness-equipment",
+                        "name": "Fitness Equipment",
+                        "short_description": "Browse Fitness Equipment picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Football.png"
+                    },
+                    {
+                        "id": 92,
+                        "slug": "sportswear",
+                        "name": "Sportswear",
+                        "short_description": "Browse Sportswear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sports-Fashion.png"
+                    },
+                    {
+                        "id": 93,
+                        "slug": "camping-gear",
+                        "name": "Camping Gear",
+                        "short_description": "Browse Camping Gear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Basket-ball.png"
+                    },
+                    {
+                        "id": 94,
+                        "slug": "cycling",
+                        "name": "Cycling",
+                        "short_description": "Browse Cycling picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bat.png"
+                    },
+                    {
+                        "id": 95,
+                        "slug": "team-sports",
+                        "name": "Team Sports",
+                        "short_description": "Browse Team Sports picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Wickets.png"
+                    },
+                    {
+                        "id": 96,
+                        "slug": "outdoor-accessories",
+                        "name": "Outdoor Accessories",
+                        "short_description": "Browse Outdoor Accessories picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sports-Fashion.png"
+                    },
+                    {
+                        "id": 97,
+                        "slug": "running-gear",
+                        "name": "Running Gear",
+                        "short_description": "Browse Running Gear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/BOB-MARTIN-Sensitive-Skin-Shampoo-with-tea-tree-oil.png"
+                    },
+                    {
+                        "id": 98,
+                        "slug": "yoga-supplies",
+                        "name": "Yoga Supplies",
+                        "short_description": "Browse Yoga Supplies picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sponge.png"
+                    },
+                    {
+                        "id": 99,
+                        "slug": "hiking-equipment",
+                        "name": "Hiking Equipment",
+                        "short_description": "Browse Hiking Equipment picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Innerwear.png"
+                    },
+                    {
+                        "id": 100,
+                        "slug": "fishing-gear",
+                        "name": "Fishing Gear",
+                        "short_description": "Browse Fishing Gear picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Meow-Meow-Can-Tuna-Topping-Chicken-in-Jelly-Cat-Wet-Food.png"
+                    },
+                    {
+                        "id": 101,
+                        "slug": "water-sports",
+                        "name": "Water Sports",
+                        "short_description": "Browse Water Sports picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Snowboard.png"
+                    },
+                    {
+                        "id": 102,
+                        "slug": "winter-sports",
+                        "name": "Winter Sports",
+                        "short_description": "Browse Winter Sports picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Shuttlecock.png"
+                    },
+                    {
+                        "id": 103,
+                        "slug": "exercise-machines",
+                        "name": "Exercise Machines",
+                        "short_description": "Browse Exercise Machines picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Snowboard.png"
+                    },
+                    {
+                        "id": 104,
+                        "slug": "sports-protection",
+                        "name": "Sports Protection",
+                        "short_description": "Browse Sports Protection picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Hockey-Stick.png"
+                    },
+                    {
+                        "id": 149,
+                        "slug": "sanitary-care",
+                        "name": "Sanitary Care",
+                        "short_description": "Browse Sanitary Care picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/223 Pcs Stem Learning Block Preschool Educational Toys.jpg"
+                    }
+                ]
+            },
+            {
+                "id": 11,
+                "slug": "jewelry-accessories",
+                "name": "Jewelry & Accessories",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/default/default.jpg",
+                "icon": "https://webreadyecommerce.razinsoft.com/storage/files/1/Jewelry & Accessories.png",
+                "banner": null,
+                "description": "Explore premium Jewelry & Accessories products chosen for quality, value, and everyday convenience.",
+                "sub_categories": [
+                    {
+                        "id": 151,
+                        "slug": "necklaces",
+                        "name": "Necklaces",
+                        "short_description": "Browse Necklaces picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+                    },
+                    {
+                        "id": 152,
+                        "slug": "earrings",
+                        "name": "Earrings",
+                        "short_description": "Browse Earrings picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Bags.png"
+                    },
+                    {
+                        "id": 153,
+                        "slug": "rings",
+                        "name": "Rings",
+                        "short_description": "Browse Rings picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+                    },
+                    {
+                        "id": 154,
+                        "slug": "bracelets",
+                        "name": "Bracelets",
+                        "short_description": "Browse Bracelets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Jewelry-Sets.png"
+                    },
+                    {
+                        "id": 155,
+                        "slug": "wallets",
+                        "name": "Wallets",
+                        "short_description": "Browse Wallets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Belts-&-Wallets.png"
+                    },
+                    {
+                        "id": 29,
+                        "slug": "sunglasses",
+                        "name": "Sunglasses",
+                        "short_description": "Browse Sunglasses picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Sunglasses.png"
+                    },
+                    {
+                        "id": 156,
+                        "slug": "anklets",
+                        "name": "Anklets",
+                        "short_description": "Browse Anklets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Winter-Clothing.png"
+                    },
+                    {
+                        "id": 157,
+                        "slug": "brooches",
+                        "name": "Brooches",
+                        "short_description": "Browse Brooches picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Nail-polish.png"
+                    },
+                    {
+                        "id": 158,
+                        "slug": "hair-accessories",
+                        "name": "Hair Accessories",
+                        "short_description": "Browse Hair Accessories picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Toner.png"
+                    },
+                    {
+                        "id": 159,
+                        "slug": "handbags",
+                        "name": "Handbags",
+                        "short_description": "Browse Handbags picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Handbag.png"
+                    },
+                    {
+                        "id": 160,
+                        "slug": "scarves",
+                        "name": "Scarves",
+                        "short_description": "Browse Scarves picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Cosmetics-Cream.png"
+                    },
+                    {
+                        "id": 161,
+                        "slug": "keychains",
+                        "name": "Keychains",
+                        "short_description": "Browse Keychains picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Facial-spray.png"
+                    },
+                    {
+                        "id": 162,
+                        "slug": "cufflinks",
+                        "name": "Cufflinks",
+                        "short_description": "Browse Cufflinks picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Eyeshadow.png"
+                    },
+                    {
+                        "id": 163,
+                        "slug": "luxury-accessories",
+                        "name": "Luxury Accessories",
+                        "short_description": "Browse Luxury Accessories picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg"
+                    },
+                    {
+                        "id": 164,
+                        "slug": "gift-sets",
+                        "name": "Gift Sets",
+                        "short_description": "Browse Gift Sets picks designed for reliable use, style, and smart shopping.",
+                        "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg"
+                    }
+                ]
+            }
+        ],
+        "shops": [
+            {
+                "id": 6,
+                "name": "Pickora",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/ag9zLjJJIJ8Wcprp3PpxLpyb5lqxmmS7TFSUArCt.png",
+                "total_products": 1,
+                "total_categories": 0,
+                "rating": 3.5,
+                "shop_status": "Offline",
+                "total_reviews": "23",
+                "latitude": "-9.320656",
+                "longitude": "158.22757"
+            },
+            {
+                "id": 2,
+                "name": "Demo Shop",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/aG7l4e6p7Bj3ZJnQMgJ4wulWe59LWvBakSgDwklh.png",
+                "total_products": 4,
+                "total_categories": 0,
+                "rating": 3,
+                "shop_status": "Offline",
+                "total_reviews": "22",
+                "latitude": "33.732409",
+                "longitude": "-90.092303"
+            },
+            {
+                "id": 1,
+                "name": "My Shop",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/zw4mG8143ZqRDeuVHyLRoRdc4QhNzckfY5z9Oq6s.png",
+                "total_products": 13,
+                "total_categories": 8,
+                "rating": 3,
+                "shop_status": "Online",
+                "total_reviews": "21",
+                "latitude": "43.520518",
+                "longitude": "36.238288"
+            },
+            {
+                "id": 4,
+                "name": "Auyora",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/bIg2W4r9KwhlhL2NdN14lAcw4M62PMtsV6Fwdcbv.png",
+                "total_products": 1,
+                "total_categories": 0,
+                "rating": 2.8,
+                "shop_status": "Offline",
+                "total_reviews": "13",
+                "latitude": "39.338953",
+                "longitude": "-129.394295"
+            },
+            {
+                "id": 3,
+                "name": "Shop Verse",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/XxP65diPM7r847JPi794ke1t5smSfmmpvpnkcMXL.png",
+                "total_products": 1,
+                "total_categories": 0,
+                "rating": 2.6,
+                "shop_status": "Offline",
+                "total_reviews": "19",
+                "latitude": "46.290372",
+                "longitude": "113.689732"
+            },
+            {
+                "id": 5,
+                "name": "NovaMart",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/W6dfHI82bCksZ58D4zFEzapLGreUezrAs30ylQWy.png",
+                "total_products": 1,
+                "total_categories": 0,
+                "rating": 2.6,
+                "shop_status": "Online",
+                "total_reviews": "16",
+                "latitude": "79.590819",
+                "longitude": "172.08192"
+            },
+            {
+                "id": 14,
+                "name": "ABCDEFGH",
+                "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                "banner": "https://webreadyecommerce.razinsoft.com/storage/shops/banner/mmw1QCTTFZhTN8owc1xDSHuUc4eS6jPSDKeSCJh1.png",
+                "total_products": 1,
+                "total_categories": 0,
+                "rating": 5,
+                "shop_status": "Offline",
+                "total_reviews": "0",
+                "latitude": "23.758363354088534",
+                "longitude": "90.38671048348742"
+            }
+        ],
+        "popular_products": [
+            {
+                "id": 12,
+                "slug": "quos-ducimus-molestias-delectus",
+                "is_digital": false,
+                "name": "Electric-Heater",
+                "short_description": "Eligendi aspernatur deleniti molestias est pariatur modi quas.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png",
+                "price": 111,
+                "discount_price": 111,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "1",
+                "total_sold": "8",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 48,
+                "slug": "maxime-laborum-inventore",
+                "is_digital": false,
+                "name": "Mini Charging Table Fan",
+                "short_description": "Eius minima ex ducimus laudantium provident voluptas et.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Fan.png",
+                "price": 39,
+                "discount_price": 39,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "2",
+                "total_sold": "3",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 2,
+                        "name": "Green",
+                        "color_code": "#00ff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 8,
+                    "name": "box"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 133,
+                "slug": "beatae-magni",
+                "is_digital": false,
+                "name": "Gold Neckless Set (22 Karat)",
+                "short_description": "Sunt mollitia vel illum doloribus hic.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg",
+                "price": 83.03,
+                "discount_price": 83.03,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "1",
+                "total_sold": "3",
+                "quantity": 99999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 17,
+                "slug": "totam-et-sit-alias",
+                "is_digital": false,
+                "name": "Winter-Coat",
+                "short_description": "Reprehenderit reiciendis exercitationem velit doloremque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png",
+                "price": 68.02,
+                "discount_price": 68.02,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "4",
+                "total_sold": "7",
+                "quantity": 100000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": "Gucci",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 33,
+                "slug": "dolorem-officia-ut-est",
+                "is_digital": false,
+                "name": "Vitamin D Serum (These Skincare Products)",
+                "short_description": "Eius cum sint magni minima rerum et quo mollitia.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/6/Vitamin C Serum (These Skincare Products).jpg",
+                "price": 26.24,
+                "discount_price": 26.24,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "4",
+                "total_sold": "4",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 4,
+                        "name": "Yellow",
+                        "color_code": "#ffff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 7,
+                    "name": "dozen"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 6,
+                    "name": "Pickora",
+                    "address": "4276 Watsica OrchardMedhurstbury, NY 72328-8766",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/LtPWevbPJOBd6zq2O73BjCK3Bo2h2jVXubWuKqZB.png",
+                    "rating": 3.5,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 131,
+                "slug": "ut-sunt-qui-vel",
+                "is_digital": false,
+                "name": "First Aid Kit 185-Piece Emergency Essentials",
+                "short_description": "Nemo ut error praesentium quidem.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/medic-1.jpg",
+                "price": 40.99,
+                "discount_price": 40.99,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "1",
+                "total_sold": "4",
+                "quantity": 100000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 4,
+                        "name": "Yellow",
+                        "color_code": "#ffff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            }
+        ],
+        "best_deal_products": [
+            {
+                "id": 143,
+                "slug": "et-nulla-sequi",
+                "is_digital": false,
+                "name": "Regal Eternity Moissanite Gold Ring",
+                "short_description": "Perspiciatis nisi laudantium assumenda et doloremque dolor.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/4/Regal Eternity Moissanite Diamond Ring.jpg",
+                "price": 69.34,
+                "discount_price": 69.34,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 1.7,
+                "total_reviews": "3",
+                "total_sold": "10",
+                "quantity": 1000000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 5,
+                        "name": "Black",
+                        "color_code": "#000000",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 12,
+                        "name": "Brown",
+                        "color_code": "#a52a2a",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 1,
+                    "name": "pcs"
+                },
+                "brand": "H&M",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 4,
+                    "name": "Auyora",
+                    "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                    "rating": 2.8,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 89,
+                "slug": "aut-vel",
+                "is_digital": false,
+                "name": "Roller-Blades",
+                "short_description": "Deserunt et vel corporis aliquam ut nihil.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Roller-blades.png",
+                "price": 49,
+                "discount_price": 49,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 3,
+                "total_reviews": "3",
+                "total_sold": "8",
+                "quantity": 99999999,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 3,
+                        "name": "Blue",
+                        "color_code": "#0000ff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 8,
+                        "name": "Multicolour",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 9,
+                    "name": "bottle"
+                },
+                "brand": "Gucci",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 2,
+                    "name": "Demo Shop",
+                    "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": false
+                }
+            },
+            {
+                "id": 12,
+                "slug": "quos-ducimus-molestias-delectus",
+                "is_digital": false,
+                "name": "Electric-Heater",
+                "short_description": "Eligendi aspernatur deleniti molestias est pariatur modi quas.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png",
+                "price": 111,
+                "discount_price": 111,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 5,
+                "total_reviews": "1",
+                "total_sold": "8",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 10,
+                        "name": "Pink",
+                        "color_code": "#ffc0cb",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 34,
+                "slug": "velit-voluptatem-rem-aut",
+                "is_digital": false,
+                "name": "Coconut Oil Shower Gel (300 ml)",
+                "short_description": "At quo et perspiciatis ipsum facilis neque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg",
+                "price": 27,
+                "discount_price": 27,
+                "discount_percentage": 0,
+                "discount_type": 1,
+                "discount": 0,
+                "rating": 1.5,
+                "total_reviews": "2",
+                "total_sold": "8",
+                "quantity": 1000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 6,
+                        "name": "White",
+                        "color_code": "#ffffff",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 4,
+                    "name": "ml"
+                },
+                "brand": null,
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 17,
+                "slug": "totam-et-sit-alias",
+                "is_digital": false,
+                "name": "Winter-Coat",
+                "short_description": "Reprehenderit reiciendis exercitationem velit doloremque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png",
+                "price": 68.02,
+                "discount_price": 68.02,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 4,
+                "total_reviews": "4",
+                "total_sold": "7",
+                "quantity": 100000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 3,
+                        "name": "L",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    },
+                    {
+                        "id": 6,
+                        "name": "XXXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 9,
+                        "name": "Grey",
+                        "color_code": "#808080",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 11,
+                        "name": "Purple",
+                        "color_code": "#800080",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 10,
+                    "name": "jar"
+                },
+                "brand": "Gucci",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            },
+            {
+                "id": 107,
+                "slug": "quia-et-eum",
+                "is_digital": false,
+                "name": "Full Face Flip Up Motorcycle Modular Helmet",
+                "short_description": "Ullam mollitia rerum autem ipsum quo quos neque.",
+                "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Helmet (1).jpg",
+                "price": 32.95,
+                "discount_price": 32.95,
+                "discount_percentage": 0,
+                "discount_type": 0,
+                "discount": 0,
+                "rating": 0,
+                "total_reviews": "0",
+                "total_sold": "6",
+                "quantity": 1000000000,
+                "is_favorite": false,
+                "sizes": [
+                    {
+                        "id": 1,
+                        "name": "S",
+                        "price": 0
+                    },
+                    {
+                        "id": 2,
+                        "name": "M",
+                        "price": 0
+                    },
+                    {
+                        "id": 4,
+                        "name": "XL",
+                        "price": 0
+                    },
+                    {
+                        "id": 5,
+                        "name": "XXL",
+                        "price": 0
+                    }
+                ],
+                "colors": [
+                    {
+                        "id": 2,
+                        "name": "Green",
+                        "color_code": "#00ff00",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 3,
+                        "name": "Blue",
+                        "color_code": "#0000ff",
+                        "price": 0,
+                        "img": ""
+                    },
+                    {
+                        "id": 7,
+                        "name": "Orange",
+                        "color_code": "#ffa500",
+                        "price": 0,
+                        "img": ""
+                    }
+                ],
+                "unit": {
+                    "id": 5,
+                    "name": "l"
+                },
+                "brand": "Adidas",
+                "is_preorder": false,
+                "is_prepay": false,
+                "shop": {
+                    "id": 1,
+                    "name": "My Shop",
+                    "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                    "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                    "rating": 3,
+                    "estimated_delivery_time": "3-4 days",
+                    "delivery_charge": 0,
+                    "last_online": true
+                }
+            }
+        ],
+        "just_for_you": {
+            "total": 22,
+            "products": [
+                {
+                    "id": 148,
+                    "slug": "macbook-air-m4-13",
+                    "is_digital": false,
+                    "name": "MacBook Air M4 (13\")",
+                    "short_description": "Elegant dark finish with all-day battery life.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/14/electronics/Screenshot_34.png",
+                    "price": 130000000,
+                    "discount_price": 123500000,
+                    "discount_percentage": 5,
+                    "discount_type": 0,
+                    "discount": 5,
+                    "rating": 0,
+                    "total_reviews": "0",
+                    "total_sold": "0",
+                    "quantity": 1000000,
+                    "is_favorite": false,
+                    "sizes": [],
+                    "colors": [
+                        {
+                            "id": 5,
+                            "name": "Black",
+                            "color_code": "#000000",
+                            "price": 0,
+                            "img": "https://webreadyecommerce.razinsoft.com/storage/files/14/electronics/Screenshot_34.png"
+                        }
+                    ],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": "Adidas",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 14,
+                        "name": "ABCDEFGH",
+                        "address": "shop@yopmail.com",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/ilS6Jhh8iHGoJFj5riixedLh8lFzrQBcJUTfo1oB.png",
+                        "rating": 5,
+                        "estimated_delivery_time": "2-3 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                },
+                {
+                    "id": 147,
+                    "slug": "adobe-after-effects-2025",
+                    "is_digital": true,
+                    "name": "Adobe After Effects-2025",
+                    "short_description": "Adobe After Effects 2025 \u2014 create stunning motion graphics, visual effects, and cinematic animations with professional precision",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/comic.png",
+                    "price": 700,
+                    "discount_price": 595,
+                    "discount_percentage": 15,
+                    "discount_type": 0,
+                    "discount": 15,
+                    "rating": 0,
+                    "total_reviews": "0",
+                    "total_sold": "0",
+                    "quantity": 1000000,
+                    "is_favorite": false,
+                    "sizes": [],
+                    "colors": [],
+                    "unit": null,
+                    "brand": "Adidas",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 143,
+                    "slug": "et-nulla-sequi",
+                    "is_digital": false,
+                    "name": "Regal Eternity Moissanite Gold Ring",
+                    "short_description": "Perspiciatis nisi laudantium assumenda et doloremque dolor.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/4/Regal Eternity Moissanite Diamond Ring.jpg",
+                    "price": 69.34,
+                    "discount_price": 69.34,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 1.7,
+                    "total_reviews": "3",
+                    "total_sold": "10",
+                    "quantity": 1000000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 5,
+                            "name": "Black",
+                            "color_code": "#000000",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 8,
+                            "name": "Multicolour",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 12,
+                            "name": "Brown",
+                            "color_code": "#a52a2a",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": "H&M",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 4,
+                        "name": "Auyora",
+                        "address": "6783 Anderson Mountain Suite 588West Justina, IL 98678-6676",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/9m1vU6LUdLTxt0M8tYOqijxmovCtDUdcXc8M7t7k.png",
+                        "rating": 2.8,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                },
+                {
+                    "id": 137,
+                    "slug": "nam-totam-modi-sint",
+                    "is_digital": false,
+                    "name": "Jewelry-Sets",
+                    "short_description": "Deleniti libero quia qui ex eligendi aut culpa.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/5/Jewelry-Sets.png",
+                    "price": 72.61,
+                    "discount_price": 72.61,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 0,
+                    "total_reviews": "0",
+                    "total_sold": "0",
+                    "quantity": 100000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 8,
+                            "name": "Multicolour",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 10,
+                            "name": "Pink",
+                            "color_code": "#ffc0cb",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 2,
+                        "name": "kg"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 5,
+                        "name": "NovaMart",
+                        "address": "82500 Tomasa GlensConnellyfort, AL 18497-0946",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/oGVpde6T9YZG2rPFku08YJo2MIU6uexiXePXSKuL.png",
+                        "rating": 2.6,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                },
+                {
+                    "id": 134,
+                    "slug": "quaerat-vel",
+                    "is_digital": false,
+                    "name": "Regal Eternity Moissanite Diamond Ring",
+                    "short_description": "Pariatur corrupti laboriosam est aliquam.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Regal Eternity Moissanite Diamond Ring.jpg",
+                    "price": 99,
+                    "discount_price": 99,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 0,
+                    "total_reviews": "0",
+                    "total_sold": "4",
+                    "quantity": 999999,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 2,
+                        "name": "Demo Shop",
+                        "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                },
+                {
+                    "id": 133,
+                    "slug": "beatae-magni",
+                    "is_digital": false,
+                    "name": "Gold Neckless Set (22 Karat)",
+                    "short_description": "Sunt mollitia vel illum doloribus hic.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg",
+                    "price": 83.03,
+                    "discount_price": 83.03,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 5,
+                    "total_reviews": "1",
+                    "total_sold": "3",
+                    "quantity": 99999999,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 131,
+                    "slug": "ut-sunt-qui-vel",
+                    "is_digital": false,
+                    "name": "First Aid Kit 185-Piece Emergency Essentials",
+                    "short_description": "Nemo ut error praesentium quidem.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/medic-1.jpg",
+                    "price": 40.99,
+                    "discount_price": 40.99,
+                    "discount_percentage": 0,
+                    "discount_type": 1,
+                    "discount": 0,
+                    "rating": 4,
+                    "total_reviews": "1",
+                    "total_sold": "4",
+                    "quantity": 100000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 4,
+                            "name": "Yellow",
+                            "color_code": "#ffff00",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 7,
+                            "name": "Orange",
+                            "color_code": "#ffa500",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 127,
+                    "slug": "qui-recusandae",
+                    "is_digital": false,
+                    "name": "Organifi Immunity - Organic Superfood",
+                    "short_description": "Voluptatem quisquam esse voluptatibus iure iusto illo.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/health -1.jpg",
+                    "price": 15.15,
+                    "discount_price": 15.15,
+                    "discount_percentage": 0,
+                    "discount_type": 1,
+                    "discount": 0,
+                    "rating": 2.8,
+                    "total_reviews": "4",
+                    "total_sold": "6",
+                    "quantity": 10000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 7,
+                            "name": "Orange",
+                            "color_code": "#ffa500",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 10,
+                            "name": "Pink",
+                            "color_code": "#ffc0cb",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 5,
+                        "name": "l"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 110,
+                    "slug": "cumque-rem",
+                    "is_digital": false,
+                    "name": "Car Audio Player",
+                    "short_description": "Consequatur earum dolorum in vitae unde.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Car audio-1.jpg",
+                    "price": 74.75,
+                    "discount_price": 74.75,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 1,
+                    "total_reviews": "1",
+                    "total_sold": "5",
+                    "quantity": 10000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 5,
+                            "name": "Black",
+                            "color_code": "#000000",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 8,
+                            "name": "Multicolour",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 10,
+                            "name": "Pink",
+                            "color_code": "#ffc0cb",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": "LG",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 107,
+                    "slug": "quia-et-eum",
+                    "is_digital": false,
+                    "name": "Full Face Flip Up Motorcycle Modular Helmet",
+                    "short_description": "Ullam mollitia rerum autem ipsum quo quos neque.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Helmet (1).jpg",
+                    "price": 32.95,
+                    "discount_price": 32.95,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 0,
+                    "total_reviews": "0",
+                    "total_sold": "6",
+                    "quantity": 1000000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 2,
+                            "name": "Green",
+                            "color_code": "#00ff00",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 3,
+                            "name": "Blue",
+                            "color_code": "#0000ff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 7,
+                            "name": "Orange",
+                            "color_code": "#ffa500",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 5,
+                        "name": "l"
+                    },
+                    "brand": "Adidas",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 97,
+                    "slug": "qui-qui-sapiente-est",
+                    "is_digital": false,
+                    "name": "Iron",
+                    "short_description": "Rerum repellat officia voluptates nostrum accusamus sint quibusdam.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/3/Iron.png",
+                    "price": 29.53,
+                    "discount_price": 29.53,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 1,
+                    "total_reviews": "1",
+                    "total_sold": "2",
+                    "quantity": 1000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 6,
+                            "name": "White",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 9,
+                            "name": "Grey",
+                            "color_code": "#808080",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 2,
+                        "name": "kg"
+                    },
+                    "brand": "Canon",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 3,
+                        "name": "Shop Verse",
+                        "address": "26467 Raven LakeCornellstad, CT 22189",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/FSVF2ASIOKiYRhVeLynPzUnoBuUODh6J0pJURkcd.png",
+                        "rating": 2.6,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                },
+                {
+                    "id": 89,
+                    "slug": "aut-vel",
+                    "is_digital": false,
+                    "name": "Roller-Blades",
+                    "short_description": "Deserunt et vel corporis aliquam ut nihil.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/2/Roller-blades.png",
+                    "price": 49,
+                    "discount_price": 49,
+                    "discount_percentage": 0,
+                    "discount_type": 1,
+                    "discount": 0,
+                    "rating": 3,
+                    "total_reviews": "3",
+                    "total_sold": "8",
+                    "quantity": 99999999,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 3,
+                            "name": "Blue",
+                            "color_code": "#0000ff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 8,
+                            "name": "Multicolour",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 10,
+                            "name": "Pink",
+                            "color_code": "#ffc0cb",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 9,
+                        "name": "bottle"
+                    },
+                    "brand": "Gucci",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 2,
+                        "name": "Demo Shop",
+                        "address": "8134 Bartoletti SpursNorth Kaylin, NE 75420",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/MAgC0I2DBfmltPzp2Bl4Lv9tLLKRmAAX0COBNzG4.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": false
+                    }
+                }
+            ]
+        },
+        "incoming_flash_sale": {
+            "id": 3,
+            "name": "CRASH DEAL",
+            "description": "Don't miss our Mega Flash Sale! Save up to 60% on thousands of products including electronics, fashion, beauty, home essentials, and fast nationwide delivery.",
+            "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/flash_sales/uqgVSJfj6wHsvhpUsUgBuRRN8GJkaSy8vQ5NmCj8.png",
+            "start_date": "2026-07-08 15:00:00",
+            "end_date": "2026-07-31 07:00:00",
+            "products": null
+        },
+        "running_flash_sale": {
+            "id": 1,
+            "name": "FLASH SALE",
+            "description": "Don't miss our Mega Flash Sale! Save up to 70% on thousands of products including electronics, fashion, beauty, home essentials, and fast nationwide delivery.",
+            "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/flash_sales/63R7nF1cVwBzLjXRaq7eQucJsdrfQy4acjFZOw2e.png",
+            "start_date": "2026-07-07 15:00:00",
+            "end_date": "2026-07-30 16:30:00",
+            "products": [
+                {
+                    "id": 12,
+                    "slug": "quos-ducimus-molestias-delectus",
+                    "is_digital": false,
+                    "name": "Electric-Heater",
+                    "short_description": "Eligendi aspernatur deleniti molestias est pariatur modi quas.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Electric-Heater.png",
+                    "price": 111,
+                    "discount_price": 111,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 5,
+                    "total_reviews": "1",
+                    "total_sold": "8",
+                    "quantity": 1000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 6,
+                            "name": "White",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 9,
+                            "name": "Grey",
+                            "color_code": "#808080",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 10,
+                            "name": "Pink",
+                            "color_code": "#ffc0cb",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 4,
+                        "name": "ml"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 34,
+                    "slug": "velit-voluptatem-rem-aut",
+                    "is_digital": false,
+                    "name": "Coconut Oil Shower Gel (300 ml)",
+                    "short_description": "At quo et perspiciatis ipsum facilis neque.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Coconut Oil Shower Gel.jpg",
+                    "price": 27,
+                    "discount_price": 27,
+                    "discount_percentage": 0,
+                    "discount_type": 1,
+                    "discount": 0,
+                    "rating": 1.5,
+                    "total_reviews": "2",
+                    "total_sold": "8",
+                    "quantity": 1000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 6,
+                            "name": "White",
+                            "color_code": "#ffffff",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 4,
+                        "name": "ml"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 131,
+                    "slug": "ut-sunt-qui-vel",
+                    "is_digital": false,
+                    "name": "First Aid Kit 185-Piece Emergency Essentials",
+                    "short_description": "Nemo ut error praesentium quidem.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/medic-1.jpg",
+                    "price": 40.99,
+                    "discount_price": 40.99,
+                    "discount_percentage": 0,
+                    "discount_type": 1,
+                    "discount": 0,
+                    "rating": 4,
+                    "total_reviews": "1",
+                    "total_sold": "4",
+                    "quantity": 100000000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 4,
+                            "name": "Yellow",
+                            "color_code": "#ffff00",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 7,
+                            "name": "Orange",
+                            "color_code": "#ffa500",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 133,
+                    "slug": "beatae-magni",
+                    "is_digital": false,
+                    "name": "Gold Neckless Set (22 Karat)",
+                    "short_description": "Sunt mollitia vel illum doloribus hic.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/Gold Nekless Set.jpg",
+                    "price": 83.03,
+                    "discount_price": 83.03,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 5,
+                    "total_reviews": "1",
+                    "total_sold": "3",
+                    "quantity": 99999999,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 1,
+                            "name": "S",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 4,
+                            "name": "XL",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [],
+                    "unit": {
+                        "id": 1,
+                        "name": "pcs"
+                    },
+                    "brand": null,
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                },
+                {
+                    "id": 17,
+                    "slug": "totam-et-sit-alias",
+                    "is_digital": false,
+                    "name": "Winter-Coat",
+                    "short_description": "Reprehenderit reiciendis exercitationem velit doloremque.",
+                    "thumbnail": "https://webreadyecommerce.razinsoft.com/storage/files/1/Items/winter-coat.png",
+                    "price": 68.02,
+                    "discount_price": 68.02,
+                    "discount_percentage": 0,
+                    "discount_type": 0,
+                    "discount": 0,
+                    "rating": 4,
+                    "total_reviews": "4",
+                    "total_sold": "7",
+                    "quantity": 100000,
+                    "is_favorite": false,
+                    "sizes": [
+                        {
+                            "id": 2,
+                            "name": "M",
+                            "price": 0
+                        },
+                        {
+                            "id": 3,
+                            "name": "L",
+                            "price": 0
+                        },
+                        {
+                            "id": 5,
+                            "name": "XXL",
+                            "price": 0
+                        },
+                        {
+                            "id": 6,
+                            "name": "XXXL",
+                            "price": 0
+                        }
+                    ],
+                    "colors": [
+                        {
+                            "id": 7,
+                            "name": "Orange",
+                            "color_code": "#ffa500",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 9,
+                            "name": "Grey",
+                            "color_code": "#808080",
+                            "price": 0,
+                            "img": ""
+                        },
+                        {
+                            "id": 11,
+                            "name": "Purple",
+                            "color_code": "#800080",
+                            "price": 0,
+                            "img": ""
+                        }
+                    ],
+                    "unit": {
+                        "id": 10,
+                        "name": "jar"
+                    },
+                    "brand": "Gucci",
+                    "is_preorder": false,
+                    "is_prepay": false,
+                    "shop": {
+                        "id": 1,
+                        "name": "My Shop",
+                        "address": "98993 Naomi ParkwayWest Brayanbury, TN 00504-2760",
+                        "logo": "https://webreadyecommerce.razinsoft.com/storage/shops/logo/vwVYVKThgYUkeyxnZOoOighYtIzGiuihbBjkUT5f.png",
+                        "rating": 3,
+                        "estimated_delivery_time": "3-4 days",
+                        "delivery_charge": 0,
+                        "last_online": true
+                    }
+                }
+            ]
+        }
+    }
+}
