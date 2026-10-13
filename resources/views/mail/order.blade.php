@@ -75,7 +75,7 @@
                                             <tr>
                                                 <td style="padding-bottom: 10px;">
                                                     <a href="{{ url('/') }}">
-                                                        <img src="{{ $generaleSetting?->logo ?? asset('assets/logo.png') }}"
+                                                        <img src="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}"
                                                             alt="{{ config('app.name') }}" style="width: 180px;"
                                                             loading="lazy" />
                                                     </a>

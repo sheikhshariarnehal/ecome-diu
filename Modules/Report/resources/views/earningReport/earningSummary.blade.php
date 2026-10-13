@@ -11,7 +11,7 @@
                     <div class="summary-card shadow-sm" id="printSection">
                         <!-- Header -->
                         <div class="text-center mb-4 pt-4 pb-4" style="background: #f6f7f9">
-                            <img src="{{ $generaleSetting?->logo ?? asset('assets/logo.png') }}" width="100"
+                            <img src="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}" width="100"
                                 class="mb-2" alt="Logo">
                             <div class="summary-title">{{ __('Earning Summary') }}</div>
                             <div class="summary-date">{{ $from }} - {{ $to }}</div>

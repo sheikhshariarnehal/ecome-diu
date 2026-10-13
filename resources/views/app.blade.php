@@ -3,7 +3,7 @@
 
     $title = $generaleSetting?->name ?? config('app.name', 'ReadyEcommerce');
     $favicon = $generaleSetting?->favicon ?? asset('assets/favicon.png');
-    $logo = $generaleSetting?->logo ?? asset('assets/logo.png');
+    $logo = $generaleSetting?->logo ?? asset('assets/logoWhite.png');
     $description = $generaleSetting?->web_footer_description ?? $title;
     $siteUrl = url('/');
     $metaPixelId = $generaleSetting?->meta_pixel_id ?: config('services.meta.pixel_id');

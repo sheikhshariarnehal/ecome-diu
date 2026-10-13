@@ -121,7 +121,7 @@
     <table class="main-header">
         <tr>
             <td class="logoSection">
-                <img src="{{ $generaleSetting?->logo ?? asset('assets/logo.png') }}" alt="{{ __('Logo') }}" width="120">
+                <img src="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}" alt="{{ __('Logo') }}" width="120">
             </td>
             <td class="companyInfo">
                 <h2 class="site-name">{{ __($generaleSetting?->name ?? config('app.name')) }}</h2>

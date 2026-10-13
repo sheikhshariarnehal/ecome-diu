@@ -60,7 +60,7 @@
 </head>
 <body>
     {{-- Static asset — the installer runs before the DB exists --}}
-    <img class="logo" src="{{ asset('assets/logo.png') }}" alt="{{ config('app.name', 'ReadyEcommerce') }}">
+    <img class="logo" src="{{ asset('assets/logoWhite.png') }}" alt="{{ config('app.name', 'ReadyEcommerce') }}">
 
     @php($current = $step ?? 1)
     <div class="steps">

@@ -179,44 +179,16 @@
                     {{ menu.name }}
                 </a>
             </template>
-
         </div>
 
-        <!-- Download our app -->
-        <!-- <div v-if="master.showDownloadApp" class="inline-block">
-            <Menu as="div" class="relative text-left" v-slot="{ open }">
-                <div>
-                    <MenuButton class="flex items-center gap-1 lg:gap-2 pr-1 lg:pr-3 p-3 rounded-lg bg-primary-50 text-primary border border-slate-200"
-                        :class="open ? 'bg-primary-100' : 'hover:bg-primary-100'">
-                        <DevicePhoneMobileIcon class="w-4 h-5" />
-                        <div class="text-sm xl:text-base font-normal leading-normal whitespace-nowrap">{{ $t('Download app') }}</div>
-                        <ChevronDownIcon class="w-4 h-4 transition" :class="open ? 'rotate-180' : ''" />
-                    </MenuButton>
-                </div>
-
-                <transition enter-active-class="transition ease-out duration-100"
-                    enter-from-class="transform opacity-0 scale-95" enter-to-class="transform opacity-100 scale-100"
-                    leave-active-class="transition ease-in duration-75"
-                    leave-from-class="transform opacity-100 scale-100" leave-to-class="transform opacity-0 scale-95">
-                    <MenuItems
-                        class="absolute right-0 z-10 mt-0 lg:w-full origin-top-right p-3 bg-white rounded-xl shadow border border-primary-300  ring-1 ring-black ring-opacity-5 focus:outline-none">
-                        <div class="flex-col flex gap-2">
-                            <MenuItem v-slot="{ active }">
-                            <button :class="active ? 'bg-gray-100 text-gray-900' : 'text-gray-700'" @click="playStore">
-                                <img :src="'/assets/icons/playStore.png'" alt="">
-                            </button>
-                            </MenuItem>
-
-                            <MenuItem v-slot="{ active }">
-                            <button :class="active ? 'bg-gray-100 text-gray-900' : 'text-gray-700'" @click="appStore">
-                                <img :src="'/assets/icons/appleStore.png'" alt="">
-                            </button>
-                            </MenuItem>
-                        </div>
-                    </MenuItems>
-                </transition>
-            </Menu>
-        </div> -->
+        <!-- Become a Seller button -->
+        <div class="hidden lg:flex items-center shrink-0">
+            <a href="/shop/register"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-primary-50 hover:bg-primary-100 dark:bg-slate-800 dark:hover:bg-slate-700 text-primary text-sm font-semibold transition border border-primary/20">
+                <BuildingStorefrontIcon class="w-4 h-4 text-primary" />
+                <span>{{ $t('Become a Seller') }}</span>
+            </a>
+        </div>
 
     </div>
 </template>
@@ -225,7 +197,7 @@
 import { computed, ref, watch } from 'vue'
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/vue'
 import { Popover, PopoverButton, PopoverPanel } from '@headlessui/vue'
-import { Bars3Icon, DevicePhoneMobileIcon, ChevronDownIcon, ChevronUpIcon, ChevronRightIcon, Squares2X2Icon } from '@heroicons/vue/24/outline'
+import { Bars3Icon, BuildingStorefrontIcon, DevicePhoneMobileIcon, ChevronDownIcon, ChevronUpIcon, ChevronRightIcon, Squares2X2Icon } from '@heroicons/vue/24/outline'
 import { useRouter, useRoute } from 'vue-router'
 
 import { useMaster } from "../stores/MasterStore";

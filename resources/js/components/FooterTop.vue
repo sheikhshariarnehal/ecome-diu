@@ -151,11 +151,11 @@ const master = useMaster();
 const { isDark } = useTheme();
 
 const currentFooterLogo = computed(() => {
-    if (isDark.value && master.darkLogo) {
-        return master.darkLogo;
+    if (isDark.value) {
+        return master.darkLogo || '/assets/logoBlack.png';
     }
 
-    return master.footerLogo;
+    return master.footerLogo || '/assets/logoWhite.png';
 });
 
 const [item0, item1, item2, item3] = [ref(false), ref(false), ref(false), ref(false)];

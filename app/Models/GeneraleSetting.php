@@ -64,7 +64,7 @@ class GeneraleSetting extends Model
 
     public function logo(): Attribute
     {
-        $logo = asset('assets/logo.png');
+        $logo = asset('assets/logoWhite.png');
         if ($this->mediaLogo && Storage::exists($this->mediaLogo->src)) {
             $logo = Storage::url($this->mediaLogo->src);
         }
@@ -88,7 +88,7 @@ class GeneraleSetting extends Model
 
     public function darkLogo(): Attribute
     {
-        $logo = asset('assets/logo.png');
+        $logo = asset('assets/logoBlack.png');
         if ($this->mediaDarkLogo && Storage::exists($this->mediaDarkLogo->src)) {
             $logo = Storage::url($this->mediaDarkLogo->src);
         }
@@ -112,7 +112,7 @@ class GeneraleSetting extends Model
 
     public function footerLogo(): Attribute
     {
-        $logo = asset('assets/logo.png');
+        $logo = asset('assets/logoWhite.png');
         if ($this->mediaFooterLogo && Storage::exists($this->mediaFooterLogo->src)) {
             $logo = Storage::url($this->mediaFooterLogo->src);
         }

@@ -16,16 +16,16 @@ class CurrencySeeder extends Seeder
 
         $currencies = [
             [
-                'name' => 'USD',
-                'symbol' => '$',
+                'name' => 'BDT',
+                'symbol' => '৳',
                 'rate' => 1,
                 'is_active' => true,
                 'is_default' => true,
             ],
             [
-                'name' => 'EUR',
-                'symbol' => '€',
-                'rate' => 1,
+                'name' => 'USD',
+                'symbol' => '$',
+                'rate' => 0.0083,
                 'is_active' => true,
                 'is_default' => false,
             ],

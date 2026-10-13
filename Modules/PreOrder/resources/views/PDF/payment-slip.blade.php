@@ -107,7 +107,7 @@
     <div class="container">
         <div class="header clearfix">
             <div class="logo-box">
-                <img src="{{ public_path('assets/logo.png') }}" class="logo" alt="Logo">
+                <img src="{{ public_path('assets/logoWhite.png') }}" class="logo" alt="Logo">
                 <p style="margin-top: 10px;">{{ config('app.url') }}</p>
             </div>
             <div class="business-details">

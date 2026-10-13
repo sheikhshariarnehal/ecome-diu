@@ -101,7 +101,7 @@
 <script setup>
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/vue'
 import { ChevronDownIcon } from '@heroicons/vue/20/solid'
-import { ArrowPathRoundedSquareIcon, FireIcon, MoonIcon, QuestionMarkCircleIcon, SunIcon, TruckIcon } from '@heroicons/vue/24/outline'
+import { ArrowPathRoundedSquareIcon, BuildingStorefrontIcon, FireIcon, MoonIcon, QuestionMarkCircleIcon, SunIcon, TruckIcon } from '@heroicons/vue/24/outline'
 import localization from '../localization';
 import { useTheme } from '../composables/useTheme';
 const { isDark, toggleTheme } = useTheme();
@@ -132,6 +132,12 @@ const utilityLinks = computed(() => [
         label: translate('Help Center'),
         href: '/contact-us',
         icon: QuestionMarkCircleIcon
+    },
+    {
+        key: 'seller',
+        label: translate('Become a Seller'),
+        href: '/shop/register',
+        icon: BuildingStorefrontIcon
     }
 ]);
 

@@ -43,14 +43,14 @@
                 @if (app()->isLocal())
                     <div class="d-flex justify-content-between align-items-center gap-2">
                         <span class="powerBy">Powered by <a class="text-primary text-decoration-none fw-bold"
-                                href="https://razinsoft.com/" target="_blank">RazinSoft</a>
+                                href="https://www.facebook.com/munna.hossain.780156" target="_blank">munna</a>
                             ©{{ date('Y') }}</span>
                         <span class="version fw-bold">v{{ config('app.version') }}</span>
                     </div>
                 @endif
 
                 <div class="text-center mt-4">
-                    <img src="{{ $generaleSetting?->logo ?? asset('assets/logo.png') }}" alt="" height="80"
+                    <img src="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}" alt="" height="80"
                         style="max-width: 100%">
                 </div>
 

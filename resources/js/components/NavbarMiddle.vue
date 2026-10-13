@@ -300,6 +300,15 @@
                                                     </a>
                                                 </div>
 
+                                                <!-- Become a Seller for mobile -->
+                                                <div class="w-full text-base">
+                                                    <a href="/shop/register"
+                                                        class="py-2 border-b-2 border-slate-200 dark:border-slate-700 flex items-center gap-2 font-medium text-primary">
+                                                        <BuildingStorefrontIcon class="w-5 h-5 text-primary" />
+                                                        <span>{{ $t('Become a Seller') }}</span>
+                                                    </a>
+                                                </div>
+
                                             </div>
                                         </div>
                                     </DialogPanel>
@@ -319,7 +328,7 @@
 
 <script setup>
 import { Dialog, DialogPanel, Menu, MenuButton, MenuItem, MenuItems, TransitionChild, TransitionRoot } from '@headlessui/vue'
-import { Bars3Icon, ChevronDownIcon, ChevronRightIcon, UserIcon, XMarkIcon } from '@heroicons/vue/24/outline'
+import { Bars3Icon, BuildingStorefrontIcon, ChevronDownIcon, ChevronRightIcon, UserIcon, XMarkIcon } from '@heroicons/vue/24/outline'
 import { MagnifyingGlassIcon } from '@heroicons/vue/24/solid'
 import { computed, ref, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -345,11 +354,11 @@ const search = ref('');
 const selectedCategory = ref('all');
 const showSearch = ref(false);
 const currentLogo = computed(() => {
-    if (isDark.value && master.darkLogo) {
-        return master.darkLogo;
+    if (isDark.value) {
+        return master.darkLogo || '/assets/logoBlack.png';
     }
 
-    return master.logo;
+    return master.logo || '/assets/logoWhite.png';
 });
 const selectedCategoryLabel = computed(() => {
     if (selectedCategory.value === 'all') {
