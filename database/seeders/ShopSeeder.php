@@ -26,7 +26,7 @@ class ShopSeeder extends Seeder
 
         $shop = Shop::factory()->create([
             'name' => 'Demo Shop',
-            'name_ar' => 'متجر تجريبي',
+            'name_ar' => 'ডেমো শপ',
             'user_id' => $user->id,
         ]);
         $shop->user->assignRole('shop');

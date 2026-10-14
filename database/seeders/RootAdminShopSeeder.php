@@ -19,7 +19,7 @@ class RootAdminShopSeeder extends Seeder
         Shop::factory()->create([
             'user_id' => $rootUser->id,
             'name' => 'My Shop',
-            'name_ar' => 'متجري',
+            'name_ar' => 'আমার শপ',
             'delivery_charge' => 0,
             'description' => 'My Shop Description',
             'status' => true,

@@ -181,15 +181,6 @@
             </template>
         </div>
 
-        <!-- Become a Seller button -->
-        <div class="hidden lg:flex items-center shrink-0">
-            <a href="/shop/register"
-                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-primary-50 hover:bg-primary-100 dark:bg-slate-800 dark:hover:bg-slate-700 text-primary text-sm font-semibold transition border border-primary/20">
-                <BuildingStorefrontIcon class="w-4 h-4 text-primary" />
-                <span>{{ $t('Become a Seller') }}</span>
-            </a>
-        </div>
-
     </div>
 </template>
 
@@ -197,7 +188,7 @@
 import { computed, ref, watch } from 'vue'
 import { Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/vue'
 import { Popover, PopoverButton, PopoverPanel } from '@headlessui/vue'
-import { Bars3Icon, BuildingStorefrontIcon, DevicePhoneMobileIcon, ChevronDownIcon, ChevronUpIcon, ChevronRightIcon, Squares2X2Icon } from '@heroicons/vue/24/outline'
+import { Bars3Icon, DevicePhoneMobileIcon, ChevronDownIcon, ChevronUpIcon, ChevronRightIcon, Squares2X2Icon } from '@heroicons/vue/24/outline'
 import { useRouter, useRoute } from 'vue-router'
 
 import { useMaster } from "../stores/MasterStore";

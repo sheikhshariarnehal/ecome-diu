@@ -41,10 +41,10 @@ class ProductSeeder extends Seeder
 
                     $product = Product::factory()->create([
                         'name' => Str::title($productName),
-                        'name_ar' => 'منتج تجريبي',
+                        'name_ar' => 'ডেমো পণ্য',
                         'slug' => Str::slug($productName),
-                        'short_description_ar' => 'وصف عربي مختصر للمنتج يوضح أهم المزايا بسرعة.',
-                        'description_ar' => 'هذا وصف عربي تجريبي للمنتج يساعد في اختبار الواجهة وعرض المحتوى متعدد اللغات.',
+                        'short_description_ar' => 'পণ্যের সংক্ষিপ্ত বিবরণ ও মূল বৈশিষ্ট্যসমূহ দ্রুত জানার জন্য।',
+                        'description_ar' => 'এই পণ্যটি উচ্চ গুণগত মানসম্পন্ন এবং প্রতিদিনের ব্যবহারের জন্য অত্যন্ত নির্ভরযোগ্য। চমৎকার স্থায়িত্ব এবং দীর্ঘস্থায়ী পারফরম্যান্স নিশ্চিত করে।',
                         'unit_id' => $units->random()?->id,
                     ]);
 
