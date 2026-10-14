@@ -31,7 +31,7 @@
                         class="flex flex-col items-center text-center group active:scale-95 transition-transform w-[78px]"
                     >
                         <!-- Rounded Tile with image covering tile -->
-                        <div class="w-[78px] h-[78px] rounded-[18px] bg-[#f2f3f5] dark:bg-slate-800 overflow-hidden flex items-center justify-center p-0 shadow-sm transition-all group-hover:opacity-90">
+                        <div class="w-[78px] h-[78px] rounded-lg bg-[#f2f3f5] dark:bg-slate-800 overflow-hidden flex items-center justify-center p-0 shadow-sm transition-all group-hover:opacity-90">
                             <img
                                 :src="category?.thumbnail || category?.icon"
                                 :alt="category?.name"
@@ -70,8 +70,8 @@
                         :key="`mob-skel-${i}`"
                         class="flex flex-col items-center text-center w-[78px]"
                     >
-                        <div class="w-[78px] h-[78px] rounded-[18px] bg-[#f2f3f5] dark:bg-slate-800 p-0 flex items-center justify-center overflow-hidden">
-                            <SkeletonLoader class="w-full h-full rounded-[18px]" />
+                        <div class="w-[78px] h-[78px] rounded-lg bg-[#f2f3f5] dark:bg-slate-800 p-0 flex items-center justify-center overflow-hidden">
+                            <SkeletonLoader class="w-full h-full rounded-lg" />
                         </div>
                         <SkeletonLoader class="w-14 h-3 rounded mt-1.5" />
                     </div>

@@ -47,19 +47,24 @@
                 </div>
             </div>
 
-            <div
-                class="support-strip hidden lg:grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 rounded-[14px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_8px_24px_rgba(15,23,42,0.06)]">
+            <!-- Support & Trust Strip (Desktop only: hidden on mobile) -->
+            <div v-if="supportItems && supportItems.length"
+                class="support-strip hidden lg:grid grid-cols-5 items-center col-span-1 rounded-[14px] bg-white dark:bg-slate-800 p-2 sm:p-2.5 xl:px-5 xl:py-2 shadow-[0_8px_24px_rgba(15,23,42,0.06)] border border-slate-100 dark:border-slate-700/60">
                 <div
                     v-for="item in supportItems"
                     :key="item.id"
-                    class="support-strip__item flex items-center gap-3 px-3 py-3 sm:px-4">
+                    class="support-strip__item flex items-center gap-2.5 xl:gap-3 px-2 xl:px-2.5 2xl:px-3 py-2.5">
                     <div
-                        class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary/10 via-white dark:via-slate-700 to-primary/5 ring-1 ring-slate-100 dark:ring-slate-600">
-                        <img :src="item.icon" class="w-6 h-6 shrink-0 object-contain" loading="lazy" alt="icon" />
+                        class="flex h-10 w-10 xl:h-11 xl:w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary/10 via-white dark:via-slate-700 to-primary/5 ring-1 ring-slate-100 dark:ring-slate-600 shadow-sm">
+                        <img :src="item.icon" class="w-5 h-5 shrink-0 object-contain" loading="lazy" :alt="item.title || 'icon'" />
                     </div>
-                    <div class="min-w-0">
-                        <div class="text-[15px] font-semibold text-slate-900 dark:text-white leading-tight">{{ item.title }}</div>
-                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-5">{{ item.description }}</div>
+                    <div class="min-w-0 flex-1">
+                        <div class="text-[13px] sm:text-[13.5px] xl:text-[14px] font-semibold text-slate-900 dark:text-white leading-tight break-words">
+                            {{ item.title }}
+                        </div>
+                        <div class="text-[11px] xl:text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-snug break-words">
+                            {{ item.description }}
+                        </div>
                     </div>
                 </div>
             </div>
@@ -83,9 +88,14 @@
                 </div>
             </div>
 
-            <div class="hidden lg:block rounded-[24px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_20px_48px_rgba(15,23,42,0.10)]">
-                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5">
-                    <SkeletonLoader v-for="i in 5" :key="`support-${i}`" class="w-full h-[84px] rounded-2xl" />
+            <!-- Desktop skeleton only -->
+            <div class="hidden lg:grid grid-cols-5 items-center col-span-1 rounded-[14px] bg-white dark:bg-slate-800 p-2 sm:p-2.5 xl:px-5 xl:py-2 shadow-[0_8px_24px_rgba(15,23,42,0.06)] border border-slate-100 dark:border-slate-700/60">
+                <div v-for="i in 5" :key="`support-skel-d-${i}`" class="flex items-center gap-3 px-2 xl:px-4 py-2.5">
+                    <SkeletonLoader class="w-12 h-12 rounded-full shrink-0" />
+                    <div class="space-y-1.5 flex-1">
+                        <SkeletonLoader class="h-4 w-3/4 rounded" />
+                        <SkeletonLoader class="h-3 w-1/2 rounded" />
+                    </div>
                 </div>
             </div>
         </div>
@@ -167,16 +177,25 @@ const isExternalUrl = (url) => /^https?:\/\//i.test(url);
     position: relative;
 }
 
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
     .support-strip__item:not(:last-child)::after {
         content: '';
         position: absolute;
         top: 50%;
         right: 0;
         width: 1px;
-        height: 42px;
+        height: 38px;
         transform: translateY(-50%);
-        background: linear-gradient(180deg, rgba(226, 232, 240, 0), rgba(226, 232, 240, 1), rgba(226, 232, 240, 0));
+        background: linear-gradient(180deg, rgba(226, 232, 240, 0), rgba(226, 232, 240, 0.9), rgba(226, 232, 240, 0));
+    }
+
+    .dark .support-strip__item:not(:last-child)::after {
+        background: linear-gradient(180deg, rgba(51, 65, 85, 0), rgba(51, 65, 85, 0.9), rgba(51, 65, 85, 0));
+    }
+
+    [dir="rtl"] .support-strip__item:not(:last-child)::after {
+        right: auto;
+        left: 0;
     }
 }
 </style>

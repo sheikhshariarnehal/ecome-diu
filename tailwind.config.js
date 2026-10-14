@@ -22,6 +22,9 @@ export default {
                 "primary-900": "var(--primary-900)",
                 "primary-950": "var(--primary-950)",
             },
+            fontFamily: {
+                sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            },
             screens: {
                 xs: "375px",
             },
