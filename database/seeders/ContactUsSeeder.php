@@ -16,7 +16,7 @@ class ContactUsSeeder extends Seeder
 
         ContactUs::create([
             'phone' => '+8801700000000',
-            'email' => 'support@readyecommerce.com',
+            'email' => 'suport@shopora.com',
             'whatsapp' => '+8801700000000',
             'messenger' => 'https://m.me/readyecommerce',
             'address' => 'Dhaka, Bangladesh',

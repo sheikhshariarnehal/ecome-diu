@@ -47,7 +47,7 @@ class HomeController extends Controller
                 return $query->where('shop_id', $rootShop->id);
             })->whereHas('products', function ($product) {
                 return $product->where('is_active', true);
-            })->orderBy('id')->take(12)->get();
+            })->orderBy('id')->take(16)->get();
 
         $popularProducts = ProductRepository::query()->isActive()
             ->when($shop, function ($query) use ($shop) {

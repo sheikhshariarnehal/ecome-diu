@@ -77,7 +77,7 @@ const getData = () => {
         ads.value = response.data.data.ads;
         banner.value = response.data.data.banners;
         supportItems.value = response.data.data.support_items;
-        categories.value = response.data.data.categories.slice(0, 12);
+        categories.value = response.data.data.categories.slice(0, 16);
         justForYou.value = response.data.data.just_for_you;
         popularProducts.value = response.data.data.popular_products;
         bestDealProducts.value = response.data.data.best_deal_products;

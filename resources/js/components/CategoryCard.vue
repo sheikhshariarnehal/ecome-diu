@@ -1,22 +1,21 @@
 <template>
-    <router-link :to="routeUrl" class="block w-full">
-        <div class="group flex flex-col items-center text-center gap-2.5 md:gap-3 py-2 px-1">
-            <div
-                class="category-card-circle relative flex items-center justify-center w-[68px] h-[68px] xs:w-[76px] xs:h-[76px] md:w-24 md:h-24 rounded-full overflow-hidden transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_18px_35px_rgba(15,23,42,0.12)]"
-            >
-                <img
-                    :src="imageSrc"
-                    :alt="props.category?.name"
-                    class="w-10 h-10 xs:w-11 xs:h-11 md:w-14 md:h-14 object-contain transition duration-500 group-hover:scale-110"
-                    loading="lazy"
-                />
-            </div>
-            <div
-                class="max-w-full text-slate-700 dark:text-slate-300 group-hover:text-primary transition-colors text-[11px] xs:text-xs md:text-sm font-semibold leading-4 md:leading-5 line-clamp-2 min-h-[2rem] md:min-h-[2.5rem]"
-            >
-                {{ props.category?.name }}
-            </div>
+    <router-link
+        :to="routeUrl"
+        class="category-cell group relative flex flex-col items-center justify-between text-center p-3 sm:p-4 bg-white dark:bg-slate-900 hover:bg-slate-50/80 dark:hover:bg-slate-800/60 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset min-h-[135px] sm:min-h-[150px] md:min-h-[160px]"
+    >
+        <div class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 flex items-center justify-center shrink-0 my-auto">
+            <img
+                :src="imageSrc"
+                :alt="props.category?.name"
+                class="max-w-full max-h-full object-contain transition-transform duration-200 ease-out group-hover:scale-105"
+                loading="lazy"
+            />
         </div>
+        <span
+            class="w-full text-slate-800 dark:text-slate-200 group-hover:text-primary transition-colors text-xs sm:text-[13px] md:text-sm font-normal sm:font-medium leading-tight line-clamp-2 min-h-[2rem] sm:min-h-[2.25rem] flex items-center justify-center tracking-tight mt-1.5 sm:mt-2"
+        >
+            {{ props.category?.name }}
+        </span>
     </router-link>
 </template>
 
@@ -35,17 +34,7 @@ const imageSrc = computed(() => props.category?.icon || props.category?.thumbnai
 
 onMounted(() => {
     if (route.name === 'shop-detail') {
-        routeUrl.value = `/shops/${route.params.id}/categories/${props.category?.id}`
+        routeUrl.value = `/shops/${route.params.id}/categories/${props.category?.id}`;
     }
 });
-
 </script>
-
-<style scoped>
-.category-card-circle {
-    background:
-        radial-gradient(circle at top, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.65) 45%, rgba(248, 250, 252, 0.95) 100%),
-        linear-gradient(135deg, #eef2ff 0%, #fff1f2 48%, #fef3c7 100%);
-    box-shadow: 0 10px 25px rgba(148, 163, 184, 0.18);
-}
-</style>
