@@ -1,6 +1,7 @@
 <template>
     <div class="bg-white dark:bg-slate-900">
-        <div class="main-container flex items-center justify-between gap-6 py-5 lg:gap-8">
+        <!-- Desktop Navbar (md and up) -->
+        <div class="hidden md:flex main-container items-center justify-between gap-6 py-5 lg:gap-8">
             <div class="flex min-w-0 flex-1 items-center lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[240px_minmax(0,1fr)] xl:gap-10">
                 <router-link to="/" class="shrink-0 lg:min-w-[220px]">
                     <img :src="currentLogo" alt="" class="h-8 w-auto lg:h-12">
@@ -89,7 +90,6 @@
                             {{ AuthStore.favoriteProducts }}
                         </span>
                     </div>
-                    <!-- <span class="text-sm font-semibold">{{ $t('Wishlist') }}</span> -->
                 </button>
 
                 <button
@@ -103,7 +103,6 @@
                             {{ basketStore.total }}
                         </span>
                     </div>
-                    <!-- <span class="text-sm font-semibold">{{ $t('Cart') }}</span> -->
                 </button>
 
                 <button
@@ -114,212 +113,284 @@
                     <div class="relative flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 transition group-hover:border-primary-200 group-hover:bg-primary-50">
                         <img :src="'/assets/icons/profile.svg'" class="h-6 w-6" />
                     </div>
-                    <!-- <span class="text-base font-medium">{{ $t('Login') }}</span> -->
                 </button>
 
                 <div v-else class="shrink-0">
                     <AuthUserDropdown />
                 </div>
             </div>
+        </div>
 
-            <!--******=== Mobile View Navbar ===********-->
-            <div class="relative flex items-center gap-4 md:hidden">
+        <!--******=== Mobile View Header (md:hidden) ===********-->
+        <div class="block md:hidden px-3.5 sm:px-6 pt-2.5 pb-2.5 space-y-2">
+            <!-- Row 1: [Hamburger + Logo] on left, [Cart button with badge] on right -->
+            <div class="flex items-center justify-between gap-3">
+                <!-- Left: Hamburger Menu + Brand Logo -->
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <button
+                        type="button"
+                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition active:scale-95 -ml-1 focus:outline-none"
+                        @click="mobileMenuOpen = true"
+                        aria-label="Open Navigation Menu">
+                        <Bars3Icon class="h-6 w-6" />
+                    </button>
 
-                <!-- Search Icon -->
-                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100" @click="toggleSearch">
-                    <MagnifyingGlassIcon class="h-5 w-5 text-slate-950" />
+                    <router-link to="/" class="flex items-center shrink-0 min-w-0">
+                        <img
+                            :src="currentLogo"
+                            alt="Logo"
+                            class="h-7 w-auto max-w-[150px] sm:max-w-[180px] object-contain"
+                        />
+                    </router-link>
                 </div>
 
-                <button class="pl-1" @click="master.basketCanvas = true">
-                    <div class="relative h-6 w-6">
-                        <img :src="'/assets/icons/bag.svg'" class="h-6 w-6 text-primary" />
-                        <span
-                            class="absolute -right-1 -top-1 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-xs font-bold text-white">
-                            {{ basketStore.total }}
-                        </span>
-                    </div>
+                <!-- Right: Cart button with circular styling and counter badge -->
+                <button
+                    type="button"
+                    class="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 shadow-xs hover:border-primary-300 dark:hover:border-primary-500 hover:text-primary transition active:scale-95 focus:outline-none"
+                    @click="master.basketCanvas = true"
+                    aria-label="Shopping Cart">
+                    <ShoppingCartIcon class="h-5 w-5" />
+                    <span
+                        class="absolute -right-1 -top-1 flex h-5 min-w-[20px] items-center justify-center rounded-full bg-primary px-1 text-[11px] font-bold text-white shadow-xs ring-2 ring-white dark:ring-slate-900">
+                        {{ basketStore.total }}
+                    </span>
                 </button>
+            </div>
 
-                <!-- search modal -->
-                <TransitionRoot as="template" :show="showSearch">
-                    <Dialog class="relative z-10" @close="showSearch = false">
-                    <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
-                        enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100"
-                        leave-to="opacity-0">
-                        <div class="fixed inset-0 bg-gray-500/75 transition-opacity" />
-                    </TransitionChild>
+            <!-- Row 2: Pill-shaped Full-Width Search Bar -->
+            <div class="relative w-full">
+                <form @submit.prevent="searchProducts()" class="relative flex items-center w-full">
+                    <input
+                        type="text"
+                        v-model="search"
+                        :placeholder="$t('Search product, brand, and more...')"
+                        class="w-full h-10 sm:h-11 pl-4 pr-12 rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-[14px] text-slate-800 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 shadow-xs focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all"
+                    />
 
-                    <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
-                        <div class="flex min-h-full items-center justify-center p-4 text-center sm:items-center sm:p-0">
-                            <TransitionChild as="template" enter="ease-out duration-300"
-                                enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
-                                enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
-                                leave-from="opacity-100 translate-y-0 sm:scale-100"
-                                leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
-                                <DialogPanel
-                                    class="relative transform overflow-hidden rounded-lg bg-white dark:bg-slate-800 text-left shadow-xl transition-all sm:my-8 w-full sm:w-full sm:max-w-lg">
-                                    <div class="bg-white dark:bg-slate-800 px-4 pb-2 pt-5">
-                                        <div class="w-full flex items-center justify-between mb-3 border-b dark:border-slate-700 pb-2">
-                                            <span class="text-slate-700 dark:text-slate-200">{{ $t('Search') }}</span>
-                                            <button type="button"
-                                                class="border border-slate-100 dark:border-slate-700 rounded-full p-1 outline-none"
-                                                @click="showSearch = false">
-                                                <XMarkIcon class="w-5 h-5 text-slate-950 dark:text-slate-200" />
+                    <!-- Clear text button -->
+                    <button
+                        v-if="search"
+                        type="button"
+                        @click="search = ''"
+                        class="absolute right-11 flex h-6 w-6 items-center justify-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition"
+                        aria-label="Clear search">
+                        <XMarkIcon class="h-4 w-4" />
+                    </button>
+
+                    <!-- Circular Primary Search Button pinned inside pill -->
+                    <button
+                        type="submit"
+                        class="absolute right-1 sm:right-1.5 flex h-8 w-8 sm:h-8.5 sm:w-8.5 items-center justify-center rounded-full bg-primary text-white shadow-xs hover:bg-primary-600 active:scale-95 transition-all focus:outline-none"
+                        aria-label="Search">
+                        <MagnifyingGlassIcon class="h-4 w-4" />
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tablet Search Modal (for toggleSearch) -->
+        <TransitionRoot as="template" :show="showSearch">
+            <Dialog class="relative z-50" @close="showSearch = false">
+                <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
+                    enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100"
+                    leave-to="opacity-0">
+                    <div class="fixed inset-0 bg-gray-500/75 transition-opacity" />
+                </TransitionChild>
+
+                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
+                    <div class="flex min-h-full items-center justify-center p-4 text-center sm:items-center sm:p-0">
+                        <TransitionChild as="template" enter="ease-out duration-300"
+                            enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
+                            enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
+                            leave-from="opacity-100 translate-y-0 sm:scale-100"
+                            leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
+                            <DialogPanel
+                                class="relative transform overflow-hidden rounded-lg bg-white dark:bg-slate-800 text-left shadow-xl transition-all sm:my-8 w-full sm:w-full sm:max-w-lg">
+                                <div class="bg-white dark:bg-slate-800 px-4 pb-2 pt-5">
+                                    <div class="w-full flex items-center justify-between mb-3 border-b dark:border-slate-700 pb-2">
+                                        <span class="text-slate-700 dark:text-slate-200">{{ $t('Search') }}</span>
+                                        <button type="button"
+                                            class="border border-slate-100 dark:border-slate-700 rounded-full p-1 outline-none"
+                                            @click="showSearch = false">
+                                            <XMarkIcon class="w-5 h-5 text-slate-950 dark:text-slate-200" />
+                                        </button>
+                                    </div>
+                                    <input type="text" v-model="search" :placeholder="$t('Search product')"
+                                        class="px-2 py-2.5 block rounded-lg border border-slate-200 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200 focus:border-primary w-full placeholder:text-gray-400 dark:placeholder:text-slate-500 outline-none text-base font-normal leading-normal"
+                                        @keyup.enter="showSearch = false; searchProducts()" />
+                                </div>
+                                <div class="bg-gray-50 dark:bg-slate-700 px-4 py-3">
+                                    <button type="button"
+                                        class="inline-flex w-full justify-center rounded-md bg-primary px-3 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary-600"
+                                        @click="showSearch = false; searchProducts()">
+                                        {{ $t('Search') }}
+                                    </button>
+                                </div>
+                            </DialogPanel>
+                        </TransitionChild>
+                    </div>
+                </div>
+            </Dialog>
+        </TransitionRoot>
+
+        <!-- Mobile Menu Canvas Drawer (Slides from Left) -->
+        <TransitionRoot as="template" :show="mobileMenuOpen">
+            <Dialog as="div" class="relative z-50" @close="mobileMenuOpen = false">
+                <TransitionChild as="template" enter="ease-in-out duration-300" enter-from="opacity-0"
+                    enter-to="opacity-100" leave="ease-in-out duration-300" leave-from="opacity-100"
+                    leave-to="opacity-0">
+                    <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity" />
+                </TransitionChild>
+
+                <div class="fixed inset-0 overflow-hidden">
+                    <div class="absolute inset-0 overflow-hidden">
+                        <div class="pointer-events-none fixed inset-y-0 flex max-w-full w-full sm:w-auto"
+                            :class="master.langDirection == 'rtl' ? 'right-0 sm:pl-10' : 'left-0 sm:pr-10'">
+                            <TransitionChild as="template"
+                                enter="transform transition ease-in-out duration-300"
+                                :enter-from="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'"
+                                enter-to="translate-x-0"
+                                leave="transform transition ease-in-out duration-300"
+                                leave-from="translate-x-0"
+                                :leave-to="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'">
+                                <DialogPanel class="pointer-events-auto relative w-screen max-w-full sm:max-w-sm">
+                                    <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 shadow-2xl p-4 sm:p-5">
+                                        <!-- Drawer Header -->
+                                        <div class="flex justify-between items-center pb-3 border-b border-slate-100 dark:border-slate-800">
+                                            <router-link to="/" class="flex items-center" @click="mobileMenuOpen = false">
+                                                <img :src="currentLogo" alt="Logo" class="h-6.5 w-auto max-w-[140px] object-contain" />
+                                            </router-link>
+                                            <button
+                                                class="w-8 h-8 flex justify-center items-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-full transition"
+                                                @click="mobileMenuOpen = false"
+                                                aria-label="Close menu">
+                                                <XMarkIcon class="w-5 h-5" />
                                             </button>
                                         </div>
-                                        <input type="text" v-model="search" :placeholder="$t('Search product')"
-                                            class="px-2 py-2.5 block rounded-lg border border-slate-200 dark:border-slate-600 dark:bg-slate-700 dark:text-slate-200 focus:border-primary w-full placeholder:text-gray-400 dark:placeholder:text-slate-500 outline-none text-base font-normal leading-normal"
-                                            @keyup.enter="showSearch = false; searchProducts()" />
-                                    </div>
-                                    <div class="bg-gray-50 dark:bg-slate-700 px-4 py-3">
-                                        <button type="button"
-                                            class="inline-flex w-full justify-center rounded-md bg-primary px-3 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary-600"
-                                            @click=" showSearch = false; searchProducts()">
-                                            {{ $t('Search') }}
-                                        </button>
+
+                                        <!-- Login / Profile Card -->
+                                        <div v-if="!AuthStore.user" class="mt-4">
+                                            <button
+                                                type="button"
+                                                class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
+                                                @click="showLoginDialog">
+                                                <div class="flex items-center gap-3">
+                                                    <div class="flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-primary">
+                                                        <UserIcon class="w-5 h-5" />
+                                                    </div>
+                                                    <div>
+                                                        <div class="text-sm font-semibold text-slate-800 dark:text-slate-100">{{ $t('Sign In / Register') }}</div>
+                                                        <div class="text-xs text-slate-500 dark:text-slate-400">{{ $t('Manage your orders & account') }}</div>
+                                                    </div>
+                                                </div>
+                                                <ChevronRightIcon class="w-5 h-5 text-slate-400" />
+                                            </button>
+                                        </div>
+
+                                        <div v-else class="mt-4 bg-slate-50 dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700">
+                                            <AuthUserDropdown />
+                                        </div>
+
+                                        <!-- Quick Action Cards: Wishlist & Cart -->
+                                        <div class="grid grid-cols-2 gap-2 mt-3">
+                                            <button
+                                                type="button"
+                                                class="flex items-center gap-2 p-2.5 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
+                                                @click="showWishlist()">
+                                                <img :src="'/assets/icons/heart.svg'" class="w-5 h-5 text-slate-600" />
+                                                <div class="min-w-0 flex-1">
+                                                    <div class="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">{{ $t('Wishlist') }}</div>
+                                                    <span class="text-[11px] font-bold text-primary">{{ AuthStore.favoriteProducts }} {{ $t('items') }}</span>
+                                                </div>
+                                            </button>
+
+                                            <button
+                                                type="button"
+                                                class="flex items-center gap-2 p-2.5 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
+                                                @click="showMyCart()">
+                                                <img :src="'/assets/icons/bag.svg'" class="w-5 h-5 text-slate-600" />
+                                                <div class="min-w-0 flex-1">
+                                                    <div class="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">{{ $t('My Cart') }}</div>
+                                                    <span class="text-[11px] font-bold text-primary">{{ basketStore.total }} {{ $t('items') }}</span>
+                                                </div>
+                                            </button>
+                                        </div>
+
+                                        <!-- Categories in Drawer -->
+                                        <div class="mt-4 border-t border-slate-100 dark:border-slate-800 pt-3">
+                                            <button
+                                                type="button"
+                                                class="flex w-full items-center justify-between py-2 text-sm font-semibold text-slate-900 dark:text-slate-100 hover:text-primary transition"
+                                                @click="showCategoriesInMenu = !showCategoriesInMenu">
+                                                <div class="flex items-center gap-2.5">
+                                                    <Squares2X2Icon class="h-4 w-4 text-primary" />
+                                                    <span>{{ $t('Categories') }}</span>
+                                                </div>
+                                                <ChevronDownIcon
+                                                    class="h-4 w-4 text-slate-400 transition-transform duration-200"
+                                                    :class="{ 'rotate-180': showCategoriesInMenu }"
+                                                />
+                                            </button>
+
+                                            <div v-show="showCategoriesInMenu" class="mt-1 space-y-0.5 max-h-56 overflow-y-auto pl-1 pr-1">
+                                                <div
+                                                    v-for="cat in master.categories"
+                                                    :key="`drawer-cat-${cat.id}`"
+                                                    @click="goToCategory(cat)"
+                                                    class="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition">
+                                                    <img :src="cat.icon || cat.thumbnail" class="h-5 w-5 rounded object-contain shrink-0" />
+                                                    <span class="truncate flex-1">{{ cat.name }}</span>
+                                                    <ChevronRightIcon class="h-3.5 w-3.5 text-slate-400" />
+                                                </div>
+                                                <router-link
+                                                    to="/categories"
+                                                    @click="mobileMenuOpen = false"
+                                                    class="flex items-center justify-between px-2.5 py-2 text-xs font-semibold text-primary hover:underline">
+                                                    <span>{{ $t('View All Categories') }}</span>
+                                                    <ChevronRightIcon class="h-3.5 w-3.5" />
+                                                </router-link>
+                                            </div>
+                                        </div>
+
+                                        <!-- Navigation Links -->
+                                        <div class="mt-3 border-t border-slate-100 dark:border-slate-800 pt-2 flex flex-col space-y-1">
+                                            <div class="px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                                                {{ $t('Navigation') }}
+                                            </div>
+                                            <div v-for="menu in master.menus" :key="menu.id">
+                                                <router-link
+                                                    v-if="!menu.is_external"
+                                                    :to="menu.url"
+                                                    @click="mobileMenuOpen = false"
+                                                    class="block rounded-lg px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                                                    {{ menu.name }}
+                                                </router-link>
+                                                <a
+                                                    v-else
+                                                    :href="menu.url"
+                                                    :target="menu.target"
+                                                    class="block rounded-lg px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                                                    {{ menu.name }}
+                                                </a>
+                                            </div>
+
+                                            <!-- Become a Seller for Mobile -->
+                                            <a
+                                                href="/shop/register"
+                                                class="flex items-center gap-2 rounded-lg px-2.5 py-2 text-sm font-semibold text-primary hover:bg-primary-50 dark:hover:bg-slate-800 transition">
+                                                <BuildingStorefrontIcon class="w-4 h-4 text-primary" />
+                                                <span>{{ $t('Become a Seller') }}</span>
+                                            </a>
+                                        </div>
                                     </div>
                                 </DialogPanel>
                             </TransitionChild>
                         </div>
                     </div>
-                </Dialog>
-                </TransitionRoot>
-
-                <!-- Menu Icon -->
-                <div class="flex h-10 w-10 items-center justify-end" @click="mobileMenuOpen = true">
-                    <Bars3Icon class="h-6 w-6 text-slate-950" />
                 </div>
-
-                <!-- Mobile Menu Canvas Drawer -->
-                <TransitionRoot as="template" :show="mobileMenuOpen">
-                    <Dialog as="div" class="relative z-10" @close="mobileMenuOpen = false">
-                    <TransitionChild as="template" enter="ease-in-out duration-500" enter-from="opacity-0"
-                        enter-to="opacity-100" leave="ease-in-out duration-500" leave-from="opacity-100"
-                        leave-to="opacity-0">
-                        <div class="fixed inset-0 bg-gray-500 bg-opacity-30 transition-opacity" />
-                    </TransitionChild>
-
-                    <div class="fixed inset-0 overflow-hidden">
-                        <div class="absolute inset-0 overflow-hidden">
-                            <div class="pointer-events-none fixed inset-y-0  flex max-w-full"
-                                :class="master.langDirection == 'rtl' ? 'left-0 sm:pr-10' : 'right-0 sm:pl-10'">
-                                <TransitionChild as="template"
-                                    enter="transform transition ease-in-out duration-500 sm:duration-700"
-                                    :enter-from="master.langDirection == 'rtl' ? '-translate-x-full' : 'translate-x-full'"
-                                    enter-to="translate-x-0"
-                                    leave="transform transition ease-in-out duration-500 sm:duration-700"
-                                    leave-from="translate-x-0"
-                                    :leave-to="master.langDirection == 'rtl' ? '-translate-x-full' : 'translate-x-full'">
-                                    <DialogPanel class="pointer-events-auto relative w-screen max-w-md">
-                                        <TransitionChild as="template" enter="ease-in-out duration-500"
-                                            enter-from="opacity-0" enter-to="opacity-100"
-                                            leave="ease-in-out duration-500" leave-from="opacity-100"
-                                            leave-to="opacity-0">
-                                            <div class="absolute left-0 top-0 -ml-8 flex pr-2 pt-4 sm:-ml-10 sm:pr-4">
-                                            </div>
-                                        </TransitionChild>
-                                        <div class="flex h-full flex-col overflow-y-scroll bg-white dark:bg-slate-900 shadow-xl p-4">
-
-                                            <div class="flex justify-between items-center">
-                                                <div
-                                                    class="text-slate-950 dark:text-white text-lg font-bold leading-normal tracking-tight">
-                                                    {{ $t('Menu') }}</div>
-                                                <button
-                                                    class="w-7 h-7 flex justify-center items-center bg-slate-100 dark:bg-slate-700 rounded-full"
-                                                    @click="mobileMenuOpen = false">
-                                                    <XMarkIcon class="w-5 h-5 text-slate-700 dark:text-slate-300" />
-                                                </button>
-                                            </div>
-
-                                            <!-- login button -->
-                                            <div v-if="!AuthStore.user" class="mt-5 p-2 bg-primary rounded-lg">
-                                                <div class="px-3 py-2.5 bg-white dark:bg-slate-800 rounded-md border border-slate-100 dark:border-slate-700 flex justify-between"
-                                                    @click="showLoginDialog">
-                                                    <div class="flex items-center gap-2">
-                                                        <UserIcon class="w-5 h-5 text-slate-600 dark:text-slate-300" />
-                                                        <div class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-tight">
-                                                            {{ $t('Login') }}
-                                                        </div>
-                                                    </div>
-                                                    <ChevronRightIcon class="w-5 h-5 text-slate-600 dark:text-slate-300" />
-                                                </div>
-                                            </div>
-
-                                            <div v-else class="bg-primary-100 dark:bg-slate-800 p-3 rounded-lg mt-5">
-                                                <AuthUserDropdown />
-                                            </div>
-
-                                            <div
-                                                class="p-2 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700 flex flex-col gap-1 mt-5">
-
-                                                <div class="flex justify-between items-center px-3 py-2.5 bg-white dark:bg-slate-700 rounded-md border border-slate-100 dark:border-slate-600 gap-2"
-                                                    @click="showWishlist()">
-                                                    <div class="flex items-center gap-2">
-                                                        <img :src="'/assets/icons/heart.svg'"
-                                                            class="w-5 h-5 text-slate-600" />
-                                                        <div class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-tight">
-                                                            {{ $t('Wishlist') }}
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="w-5 h-5 bg-red-500 rounded-3xl border border-white flex justify-center items-center text-white">
-                                                        <span class="text-white text-xs font-bold">
-                                                            {{ AuthStore.favoriteProducts }}
-                                                        </span>
-                                                    </div>
-                                                </div>
-
-                                                <div class="flex justify-between items-center px-3 py-2.5 bg-white dark:bg-slate-700 rounded-md border border-slate-100 dark:border-slate-600 gap-2"
-                                                    @click="showMyCart()">
-                                                    <div class="flex items-center gap-2">
-                                                        <img :src="'/assets/icons/bag.svg'"
-                                                            class="w-6 h-6 text-slate-600" />
-                                                        <div class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-tight">
-                                                            {{ $t('My Cart') }}
-                                                        </div>
-                                                    </div>
-                                                    <div
-                                                        class="w-5 h-5 bg-red-500 rounded-3xl border border-white flex justify-center items-center text-white">
-                                                        <span class="text-white text-xs font-bold">
-                                                            {{ basketStore.total }}
-                                                        </span>
-                                                    </div>
-                                                </div>
-                                            </div>
-
-                                            <div class="justify-start inline-flex grow flex-col mt-5 gap-2">
-
-                                                <div v-for="menu in master.menus" :key="menu.id" class="w-full  text-base">
-                                                    <router-link v-if="!menu.is_external" :to="menu.url"
-                                                        class="py-2 font-normal text-slate-600 dark:text-slate-300 border-b-2 border-slate-200 dark:border-slate-700 block">
-                                                        {{ menu.name }}
-                                                    </router-link>
-                                                    <a v-else :href="menu.url" :target="menu.target"
-                                                        class="py-2 border-b-2 border-slate-200 dark:border-slate-700 block font-normal text-slate-600 dark:text-slate-300">
-                                                        {{ menu.name }}
-                                                    </a>
-                                                </div>
-
-                                                <!-- Become a Seller for mobile -->
-                                                <div class="w-full text-base">
-                                                    <a href="/shop/register"
-                                                        class="py-2 border-b-2 border-slate-200 dark:border-slate-700 flex items-center gap-2 font-medium text-primary">
-                                                        <BuildingStorefrontIcon class="w-5 h-5 text-primary" />
-                                                        <span>{{ $t('Become a Seller') }}</span>
-                                                    </a>
-                                                </div>
-
-                                            </div>
-                                        </div>
-                                    </DialogPanel>
-                                </TransitionChild>
-                            </div>
-                        </div>
-                    </div>
-                </Dialog>
-                </TransitionRoot>
-            </div>
-        </div>
+            </Dialog>
+        </TransitionRoot>
     </div>
     <!-- Login Dialog Modal -->
     <LoginModal />
@@ -328,7 +399,7 @@
 
 <script setup>
 import { Dialog, DialogPanel, Menu, MenuButton, MenuItem, MenuItems, TransitionChild, TransitionRoot } from '@headlessui/vue'
-import { Bars3Icon, BuildingStorefrontIcon, ChevronDownIcon, ChevronRightIcon, UserIcon, XMarkIcon } from '@heroicons/vue/24/outline'
+import { Bars3Icon, BuildingStorefrontIcon, ChevronDownIcon, ChevronRightIcon, ShoppingCartIcon, Squares2X2Icon, UserIcon, XMarkIcon } from '@heroicons/vue/24/outline'
 import { MagnifyingGlassIcon } from '@heroicons/vue/24/solid'
 import { computed, ref, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
@@ -353,6 +424,9 @@ const t = localization.i18n.global.t;
 const search = ref('');
 const selectedCategory = ref('all');
 const showSearch = ref(false);
+const mobileMenuOpen = ref(false);
+const showCategoriesInMenu = ref(false);
+
 const currentLogo = computed(() => {
     if (isDark.value) {
         return master.darkLogo || '/assets/logoBlack.png';
@@ -386,6 +460,14 @@ const showWishlist = () => {
     router.push('/wishlist')
 }
 
+const goToCategory = (category) => {
+    mobileMenuOpen.value = false;
+    if (!category?.slug) {
+        return;
+    }
+    router.push({ name: 'products', query: { category_slug: category.slug } });
+};
+
 watch(() => route.path, () => {
     mobileMenuOpen.value = false;
     if (route.path == '/products') {
@@ -405,8 +487,6 @@ onMounted(() => {
         search.value = ''
     }
 });
-
-const mobileMenuOpen = ref(false);
 
 const showLoginDialog = () => {
     mobileMenuOpen.value = false;

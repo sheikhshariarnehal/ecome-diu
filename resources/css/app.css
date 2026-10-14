@@ -39,6 +39,19 @@ body {
     @apply bg-primary text-white border-primary hover:bg-primary;
 }
 
+/* Global Section Header Styles */
+.section-header {
+    @apply flex items-center justify-between gap-3 mb-4 sm:mb-5;
+}
+
+.section-title {
+    @apply text-slate-800 dark:text-slate-100 text-xl sm:text-2xl font-normal sm:font-medium tracking-tight leading-tight;
+}
+
+.section-view-all {
+    @apply inline-flex items-center gap-1 text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-primary text-xs sm:text-sm font-medium transition-colors shrink-0;
+}
+
 .vs__dropdown-toggle {
     padding: 9px 6px !important;
     border: 1px solid #E2E8F0 !important;

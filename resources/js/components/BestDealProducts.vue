@@ -1,15 +1,15 @@
 <template>
     <div class="main-container py-12">
-        <div v-if="!isLoading" class="flex justify-between items-center gap-4">
-            <div class="text-slate-800 dark:text-slate-100 text-lg md:text-xl font-semibold leading-9">{{ $t('Best Deal') }}</div>
+        <div v-if="!isLoading" class="section-header">
+            <h2 class="section-title">{{ $t('Best Deal') }}</h2>
 
-            <router-link to="/best-deal" class="flex items-center gap-1">
-                <div class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">{{ $t('View All') }}</div>
-                <ArrowRightIcon class="w-5 h-5 text-slate-600 dark:text-slate-400" />
+            <router-link to="/best-deal" class="section-view-all">
+                {{ $t('View All') }}
+                <ChevronRightIcon class="w-4 h-4" />
             </router-link>
         </div>
 
-        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-12 rounded-lg" />
+        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-4 sm:mb-5" />
 
         <div class="mt-8 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
             <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full">
@@ -24,7 +24,7 @@
 </template>
 
 <script setup>
-import { ArrowRightIcon } from '@heroicons/vue/24/outline';
+import { ChevronRightIcon } from '@heroicons/vue/20/solid';
 import ProductCard from './ProductCard.vue';
 import SkeletonLoader from './SkeletonLoader.vue';
 

@@ -1,11 +1,13 @@
 <template>
     <div class="main-container py-12">
 
-        <div v-if="!isLoading" class=" text-lg md:text-xl font-semibold leading-9">
-            {{ $t('Just For You') }}
+        <div v-if="!isLoading" class="section-header">
+            <h2 class="section-title">
+                {{ $t('Just For You') }}
+            </h2>
         </div>
         <!-- loading -->
-        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-12 rounded-lg" />
+        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-4 sm:mb-5" />
 
         <!-- Products -->
         <div v-if="!isLoading && products"

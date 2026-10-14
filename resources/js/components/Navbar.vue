@@ -1,8 +1,8 @@
 <template>
-    <div class="sticky top-0 bg-white dark:bg-slate-900 z-10 border-b border-transparent dark:border-slate-800">
+    <div class="sticky top-0 bg-white dark:bg-slate-900 z-30 border-b border-slate-100 dark:border-slate-800 shadow-xs">
         <NavbarMiddle />
         <div
-            class="transition-[height] duration-300 ease-out"
+            class="hidden md:block transition-[height] duration-300 ease-out"
             :class="showBottomNav ? 'overflow-visible' : 'overflow-hidden'"
             :style="{ height: showBottomNav ? `${bottomNavHeight}px` : '0px' }">
             <div ref="bottomNavRef">

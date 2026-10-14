@@ -7,7 +7,7 @@
                 <div class="flex items-center gap-2 overflow-hidden pt-4">
                     <SkeletonLoader class="w-60 h-4 rounded" />
                 </div>
-                <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 mt-6">
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8 mt-6">
                     <div class="lg:col-span-2">
                         <SkeletonLoader class="w-full h-[400px] rounded-2xl" />
                         <div class="flex gap-3 mt-3">
@@ -58,12 +58,12 @@
             </nav>
 
             <!-- Product + Tabs -->
-            <div class="mt-5 px-10">
+            <div class="mt-4 sm:mt-5">
 
                 <div>
 
                     <!-- Product section -->
-                    <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8">
 
                         <!-- Images column (40%) -->
                         <div class="lg:col-span-2">
@@ -75,7 +75,7 @@
                                     -{{ Math.round(discountPercentage) }}%
                                 </div>
                                 <swiper :spaceBetween="10" :thumbs="{ swiper: thumbsSwiper }" :modules="modules"
-                                    class="product-details-slider h-[448px]">
+                                    class="product-details-slider h-[340px] xs:h-[380px] sm:h-[420px] md:h-[448px]">
                                     <swiper-slide v-for="thumbnail in displayThumbnails" :key="thumbnail.id">
                                         <div v-if="thumbnail.thumbnail" class="zoom-container h-full"
                                             @mousemove="handleMouseMove" @mouseleave="resetZoom"

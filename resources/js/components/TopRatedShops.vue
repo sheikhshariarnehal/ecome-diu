@@ -1,17 +1,17 @@
 <template>
     <div class="main-container py-12">
-        <div v-if="!isLoading" class="flex justify-between items-center gap-4">
-            <div class="text-slate-800 dark:text-white text-lg md:text-xl font-semibold leading-9">
+        <div v-if="!isLoading" class="section-header">
+            <h2 class="section-title">
                 {{ $t('Top Rated Shops') }}
-            </div>
+            </h2>
 
-            <router-link to="/shops" class="flex items-center gap-1">
-                <div class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal">{{ $t('View All') }}</div>
-                <ArrowRightIcon class="w-5 h-5 text-slate-600 dark:text-slate-400" />
+            <router-link to="/shops" class="section-view-all">
+                {{ $t('View All') }}
+                <ChevronRightIcon class="w-4 h-4" />
             </router-link>
         </div>
 
-        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-12 rounded-lg" />
+        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-4 sm:mb-5" />
 
         <div class="mt-8 relative">
             <swiper v-if="!isLoading" :spaceBetween="16" :navigation="true" :modules="modules"
@@ -61,7 +61,7 @@
 </template>
 
 <script setup>
-import { ArrowRightIcon } from '@heroicons/vue/24/outline';
+import { ChevronRightIcon } from '@heroicons/vue/20/solid';
 import { StarIcon } from '@heroicons/vue/24/solid';
 import { Navigation } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/vue';

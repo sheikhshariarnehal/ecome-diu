@@ -3,22 +3,14 @@
         <div class="main-container py-12">
 
             <!-- Section Header -->
-            <div class="flex items-start justify-between mb-6">
-                <div>
-                    <div class="flex items-center gap-2 mb-2">
-                        <!-- <span class="w-2 h-2 rounded-full bg-red-500 flex-shrink-0"></span>
-                        <span class="text-red-500 text-xs font-bold uppercase tracking-[0.18em]">
-                            {{ $t('LIMITED TIME OFFER') }}
-                        </span> -->
-                    </div>
-                     <div class="text-slate-950 dark:text-white text-lg sm:text-lg md:text-xl font-semibold leading-tight">
-                        {{ $t('Flash Sale') }}
-                    </div>
-                </div>
+            <div class="section-header">
+                <h2 class="section-title">
+                    {{ $t('Flash Sale') }}
+                </h2>
                 <router-link :to="'/flash-sale/' + flashSale?.name?.toLowerCase().replace(/\s+/g, '-')"
-                    class="flex items-center gap-1.5 px-5 py-2 text-sm font-medium text-gray-700 dark:text-slate-300 hover:border-gray-500 hover:text-gray-900 transition-all duration-200 mt-1">
+                    class="section-view-all">
                     {{ $t('View All') }}
-                    <ArrowRightIcon class="w-4 h-4" />
+                    <ChevronRightIcon class="w-4 h-4" />
                 </router-link>
             </div>
 
@@ -182,7 +174,8 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue';
 import { useRouter } from 'vue-router';
-import { ArrowRightIcon, StarIcon, HeartIcon as HeartIconSolid } from '@heroicons/vue/24/solid';
+import { StarIcon, HeartIcon as HeartIconSolid } from '@heroicons/vue/24/solid';
+import { ChevronRightIcon } from '@heroicons/vue/20/solid';
 import { HeartIcon as HeartIconOutline } from '@heroicons/vue/24/outline';
 import { useToast } from 'vue-toastification';
 import { useBasketStore } from '../stores/BasketStore';

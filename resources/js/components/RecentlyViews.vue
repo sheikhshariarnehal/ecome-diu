@@ -1,8 +1,10 @@
 <template>
     <div v-if="!isLoading && props?.products?.length > 0" class="">
     <div class="main-container py-12">
-        <div class="text-slate-800 dark:text-slate-100 text-lg md:text-xl font-bold leading-9">
-            {{ $t('Recently Viewed') }}
+        <div class="section-header">
+            <h2 class="section-title">
+                {{ $t('Recently Viewed') }}
+            </h2>
         </div>
 
         <div class="mt-4" :dir="master.langDirection || 'ltr'">
@@ -18,8 +20,8 @@
     <!-- loading -->
     <div v-if="isLoading" class="">
     <div class="main-container py-12">
-        <div class="text-slate-800 dark:text-slate-100 text-lg md:text-3xl font-bold leading-9">
-            <SkeletonLoader class="w-[220px] h-10" />
+        <div class="section-header">
+            <SkeletonLoader class="w-[220px] h-8 rounded-lg" />
         </div>
         <div class="mt-4">
             <swiper :navigation="true" :modules="modules" :breakpoints="breakpoints" class="recentlyViewed" :loop="false">

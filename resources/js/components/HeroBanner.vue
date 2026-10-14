@@ -37,7 +37,7 @@
                     </swiper>
                 </div>
 
-                <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-5 overflow-hidden">
+                <div class="hidden lg:grid sm:grid-cols-2 lg:grid-cols-1 gap-5 overflow-hidden">
                     <div
                         v-for="ad in ads"
                         :key="ad.id"
@@ -48,7 +48,7 @@
             </div>
 
             <div
-                class="support-strip grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 rounded-[14px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_8px_24px_rgba(15,23,42,0.06)]">
+                class="support-strip hidden lg:grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 rounded-[14px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_8px_24px_rgba(15,23,42,0.06)]">
                 <div
                     v-for="item in supportItems"
                     :key="item.id"
@@ -76,14 +76,14 @@
                 <div class="w-full h-[200px] sm:h-[280px] md:h-[360px] lg:h-[420px] xl:h-[460px] rounded-[24px] overflow-hidden">
                     <SkeletonLoader class="w-full h-full rounded-[24px]" />
                 </div>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-5">
+                <div class="hidden lg:grid sm:grid-cols-2 lg:grid-cols-1 gap-5">
                     <div v-for="i in 2" :key="i" class="w-full h-[180px] rounded-[24px] overflow-hidden">
                         <SkeletonLoader class="w-full h-full rounded-[24px]" />
                     </div>
                 </div>
             </div>
 
-            <div class="rounded-[24px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_20px_48px_rgba(15,23,42,0.10)]">
+            <div class="hidden lg:block rounded-[24px] bg-white dark:bg-slate-800 px-3 sm:px-4 xl:px-5 py-2 shadow-[0_20px_48px_rgba(15,23,42,0.10)]">
                 <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5">
                     <SkeletonLoader v-for="i in 5" :key="`support-${i}`" class="w-full h-[84px] rounded-2xl" />
                 </div>

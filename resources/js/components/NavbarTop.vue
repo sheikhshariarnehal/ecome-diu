@@ -1,9 +1,9 @@
 <template>
     <div class="border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
-        <div class="main-container flex flex-col gap-3 py-3 text-slate-600 dark:text-slate-300 lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-center lg:gap-6 lg:py-2.5">
-            <div class="flex min-w-0 items-center gap-2 text-sm font-medium text-slate-700 dark:text-slate-300">
-                    <TruckIcon class="h-4 w-4 text-primary" />
-                    <span>{{ topMessage }}</span>
+        <div class="main-container flex items-center justify-end sm:justify-between gap-3 py-2 text-slate-600 dark:text-slate-300 lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-center lg:gap-6 lg:py-2.5">
+            <div class="hidden sm:flex min-w-0 items-center gap-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300 truncate">
+                    <TruckIcon class="h-4 w-4 text-primary shrink-0" />
+                    <span class="truncate">{{ topMessage }}</span>
             </div>
 
             <div class="hidden items-center justify-center gap-5 lg:flex">
@@ -20,11 +20,11 @@
                 </template>
             </div>
 
-            <div class="flex items-center gap-3 self-start sm:self-auto lg:justify-self-end lg:gap-4">
+            <div class="flex items-center gap-3 shrink-0 lg:justify-self-end lg:gap-4 text-xs sm:text-sm">
                 <Menu as="div" class="relative inline-block text-left">
                     <div>
                         <MenuButton
-                            class="inline-flex items-center gap-1 text-sm font-medium text-slate-700 dark:text-slate-300 transition-colors hover:text-primary">
+                            class="inline-flex items-center gap-1 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300 transition-colors hover:text-primary">
                             {{ currentLanguage }}
                             <ChevronDownIcon class="h-4 w-4" aria-hidden="true" />
                         </MenuButton>
@@ -56,7 +56,7 @@
                 <Menu as="div" class="relative inline-block text-left">
                     <div>
                         <MenuButton
-                            class="inline-flex items-center gap-1 text-sm font-medium text-slate-700 dark:text-slate-300 transition-colors hover:text-primary">
+                            class="inline-flex items-center gap-1 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300 transition-colors hover:text-primary">
                             {{ (master.selectedCurrency?.symbol || '$') + ' ' + (master.selectedCurrency?.name || 'USD') }}
                             <ChevronDownIcon class="h-4 w-4" aria-hidden="true" />
                         </MenuButton>
