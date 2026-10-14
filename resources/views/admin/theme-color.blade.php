@@ -45,7 +45,7 @@
                 <input type="hidden" name="primary_color" value="{{ $primary }}" id="primary_color" />
                 <input type="hidden" name="secondary_color" value="{{ $secondary }}" id="secondary_color" />
             </div>
-            @if (app()->environment('local'))
+            @if (!config('app.demo_mode', false))
                 @hasPermission('admin.themeColor.update')
                     <div class="card-footer d-flex justify-content-start">
                         <button type="submit" class="btn btn-primary py-2.5 px-3">

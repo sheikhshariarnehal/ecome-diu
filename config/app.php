@@ -23,6 +23,8 @@ return [
 
     'project_key' => 'ReadyEcommerce',
 
+    'demo_mode' => (bool) env('DEMO_MODE', false),
+
 
     /*
     |--------------------------------------------------------------------------

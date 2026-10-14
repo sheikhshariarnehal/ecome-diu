@@ -278,9 +278,9 @@
 
                     <div class="col-md-6 mt-4">
                         <div class="mt-4 d-flex align-items-center justify-content-center">
-                            <div class="logoRatio">
+                            <div class="logoRatio" style="background: #0f172a; padding: 4px;">
                                 <img id="previewFooterLogo"
-                                    src="{{ $generaleSetting?->footerLogo ?? 'https://placehold.co/200x50/png' }}"
+                                    src="{{ $generaleSetting?->footerLogo ?? asset('assets/logoWhite.png') }}"
                                     alt="" width="100%" loading="lazy" />
                             </div>
                         </div>
@@ -294,7 +294,7 @@
                         <div class="mt-2 d-flex align-items-center justify-content-center">
                             <div class="logoFav">
                                 <img id="footerQrCode"
-                                    src="{{ $generaleSetting?->footerQr ?? 'https://placehold.co/200x200/png' }}"
+                                    src="{{ $generaleSetting?->footerQr ?? asset('assets/images/scan.png') }}"
                                     alt="" width="100%" loading="lazy" />
                             </div>
                         </div>
@@ -307,7 +307,7 @@
                         <div class="mt-4 d-flex align-items-center justify-content-center">
                             <div class="logoRatio">
                                 <img id="previewFooterPaymentImg"
-                                    src="{{ $generaleSetting?->footerPaymentImg ?? 'https://placehold.co/200x50/png' }}"
+                                    src="{{ $generaleSetting?->footerPaymentImg ?? asset('assets/images/bulk-export-1.png') }}"
                                     alt="" width="100%" loading="lazy" />
                             </div>
                         </div>
@@ -321,7 +321,7 @@
                         <div class="mt-4 d-flex align-items-center justify-content-center">
                             <div class="logoRatio">
                                 <img id="previewFooterBgImage"
-                                    src="{{ $generaleSetting?->footerBgImage ?? 'https://placehold.co/600x150/png' }}"
+                                    src="{{ $generaleSetting?->footerBgImage ?? asset('assets/footer_bg.png') }}"
                                     alt="" width="100%" loading="lazy" />
                             </div>
                         </div>

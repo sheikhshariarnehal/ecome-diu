@@ -44,7 +44,7 @@ class ThemeColorController extends Controller
             return back()->with('error', __('Please generated color variants'));
         }
 
-        if (app()->environment('local')) {
+        if (config('app.demo_mode', false) || app()->environment('demo')) {
             return back()->with('demoMode', __('Sorry! You can not change color in demo mode'));
         }
 

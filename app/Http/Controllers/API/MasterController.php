@@ -149,7 +149,7 @@ class MasterController extends Controller
             'app_logo' => $generaleSetting?->appLogo ?? asset('assets/favicon.png'),
             'footer_qr' => $generaleSetting?->footerQr ?? null,
             'footer_payment_img' => $generaleSetting?->footerPaymentImg ?? null,
-            'footer_bg_image' => $generaleSetting?->footerBgImage ?? asset('assets/footer_bg.png'),
+            'footer_bg_image' => $generaleSetting?->footerBgImage,
             'social_links' => SocialLinkResource::collection($socialLinks),
             'theme_colors' => $themeColors,
             'pusher_app_key' => config('broadcasting.connections.pusher.key'),

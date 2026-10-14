@@ -124,7 +124,7 @@ class GeneraleSetting extends Model
 
     public function footerQr(): Attribute
     {
-        $qr = null;
+        $qr = asset('assets/images/scan.png');
         if ($this->mediaFooterQr && Storage::exists($this->mediaFooterQr->src)) {
             $qr = Storage::url($this->mediaFooterQr->src);
         }

@@ -15,7 +15,7 @@ class DemoModeMiddleware
      */
     public function handle(Request $request, Closure $next): Response
     {
-        if (app()->environment('local')) {
+        if (config('app.demo_mode', false) || app()->environment('demo')) {
             if ($request->is('api/*')) {
                 return response()->json([
                     'message' => __('You can not perform this action in demo mode'),
