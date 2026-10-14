@@ -255,138 +255,294 @@
                                 leave-from="translate-x-0"
                                 :leave-to="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'">
                                 <DialogPanel class="pointer-events-auto relative w-screen max-w-full sm:max-w-sm">
-                                    <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 shadow-2xl p-4 sm:p-5">
+                                    <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 shadow-2xl p-4 sm:p-5 pb-28">
                                         <!-- Drawer Header -->
                                         <div class="flex justify-between items-center pb-3 border-b border-slate-100 dark:border-slate-800">
                                             <router-link to="/" class="flex items-center" @click="mobileMenuOpen = false">
                                                 <img :src="currentLogo" alt="Logo" class="h-6.5 w-auto max-w-[140px] object-contain" />
                                             </router-link>
                                             <button
-                                                class="w-8 h-8 flex justify-center items-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-full transition"
+                                                class="w-8.5 h-8.5 flex justify-center items-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-full transition active:scale-95"
                                                 @click="mobileMenuOpen = false"
                                                 aria-label="Close menu">
                                                 <XMarkIcon class="w-5 h-5" />
                                             </button>
                                         </div>
 
-                                        <!-- Login / Profile Card -->
-                                        <div v-if="!AuthStore.user" class="mt-4">
-                                            <button
-                                                type="button"
-                                                class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
-                                                @click="showLoginDialog">
-                                                <div class="flex items-center gap-3">
-                                                    <div class="flex h-9 w-9 items-center justify-center rounded-full bg-primary/10 text-primary">
-                                                        <UserIcon class="w-5 h-5" />
+                                        <!-- User Profile Section -->
+                                        <!-- Case 1: Authenticated User (Profile Banner + 4-item Action Grid) -->
+                                        <div v-if="AuthStore.user" class="mt-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/60 p-3.5">
+                                            <div class="flex items-center justify-between gap-3">
+                                                <div class="flex items-center gap-3 min-w-0">
+                                                    <div class="relative shrink-0">
+                                                        <img
+                                                            :src="AuthStore.user?.profile_photo || '/assets/icons/profile.svg'"
+                                                            alt="User Avatar"
+                                                            class="h-11 w-11 rounded-full object-cover ring-2 ring-primary/20 bg-white dark:bg-slate-700"
+                                                        />
+                                                        <span class="absolute -bottom-0.5 -right-0.5 block h-3 w-3 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-800" />
                                                     </div>
-                                                    <div>
-                                                        <div class="text-sm font-semibold text-slate-800 dark:text-slate-100">{{ $t('Sign In / Register') }}</div>
-                                                        <div class="text-xs text-slate-500 dark:text-slate-400">{{ $t('Manage your orders & account') }}</div>
+                                                    <div class="min-w-0 flex-1">
+                                                        <div class="text-sm font-bold text-slate-900 dark:text-white truncate">
+                                                            {{ AuthStore.user?.name }}
+                                                        </div>
+                                                        <div class="text-xs text-slate-500 dark:text-slate-400 truncate">
+                                                            {{ AuthStore.user?.email || AuthStore.user?.phone || $t('Active Member') }}
+                                                        </div>
                                                     </div>
                                                 </div>
-                                                <ChevronRightIcon class="w-5 h-5 text-slate-400" />
-                                            </button>
-                                        </div>
 
-                                        <div v-else class="mt-4 bg-slate-50 dark:bg-slate-800 p-3 rounded-xl border border-slate-200 dark:border-slate-700">
-                                            <AuthUserDropdown />
-                                        </div>
-
-                                        <!-- Quick Action Cards: Wishlist & Cart -->
-                                        <div class="grid grid-cols-2 gap-2 mt-3">
-                                            <button
-                                                type="button"
-                                                class="flex items-center gap-2 p-2.5 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
-                                                @click="showWishlist()">
-                                                <img :src="'/assets/icons/heart.svg'" class="w-5 h-5 text-slate-600" />
-                                                <div class="min-w-0 flex-1">
-                                                    <div class="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">{{ $t('Wishlist') }}</div>
-                                                    <span class="text-[11px] font-bold text-primary">{{ AuthStore.favoriteProducts }} {{ $t('items') }}</span>
-                                                </div>
-                                            </button>
-
-                                            <button
-                                                type="button"
-                                                class="flex items-center gap-2 p-2.5 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-primary/40 transition text-left"
-                                                @click="showMyCart()">
-                                                <img :src="'/assets/icons/bag.svg'" class="w-5 h-5 text-slate-600" />
-                                                <div class="min-w-0 flex-1">
-                                                    <div class="text-xs font-semibold text-slate-700 dark:text-slate-200 truncate">{{ $t('My Cart') }}</div>
-                                                    <span class="text-[11px] font-bold text-primary">{{ basketStore.total }} {{ $t('items') }}</span>
-                                                </div>
-                                            </button>
-                                        </div>
-
-                                        <!-- Categories in Drawer -->
-                                        <div class="mt-4 border-t border-slate-100 dark:border-slate-800 pt-3">
-                                            <button
-                                                type="button"
-                                                class="flex w-full items-center justify-between py-2 text-sm font-semibold text-slate-900 dark:text-slate-100 hover:text-primary transition"
-                                                @click="showCategoriesInMenu = !showCategoriesInMenu">
-                                                <div class="flex items-center gap-2.5">
-                                                    <Squares2X2Icon class="h-4 w-4 text-primary" />
-                                                    <span>{{ $t('Categories') }}</span>
-                                                </div>
-                                                <ChevronDownIcon
-                                                    class="h-4 w-4 text-slate-400 transition-transform duration-200"
-                                                    :class="{ 'rotate-180': showCategoriesInMenu }"
-                                                />
-                                            </button>
-
-                                            <div v-show="showCategoriesInMenu" class="mt-1 space-y-0.5 max-h-56 overflow-y-auto pl-1 pr-1">
-                                                <div
-                                                    v-for="cat in master.categories"
-                                                    :key="`drawer-cat-${cat.id}`"
-                                                    @click="goToCategory(cat)"
-                                                    class="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer transition">
-                                                    <img :src="cat.icon || cat.thumbnail" class="h-5 w-5 rounded object-contain shrink-0" />
-                                                    <span class="truncate flex-1">{{ cat.name }}</span>
-                                                    <ChevronRightIcon class="h-3.5 w-3.5 text-slate-400" />
-                                                </div>
                                                 <router-link
-                                                    to="/categories"
+                                                    to="/profile"
                                                     @click="mobileMenuOpen = false"
-                                                    class="flex items-center justify-between px-2.5 py-2 text-xs font-semibold text-primary hover:underline">
-                                                    <span>{{ $t('View All Categories') }}</span>
-                                                    <ChevronRightIcon class="h-3.5 w-3.5" />
+                                                    class="shrink-0 p-1.5 text-slate-400 hover:text-primary transition rounded-lg hover:bg-white dark:hover:bg-slate-700"
+                                                    :title="$t('Edit Profile')">
+                                                    <ChevronRightIcon class="w-4 h-4" />
                                                 </router-link>
+                                            </div>
+
+                                            <!-- Compact 4-Action Grid: Dashboard, Orders, Profile, Log Out -->
+                                            <div class="grid grid-cols-4 gap-1.5 pt-3 mt-3 border-t border-slate-200/70 dark:border-slate-700/60">
+                                                <router-link
+                                                    to="/dashboard"
+                                                    @click="mobileMenuOpen = false"
+                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
+                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
+                                                        <Squares2X2Icon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Dashboard') }}</span>
+                                                </router-link>
+
+                                                <router-link
+                                                    to="/order-history"
+                                                    @click="mobileMenuOpen = false"
+                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
+                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
+                                                        <ArchiveBoxIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Orders') }}</span>
+                                                </router-link>
+
+                                                <router-link
+                                                    to="/profile"
+                                                    @click="mobileMenuOpen = false"
+                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
+                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
+                                                        <UserIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Profile') }}</span>
+                                                </router-link>
+
+                                                <button
+                                                    type="button"
+                                                    @click="confirmLogout"
+                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-950/30 text-rose-600 dark:text-rose-400 transition group text-center">
+                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-rose-500 group-hover:scale-105 transition">
+                                                        <ArrowRightOnRectangleIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Log Out') }}</span>
+                                                </button>
                                             </div>
                                         </div>
 
-                                        <!-- Navigation Links -->
-                                        <div class="mt-3 border-t border-slate-100 dark:border-slate-800 pt-2 flex flex-col space-y-1">
+                                        <!-- Case 2: Guest / Unauthenticated Banner -->
+                                        <div v-else class="mt-3.5 rounded-2xl bg-gradient-to-br from-primary/10 via-primary/5 to-slate-50 dark:from-slate-800 dark:via-slate-800 dark:to-slate-800/50 border border-primary/20 dark:border-slate-700/60 p-4">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center shrink-0 shadow-sm shadow-primary/30">
+                                                    <UserIcon class="w-5 h-5 shrink-0" />
+                                                </div>
+                                                <div class="min-w-0 flex-1">
+                                                    <div class="text-sm font-bold text-slate-900 dark:text-white truncate">
+                                                        {{ $t('Welcome to') }} {{ master.appName || 'Shopora' }}
+                                                    </div>
+                                                    <div class="text-xs text-slate-500 dark:text-slate-400 truncate">
+                                                        {{ $t('Sign in for exclusive deals & orders') }}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <button
+                                                type="button"
+                                                class="mt-3 w-full py-2.5 px-4 rounded-xl bg-primary text-white text-xs font-semibold hover:brightness-105 active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-sm shadow-primary/30"
+                                                @click="showLoginDialog">
+                                                <span>{{ $t('Sign In / Register') }}</span>
+                                                <ChevronRightIcon class="w-4 h-4 shrink-0" />
+                                            </button>
+                                        </div>
+
+                                        <!-- Quick Action Chips: Wishlist & Cart -->
+                                        <div class="grid grid-cols-2 gap-2.5 mt-3">
+                                            <button
+                                                type="button"
+                                                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 hover:border-rose-300 dark:hover:border-rose-900/50 hover:bg-rose-50/40 dark:hover:bg-rose-950/20 transition-all text-left group"
+                                                @click="showWishlist()">
+                                                <div class="flex items-center gap-2.5 min-w-0">
+                                                    <div class="w-8 h-8 rounded-lg bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                                                        <HeartIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <div class="min-w-0">
+                                                        <div class="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate">{{ $t('Wishlist') }}</div>
+                                                        <div class="text-[11px] text-slate-500 dark:text-slate-400">{{ $t('Saved items') }}</div>
+                                                    </div>
+                                                </div>
+                                                <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-rose-100 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 shrink-0">
+                                                    {{ AuthStore.favoriteProducts || 0 }}
+                                                </span>
+                                            </button>
+
+                                            <button
+                                                type="button"
+                                                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 hover:border-primary/40 hover:bg-primary/5 transition-all text-left group"
+                                                @click="showMyCart()">
+                                                <div class="flex items-center gap-2.5 min-w-0">
+                                                    <div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                                                        <ShoppingBagIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    </div>
+                                                    <div class="min-w-0">
+                                                        <div class="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate">{{ $t('My Cart') }}</div>
+                                                        <div class="text-[11px] text-slate-500 dark:text-slate-400">{{ $t('In your basket') }}</div>
+                                                    </div>
+                                                </div>
+                                                <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-primary/10 text-primary shrink-0">
+                                                    {{ basketStore.total || 0 }}
+                                                </span>
+                                            </button>
+                                        </div>
+
+
+
+                                        <!-- Main Navigation Links -->
+                                        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col space-y-1">
                                             <div class="px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
-                                                {{ $t('Navigation') }}
+                                                {{ $t('Explore') }}
                                             </div>
                                             <div v-for="menu in master.menus" :key="menu.id">
                                                 <router-link
                                                     v-if="!menu.is_external"
                                                     :to="menu.url"
                                                     @click="mobileMenuOpen = false"
-                                                    class="block rounded-lg px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                                                    {{ menu.name }}
+                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium transition"
+                                                    :class="isRouteActive(menu.url)
+                                                        ? 'bg-primary/10 text-primary font-semibold'
+                                                        : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'">
+                                                    <div
+                                                        class="w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-colors"
+                                                        :class="isRouteActive(menu.url)
+                                                            ? 'bg-primary text-white shadow-xs'
+                                                            : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:text-slate-800 dark:group-hover:text-white'">
+                                                        <component
+                                                            :is="getMenuIcon(menu.name, menu.url)"
+                                                            class="w-4 h-4 shrink-0"
+                                                            style="width: 16px; height: 16px;"
+                                                        />
+                                                    </div>
+                                                    <span class="truncate flex-1">{{ menu.name }}</span>
+                                                    <ChevronRightIcon
+                                                        class="w-4 h-4 shrink-0 transition-colors"
+                                                        :class="isRouteActive(menu.url) ? 'text-primary' : 'text-slate-300 dark:text-slate-600 group-hover:text-slate-400'"
+                                                    />
                                                 </router-link>
                                                 <a
                                                     v-else
                                                     :href="menu.url"
                                                     :target="menu.target"
-                                                    class="block rounded-lg px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                                                    {{ menu.name }}
+                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+                                                    <div class="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center shrink-0 group-hover:text-slate-800 dark:group-hover:text-white">
+                                                        <component
+                                                            :is="getMenuIcon(menu.name, menu.url)"
+                                                            class="w-4 h-4 shrink-0"
+                                                            style="width: 16px; height: 16px;"
+                                                        />
+                                                    </div>
+                                                    <span class="truncate flex-1">{{ menu.name }}</span>
+                                                    <ChevronRightIcon class="w-4 h-4 text-slate-300 dark:text-slate-600 shrink-0 group-hover:text-slate-400" />
                                                 </a>
                                             </div>
+                                        </div>
 
-                                            <!-- Become a Seller for Mobile -->
+                                        <!-- Become a Seller Banner -->
+                                        <div class="mt-4 pt-2">
                                             <a
                                                 href="/shop/register"
-                                                class="flex items-center gap-2 rounded-lg px-2.5 py-2 text-sm font-semibold text-primary hover:bg-primary-50 dark:hover:bg-slate-800 transition">
-                                                <BuildingStorefrontIcon class="w-4 h-4 text-primary" />
-                                                <span>{{ $t('Become a Seller') }}</span>
+                                                class="flex items-center gap-3 p-3 rounded-xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent dark:from-amber-500/20 dark:via-slate-800 dark:to-slate-800 border border-amber-500/20 dark:border-amber-500/30 hover:border-amber-500/40 transition group">
+                                                <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm shadow-amber-500/30 group-hover:scale-105 transition-transform">
+                                                    <BuildingStorefrontIcon class="w-5 h-5" />
+                                                </div>
+                                                <div class="min-w-0 flex-1">
+                                                    <div class="text-xs font-bold text-slate-900 dark:text-white">
+                                                        {{ $t('Become a Seller') }}
+                                                    </div>
+                                                    <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                                                        {{ $t('Start selling on Shopora today') }}
+                                                    </div>
+                                                </div>
+                                                <ChevronRightIcon class="w-4 h-4 text-amber-600 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform" />
                                             </a>
                                         </div>
                                     </div>
                                 </DialogPanel>
                             </TransitionChild>
                         </div>
+                    </div>
+                </div>
+            </Dialog>
+        </TransitionRoot>
+
+        <!-- Logout Confirmation Modal (Mobile Drawer) -->
+        <TransitionRoot as="template" :show="logoutModal">
+            <Dialog as="div" class="relative z-60" @close="logoutModal = false">
+                <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0" enter-to="opacity-100"
+                    leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
+                    <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity" />
+                </TransitionChild>
+
+                <div class="fixed inset-0 z-60 w-screen overflow-y-auto">
+                    <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
+                        <TransitionChild as="template" enter="ease-out duration-300"
+                            enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
+                            enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
+                            leave-from="opacity-100 translate-y-0 sm:scale-100"
+                            leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
+                            <DialogPanel
+                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-2xl ring-1 ring-black/5 transition-all sm:my-8 w-full max-w-sm">
+
+                                <button type="button"
+                                    class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors"
+                                    @click="logoutModal = false">
+                                    <XMarkIcon class="w-5 h-5" />
+                                </button>
+
+                                <div class="p-6 text-center">
+                                    <div class="relative w-16 h-16 mx-auto flex justify-center items-center">
+                                        <span class="absolute inset-0 rounded-full bg-red-500/10 animate-ping"></span>
+                                        <div class="relative w-14 h-14 rounded-full bg-gradient-to-br from-red-500 to-red-600 flex justify-center items-center shadow-lg shadow-red-500/30 text-white">
+                                            <ArrowRightOnRectangleIcon class="w-6 h-6" />
+                                        </div>
+                                    </div>
+
+                                    <div class="mt-4 text-slate-900 dark:text-white text-xl font-bold">
+                                        {{ $t('Log Out') }}?
+                                    </div>
+
+                                    <div class="mt-2 text-slate-500 dark:text-slate-400 text-xs font-normal leading-relaxed">
+                                        {{ $t('Are you sure you want to log out? You will need to sign in again to access your account') }}.
+                                    </div>
+
+                                    <div class="flex justify-between items-center gap-3 mt-6">
+                                        <button
+                                            class="grow text-slate-700 dark:text-slate-200 text-xs font-semibold py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition"
+                                            @click="logoutModal = false">
+                                            {{ $t('Cancel') }}
+                                        </button>
+
+                                        <button
+                                            class="grow text-white bg-gradient-to-br from-red-500 to-red-600 text-xs font-semibold py-3 px-4 rounded-xl shadow-md shadow-red-500/30 hover:brightness-105 active:scale-[0.98] transition"
+                                            @click="handleLogout">
+                                            {{ $t('Yes, Log Out') }}
+                                        </button>
+                                    </div>
+                                </div>
+                            </DialogPanel>
+                        </TransitionChild>
                     </div>
                 </div>
             </Dialog>
@@ -399,10 +555,28 @@
 
 <script setup>
 import { Dialog, DialogPanel, Menu, MenuButton, MenuItem, MenuItems, TransitionChild, TransitionRoot } from '@headlessui/vue'
-import { Bars3Icon, BuildingStorefrontIcon, ChevronDownIcon, ChevronRightIcon, ShoppingCartIcon, Squares2X2Icon, UserIcon, XMarkIcon } from '@heroicons/vue/24/outline'
+import {
+    ArchiveBoxIcon,
+    ArrowRightOnRectangleIcon,
+    Bars3Icon,
+    BuildingStorefrontIcon,
+    ChatBubbleLeftRightIcon,
+    ChevronDownIcon,
+    ChevronRightIcon,
+    DocumentTextIcon,
+    HeartIcon,
+    HomeIcon,
+    ShoppingBagIcon,
+    ShoppingCartIcon,
+    Squares2X2Icon,
+    TagIcon,
+    UserIcon,
+    XMarkIcon
+} from '@heroicons/vue/24/outline'
 import { MagnifyingGlassIcon } from '@heroicons/vue/24/solid'
 import { computed, ref, watch, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import { useToast } from 'vue-toastification'
 import AuthUserDropdown from './AuthUserDropdown.vue'
 import LoginModal from './LoginModal.vue'
 
@@ -415,6 +589,7 @@ import localization from '../localization'
 const route = useRoute();
 const router = useRouter();
 const basketStore = useBasketStore();
+const toast = useToast();
 
 const AuthStore = useAuth();
 const master = useMaster();
@@ -426,6 +601,7 @@ const selectedCategory = ref('all');
 const showSearch = ref(false);
 const mobileMenuOpen = ref(false);
 const showCategoriesInMenu = ref(false);
+const logoutModal = ref(false);
 
 const currentLogo = computed(() => {
     if (isDark.value) {
@@ -468,6 +644,48 @@ const goToCategory = (category) => {
     router.push({ name: 'products', query: { category_slug: category.slug } });
 };
 
+const confirmLogout = () => {
+    logoutModal.value = true;
+};
+
+const handleLogout = () => {
+    logoutModal.value = false;
+    mobileMenuOpen.value = false;
+    AuthStore.logout();
+    basketStore.total = 0;
+    basketStore.checkoutProducts = [];
+    basketStore.products = [];
+    basketStore.address = null;
+    basketStore.selectedShopIds = [];
+    basketStore.coupon_code = '';
+    basketStore.payable_amount = 0;
+    basketStore.delivery_charge = 0;
+    basketStore.coupon_discount = 0;
+
+    toast.success(t('Logout successfully'), {
+        position: master.langDirection === 'rtl' ? "bottom-right" : "bottom-left",
+    });
+    router.push('/');
+};
+
+const isRouteActive = (url) => {
+    if (!url) return false;
+    if (url === '/') return route.path === '/';
+    return route.path === url || route.path.startsWith(url + '/');
+};
+
+const getMenuIcon = (name, url) => {
+    const n = (name || '').toLowerCase();
+    const u = (url || '').toLowerCase();
+    if (u === '/' || n.includes('home')) return HomeIcon;
+    if (u.includes('product') || n.includes('product')) return ShoppingBagIcon;
+    if (u.includes('shop') || n.includes('shop')) return BuildingStorefrontIcon;
+    if (u.includes('brand') || n.includes('brand')) return TagIcon;
+    if (u.includes('blog') || n.includes('blog') || n.includes('article')) return DocumentTextIcon;
+    if (u.includes('contact') || n.includes('contact')) return ChatBubbleLeftRightIcon;
+    return Squares2X2Icon;
+};
+
 watch(() => route.path, () => {
     mobileMenuOpen.value = false;
     if (route.path == '/products') {
@@ -507,10 +725,6 @@ const searchProducts = () => {
 </script>
 
 <style scoped>
-.router-link-active {
-    @apply border-primary text-primary
-}
-
 .fade-enter-active,
 .fade-leave-active {
     transition: opacity 0.3s ease;

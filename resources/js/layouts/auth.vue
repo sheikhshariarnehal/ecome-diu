@@ -20,6 +20,7 @@
             </div>
         </div>
         <DashboardBasketCard />
+        <MobileBottomNav />
     </div>
 </template>
 
@@ -30,6 +31,7 @@ import NavbarTop from "../components/NavbarTop.vue";
 import NavbarMiddle from "../components/NavbarMiddle.vue";
 import DashboardSidebar from "../components/DashboardSidebar.vue";
 import DashboardBasketCard from "../components/DashboardBasketCard.vue";
+import MobileBottomNav from "../components/MobileBottomNav.vue";
 
 import { useAuth } from "../stores/AuthStore";
 import { useMaster } from "../stores/MasterStore";

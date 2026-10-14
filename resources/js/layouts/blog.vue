@@ -1,5 +1,5 @@
 <template>
-    <div class="h-screen flex flex-col justify-between">
+    <div class="h-screen flex flex-col justify-between pb-16 md:pb-0">
         <div class="grow">
             <div class="sticky top-0 z-10 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
                 <NavbarMiddle />
@@ -11,6 +11,7 @@
         <div>
             <Footer />
             <BasketCard />
+            <MobileBottomNav />
         </div>
     </div>
 </template>
@@ -22,6 +23,7 @@ import Footer from "../components/Footer.vue";
 import { useMaster } from '../stores/MasterStore';
 import NavbarMiddle from "../components/NavbarMiddle.vue";
 import BasketCard from "../components/BasketCard.vue";
+import MobileBottomNav from "../components/MobileBottomNav.vue";
 import { useTheme } from '../composables/useTheme';
 const master = useMaster();
 const { initTheme } = useTheme();

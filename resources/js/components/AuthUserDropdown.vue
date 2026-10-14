@@ -84,64 +84,7 @@
         </transition>
     </Menu>
 
-    <div class="relative md:hidden">
-        <div class="flex justify-between w-full items-center gap-2 rounded-lg text-primary pb-2 mb-2">
-            <div class="flex items-center gap-2 min-w-0">
-                <div class="relative shrink-0">
-                    <img :src="authStore.user?.profile_photo" alt="" class="w-8 h-8 object-cover rounded-full">
-                    <div class="w-4 h-4 absolute -bottom-2 right-2/4 translate-x-2/4 rounded-2xl bg-primary-100">
-                        <ChevronDownIcon class="w-4 h-4" />
-                    </div>
-                </div>
-                <span class="truncate text-base font-normal leading-normal">
-                    {{ authStore.user?.name }}
-                </span>
-            </div>
-        </div>
 
-        <div class="flex flex-col gap-2 p-2 bg-white dark:bg-slate-800 rounded-lg">
-            <router-link to="/dashboard"
-                class="flex gap-2 text-slate-600 dark:text-slate-400 text-base py-2 hover:text-primary menuLinkItem w-full justify-between">
-                <span class="flex gap-2">
-                    <DashboardIcon width="24" height="24" colorClass="currentColor" /> {{ $t('Dashboard') }}
-                </span>
-                <ChevronRightIcon class="w-4 h-4 text-slate-400" />
-            </router-link>
-
-            <router-link to="/order-history"
-                class="flex gap-2 text-slate-600 dark:text-slate-400 text-base py-2 hover:text-primary menuLinkItem w-full justify-between">
-                <span class="flex gap-2 truncate overflow-hidden">
-                    <ArchiveBoxIcon class="w-5 h-5 md:w-6 md:h-6" /> {{ $t('Order History') }}
-                </span>
-                <ChevronRightIcon class="w-4 h-4 text-slate-400" />
-            </router-link>
-
-            <router-link to="/profile"
-                class="flex gap-2 text-slate-600 dark:text-slate-400 text-base py-2 hover:text-primary menuLinkItem w-full justify-between">
-                <span class="flex gap-2 truncate overflow-hidden">
-                    <UserIcon class="w-5 h-5 md:w-6 md:h-6" /> {{ $t('My Profile') }}
-                </span>
-                <ChevronRightIcon class="w-4 h-4 text-slate-400" />
-            </router-link>
-
-            <router-link to="/change-password"
-                class="flex gap-2 text-slate-600 dark:text-slate-400 text-base py-2 hover:text-primary menuLinkItem w-full justify-between">
-                <span class="flex gap-2 truncate overflow-hidden">
-                    <KeyIcon width="24" height="24" colorClass="currentColor" /> {{ $t('Change Password') }}
-                </span>
-                <ChevronRightIcon class="w-4 h-4 text-slate-400" />
-            </router-link>
-
-            <button
-                class="flex gap-2 text-slate-600 dark:text-slate-400 text-base py-2 hover:text-primary menuLinkItem w-full justify-between"
-                @click="logoutModal = true">
-                <span class="flex gap-2">
-                    <LogoutIcon width="24" height="24" colorClass="currentColor" /> {{ $t('Log Out') }}
-                </span>
-                <ChevronRightIcon class="w-4 h-4 text-slate-400" />
-            </button>
-        </div>
-    </div>
 
     <!-- Logout modal -->
     <TransitionRoot as="template" :show="logoutModal">
