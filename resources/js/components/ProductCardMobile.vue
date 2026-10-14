@@ -2,7 +2,7 @@
     <router-link
         :to="productLink"
         class="group relative flex flex-col justify-between w-full h-full bg-white dark:bg-slate-800 rounded-md overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm active:scale-[0.99] transition-transform duration-150 block cursor-pointer"
-        :class="available ? '' : 'opacity-70'"
+        :class="available ? 'hover:border-primary/50 active:border-primary/60' : 'opacity-70'"
     >
         <!-- Thumbnail Container (Daraz 1:1 Aspect Ratio without Heart Button) -->
         <div class="relative w-full aspect-square bg-slate-50 dark:bg-slate-900 overflow-hidden">
@@ -44,7 +44,7 @@
             <div class="mt-auto flex flex-col gap-0.5 pt-1">
                 <!-- Current Price + Strikethrough + Discount % -->
                 <div class="flex items-baseline gap-1.5 flex-wrap">
-                    <span class="text-[#f85606] dark:text-[#ff6a1a] text-[15px] font-bold leading-tight">
+                    <span class="text-primary text-[15px] font-bold leading-tight">
                         {{ masterStore.showCurrency(displayPrice) }}
                     </span>
                     <!-- Strikethrough Original Price -->
@@ -57,7 +57,7 @@
                     <!-- Discount Percentage Badge next to Price -->
                     <span
                         v-if="discountPercentageText"
-                        class="text-[#f85606] dark:text-[#ff6a1a] text-[11px] font-semibold leading-tight"
+                        class="text-primary text-[11px] font-semibold leading-tight"
                     >
                         {{ discountPercentageText }}
                     </span>
