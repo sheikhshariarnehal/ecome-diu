@@ -1,11 +1,11 @@
 <template>
     <div>
         <TransitionRoot as="template" :show="master.basketCanvas">
-            <Dialog as="div" class="relative z-10" @close="showCardCanvas()">
+            <Dialog as="div" class="relative z-50" @close="showCardCanvas()">
                 <TransitionChild as="template" enter="ease-in-out duration-500" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in-out duration-500" leave-from="opacity-100"
                     leave-to="opacity-0">
-                    <div class="fixed inset-0 bg-gray-500 bg-opacity-30 transition-opacity" />
+                    <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity" />
                 </TransitionChild>
 
                 <div class="fixed inset-0 overflow-hidden">

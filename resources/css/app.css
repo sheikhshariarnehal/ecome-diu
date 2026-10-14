@@ -39,13 +39,17 @@ body {
     @apply bg-primary text-white border-primary hover:bg-primary;
 }
 
-/* Global Section Header Styles */
+/* Global Section Header & Spacing Styles */
+.home-section {
+    @apply py-5 sm:py-8 md:py-12;
+}
+
 .section-header {
-    @apply flex items-center justify-between gap-3 mb-4 sm:mb-5;
+    @apply flex items-center justify-between gap-3 mb-3 sm:mb-4;
 }
 
 .section-title {
-    @apply text-slate-800 dark:text-slate-100 text-xl sm:text-2xl font-normal sm:font-medium tracking-tight leading-tight;
+    @apply text-slate-800 dark:text-slate-100 text-lg sm:text-xl md:text-2xl font-semibold tracking-tight leading-tight;
 }
 
 .section-view-all {

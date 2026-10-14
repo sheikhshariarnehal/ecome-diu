@@ -1,5 +1,5 @@
 <template>
-    <div class="main-container py-12">
+    <div class="main-container home-section">
         <div v-if="!isLoading" class="section-header">
             <h2 class="section-title">
                 {{ $t('Top Rated Shops') }}
@@ -11,9 +11,9 @@
             </router-link>
         </div>
 
-        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-4 sm:mb-5" />
+        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-3 sm:mb-4" />
 
-        <div class="mt-8 relative">
+        <div class="mt-4 sm:mt-6 relative">
             <swiper v-if="!isLoading" :spaceBetween="16" :navigation="true" :modules="modules"
                 class="top-rated-swiper pb-1"
                 :breakpoints="{ 0: { slidesPerView: 2 }, 480: { slidesPerView: 3 }, 768: { slidesPerView: 4 }, 1024: { slidesPerView: 5 }, 1280: { slidesPerView: 6 } }">

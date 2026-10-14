@@ -1,5 +1,5 @@
 <template>
-    <section class="main-container mt-8 sm:mt-10 mb-10 sm:mb-12">
+    <section class="main-container my-5 sm:my-8 md:my-10">
         <!-- Header -->
         <div class="section-header">
             <h2 class="section-title">

@@ -1,6 +1,6 @@
 <template>
     <div class="bg-white dark:bg-slate-800">
-        <div class="main-container py-12">
+        <div class="main-container home-section">
 
             <!-- Section Header -->
             <div class="section-header">

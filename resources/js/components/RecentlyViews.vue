@@ -1,6 +1,6 @@
 <template>
     <div v-if="!isLoading && props?.products?.length > 0" class="">
-    <div class="main-container py-12">
+    <div class="main-container home-section">
         <div class="section-header">
             <h2 class="section-title">
                 {{ $t('Recently Viewed') }}
@@ -19,7 +19,7 @@
 
     <!-- loading -->
     <div v-if="isLoading" class="">
-    <div class="main-container py-12">
+    <div class="main-container home-section">
         <div class="section-header">
             <SkeletonLoader class="w-[220px] h-8 rounded-lg" />
         </div>

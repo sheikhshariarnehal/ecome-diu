@@ -1,5 +1,5 @@
 <template>
-    <div class="main-container py-12">
+    <div class="main-container home-section">
 
         <div v-if="!isLoading" class="section-header">
             <h2 class="section-title">
@@ -7,11 +7,11 @@
             </h2>
         </div>
         <!-- loading -->
-        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-4 sm:mb-5" />
+        <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-3 sm:mb-4" />
 
         <!-- Products -->
         <div v-if="!isLoading && products"
-            class="mt-4 md:mt-8 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
+            class="mt-4 sm:mt-6 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
             <div v-for="product in products" :key="product.id" class="w-full">
                 <ProductCard :product="product" />
             </div>
