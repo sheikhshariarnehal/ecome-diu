@@ -283,6 +283,7 @@ Route::name('admin.')->group(function () {
         Route::controller(SupportItemController::class)->prefix('support-item')->group(function () {
             Route::get('/', 'index')->name('support-item.index');
             Route::post('/{supportItem}/update', 'update')->name('support-item.update');
+            Route::match(['get', 'post'], '/{supportItem}/toggle', 'toggle')->name('support-item.toggle');
         });
 
         // weight wise delivery charge

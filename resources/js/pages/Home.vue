@@ -14,7 +14,6 @@
             <TopRatedShops :shops="topRatedShops" :isLoading="isLoading" />
         </div>
         <JustForYou :justForYou="justForYou" :isLoading="isLoading" />
-        <RecentlyViews :products="recentlyViewProducts" :isLoading="isLoginRecentlyView" />
     </div>
 </template>
 
@@ -27,7 +26,6 @@ import FlashSaleRunning from "../components/FlashSaleRunning.vue";
 import HeroBanner from "../components/HeroBanner.vue";
 import JustForYou from "../components/JustForYou.vue";
 import PopularProducts from "../components/PopularProducts.vue";
-import RecentlyViews from "../components/RecentlyViews.vue";
 import TopRatedShops from "../components/TopRatedShops.vue";
 import { useBasketStore } from "../stores/BasketStore";
 import { useMaster } from "../stores/MasterStore";
@@ -41,13 +39,11 @@ const basketStore = useBasketStore();
 const authStore = useAuth();
 const isLoading = ref(true);
 const isLoginCategory = ref(true);
-const isLoginRecentlyView = ref(false);
 
 onMounted(() => {
     getData();
     master.fetchData();
     basketStore.fetchCart();
-    fetchViewProducts();
     master.basketCanvas = false;
     authStore.loginModal = false;
     authStore.registerModal = false;
@@ -63,7 +59,6 @@ const popularProducts = ref([]);
 const bestDealProducts = ref([]);
 const topRatedShops = ref([]);
 const justForYou = ref([]);
-const recentlyViewProducts = ref([]);
 const ads = ref([]);
 const supportItems = ref([]);
 
@@ -98,27 +93,6 @@ const getData = () => {
     }).catch(() => {
         isLoginCategory.value = false;
     });
-};
-
-const fetchViewProducts = () => {
-    if (authStore.token) {
-        isLoginRecentlyView.value = true;
-        axios.get("/recently-views", {
-            headers: {
-                Authorization: authStore.token,
-            },
-        }).then((response) => {
-            recentlyViewProducts.value = response.data.data.products;
-            isLoginRecentlyView.value = false;
-        }).catch((error) => {
-            isLoginRecentlyView.value = false;
-            if (error.response.status === 401) {
-                authStore.token = null;
-                authStore.user = null;
-                authStore.addresses = [];
-            }
-        });
-    }
 };
 </script>
 

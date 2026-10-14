@@ -21,7 +21,9 @@ class SupportItemController extends Controller
         $request->validate([
             'title' => 'required|string|max:255',
             'description' => 'required|string|max:255',
-            'icon' => 'nullable|image|max:2048',
+            'ar_title' => 'nullable|string|max:255',
+            'ar_description' => 'nullable|string|max:255',
+            'icon' => 'nullable|mimes:jpeg,png,jpg,gif,svg,webp|max:2048',
         ]);
 
         $icon = $supportItem->icon;
@@ -44,5 +46,22 @@ class SupportItemController extends Controller
         ]);
 
         return back()->withSuccess(__('Support item updated successfully'));
+    }
+
+    public function toggle(SupportItem $supportItem, Request $request)
+    {
+        $supportItem->update([
+            'is_active' => ! $supportItem->is_active,
+        ]);
+
+        if ($request->wantsJson() || $request->ajax()) {
+            return response()->json([
+                'success' => true,
+                'is_active' => $supportItem->is_active,
+                'message' => __('Status updated successfully'),
+            ]);
+        }
+
+        return back()->withSuccess(__('Status updated successfully'));
     }
 }

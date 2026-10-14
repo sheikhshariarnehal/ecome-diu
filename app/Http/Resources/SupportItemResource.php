@@ -15,12 +15,13 @@ class SupportItemResource extends JsonResource
     public function toArray(Request $request): array
     {
         $lang = $request->header('accept-language') ?? 'en';
+        $isSecondLang = $lang !== 'en';
 
         return [
             'id' => $this->id,
             'icon' => $this->icon_url,
-            'title' => $lang == 'ar' && $this->ar_title ? $this->ar_title : $this->title,
-            'description' => $lang == 'ar' && $this->ar_description ? $this->ar_description : $this->description,
+            'title' => $isSecondLang && $this->ar_title ? $this->ar_title : $this->title,
+            'description' => $isSecondLang && $this->ar_description ? $this->ar_description : $this->description,
         ];
     }
 }
