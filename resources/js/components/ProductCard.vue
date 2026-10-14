@@ -1,5 +1,9 @@
 <template>
-    <div class="rounded-lg border border-slate-100 dark:border-slate-700 transition-all duration-300 group bg-white dark:bg-slate-800 overflow-hidden relative hover:shadow-md hover:-translate-y-0.5"
+    <!-- Mobile View: Daraz-style Card (< sm) -->
+    <ProductCardMobile :product="props.product" class="sm:hidden h-full" />
+
+    <!-- Tablet / Desktop View (>= sm) -->
+    <div class="hidden sm:block rounded-lg border border-slate-100 dark:border-slate-700 transition-all duration-300 group bg-white dark:bg-slate-800 overflow-hidden relative hover:shadow-md hover:-translate-y-0.5"
         :class="available ? 'hover:border-primary' : ''">
 
         <div class="flex flex-col">
@@ -139,6 +143,7 @@ import { useBasketStore } from '../stores/BasketStore';
 import { useMaster } from '../stores/MasterStore';
 import localization from '../localization';
 import PreOrderCardButton from './PreOrder/PreOrderCardButton.vue';
+import ProductCardMobile from './ProductCardMobile.vue';
 
 const router = useRouter();
 

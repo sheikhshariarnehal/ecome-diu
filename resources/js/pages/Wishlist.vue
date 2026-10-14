@@ -6,8 +6,8 @@
         <div class="p-3 md:p-4 xl:p-6">
 
             <div
-                class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-6 items-start">
-                <ProductCard v-for="product in products" :key="product.id" :product="product" />
+                class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-2 sm:gap-6 items-stretch">
+                <ProductCard v-for="product in products" :key="product.id" :product="product" class="h-full" />
             </div>
 
             <div v-if="products.length == 0"

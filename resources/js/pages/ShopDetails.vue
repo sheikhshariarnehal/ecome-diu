@@ -216,15 +216,15 @@
                 <!-- Products -->
                 <div v-if="productTab" class="w-full">
                     <div
-                        class="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start"
+                        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-2 md:gap-6 items-stretch"
                     >
                         <div
                             v-if="!isLoadingProducts"
                             v-for="product in products"
                             :key="product.id"
-                            class="w-full"
+                            class="w-full h-full"
                         >
-                            <ProductCard :product="product" />
+                            <ProductCard :product="product" class="h-full" />
                         </div>
 
                         <div v-else v-for="i in 12" :key="i" class="w-full">

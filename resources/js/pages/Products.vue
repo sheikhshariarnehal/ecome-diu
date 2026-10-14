@@ -63,13 +63,13 @@
 
                     <!-- Grid view -->
                     <div v-if="viewMode == 'grid'"
-                        class="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-6 items-start">
-                        <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full">
-                            <ProductCard :product="product" />
+                        class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-4 gap-2 sm:gap-6 items-stretch">
+                        <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full h-full">
+                            <ProductCard :product="product" class="h-full" />
                         </div>
 
                         <!-- loading -->
-                        <div v-else v-for="i in 12" :key="i">
+                        <div v-else v-for="i in 12" :key="i" class="w-full h-full">
                             <SkeletonLoader class="w-full h-[220px] sm:h-[330px] rounded-lg" />
                         </div>
                     </div>

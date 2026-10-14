@@ -99,9 +99,9 @@
         <!-- Products Grid -->
         <div class="main-container pb-14">
             <div
-                class="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-5 items-start">
-                <div v-for="product in products" :key="product.id" class="w-full">
-                    <ProductCard :product="product" />
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-2 sm:gap-5 items-stretch">
+                <div v-for="product in products" :key="product.id" class="w-full h-full">
+                    <ProductCard :product="product" class="h-full" />
                 </div>
             </div>
 

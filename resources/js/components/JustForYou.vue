@@ -11,15 +11,15 @@
 
         <!-- Products -->
         <div v-if="!isLoading && products"
-            class="mt-4 sm:mt-6 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
-            <div v-for="product in products" :key="product.id" class="w-full">
-                <ProductCard :product="product" />
+            class="mt-4 sm:mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-2 sm:gap-3 md:gap-6 items-stretch">
+            <div v-for="product in products" :key="product.id" class="w-full h-full">
+                <ProductCard :product="product" class="h-full" />
             </div>
         </div>
 
         <!-- loading -->
-         <div v-if="isLoading" class="mt-4 md:mt-8 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
-             <div v-for="i in 6" :key="i">
+         <div v-if="isLoading" class="mt-4 md:mt-8 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-2 sm:gap-3 md:gap-6 items-stretch">
+             <div v-for="i in 6" :key="i" class="w-full h-full">
                  <SkeletonLoader class="w-full h-[220px] sm:h-[330px]" />
             </div>
         </div>

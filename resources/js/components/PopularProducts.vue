@@ -14,14 +14,14 @@
         <SkeletonLoader v-else class="w-48 sm:w-60 md:w-72 lg:w-96 h-8 rounded-lg mb-3 sm:mb-4" />
 
         <!-- Products -->
-        <div class="mt-4 sm:mt-6 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3 md:gap-6 items-start">
+        <div class="mt-4 sm:mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-2 sm:gap-3 md:gap-6 items-stretch">
 
-            <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full">
-                <ProductCard :product="product"/>
+            <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full h-full">
+                <ProductCard :product="product" class="h-full" />
             </div>
 
             <!-- loading -->
-            <div v-else v-for="i in 6" :key="i">
+            <div v-else v-for="i in 6" :key="i" class="w-full h-full">
                 <SkeletonLoader class="w-full h-[220px] sm:h-[330px]" />
             </div>
         </div>

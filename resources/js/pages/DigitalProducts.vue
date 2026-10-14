@@ -38,9 +38,9 @@
 
         <div class="main-container py-12">
             <div
-                class="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-5 gap-3 sm:gap-6 items-start">
-                <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full">
-                    <ProductCard :product="product" />
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-5 gap-2 sm:gap-6 items-stretch">
+                <div v-if="!isLoading" v-for="product in products" :key="product.id" class="w-full h-full">
+                    <ProductCard :product="product" class="h-full" />
                 </div>
 
                 <!-- loading -->
