@@ -245,8 +245,8 @@
 
                 <div class="fixed inset-0 overflow-hidden">
                     <div class="absolute inset-0 overflow-hidden">
-                        <div class="pointer-events-none fixed inset-y-0 flex max-w-full w-full sm:w-auto"
-                            :class="master.langDirection == 'rtl' ? 'right-0 sm:pl-10' : 'left-0 sm:pr-10'">
+                        <div class="pointer-events-none fixed inset-y-0 flex max-w-full w-full"
+                            :class="master.langDirection == 'rtl' ? 'right-0' : 'left-0'">
                             <TransitionChild as="template"
                                 enter="transform transition ease-in-out duration-300"
                                 :enter-from="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'"
@@ -254,15 +254,16 @@
                                 leave="transform transition ease-in-out duration-300"
                                 leave-from="translate-x-0"
                                 :leave-to="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'">
-                                <DialogPanel class="pointer-events-auto relative w-screen max-w-full sm:max-w-sm">
-                                    <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 shadow-2xl p-4 sm:p-5 pb-28">
+                                <DialogPanel class="pointer-events-auto relative w-screen max-w-full">
+                                    <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 p-4 sm:p-6 pb-28">
                                         <!-- Drawer Header -->
-                                        <div class="flex justify-between items-center pb-3 border-b border-slate-100 dark:border-slate-800">
+                                        <div class="flex justify-between items-center pb-3 border-b border-slate-100 dark:border-slate-800/80">
                                             <router-link to="/" class="flex items-center" @click="mobileMenuOpen = false">
-                                                <img :src="currentLogo" alt="Logo" class="h-6.5 w-auto max-w-[140px] object-contain" />
+                                                <img :src="currentLogo" alt="Logo" class="h-6.5 w-auto max-w-[130px] object-contain" />
                                             </router-link>
                                             <button
-                                                class="w-8.5 h-8.5 flex justify-center items-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-full transition active:scale-95"
+                                                type="button"
+                                                class="w-8 h-8 flex justify-center items-center bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white rounded-full transition active:scale-95"
                                                 @click="mobileMenuOpen = false"
                                                 aria-label="Close menu">
                                                 <XMarkIcon class="w-5 h-5" />
@@ -271,82 +272,81 @@
 
                                         <!-- User Profile Section -->
                                         <!-- Case 1: Authenticated User (Profile Banner + 4-item Action Grid) -->
-                                        <div v-if="AuthStore.user" class="mt-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/60 p-3.5">
-                                            <div class="flex items-center justify-between gap-3">
-                                                <div class="flex items-center gap-3 min-w-0">
+                                        <div v-if="AuthStore.user" class="mt-3.5 rounded-2xl bg-gradient-to-b from-slate-50/90 to-slate-100/50 dark:from-slate-800/80 dark:to-slate-850/80 border border-slate-200/60 dark:border-slate-700/60 p-3 shadow-xs">
+                                            <router-link
+                                                to="/profile"
+                                                @click="mobileMenuOpen = false"
+                                                class="flex items-center justify-between gap-3 group">
+                                                <div class="flex items-center gap-2.5 min-w-0">
                                                     <div class="relative shrink-0">
                                                         <img
                                                             :src="AuthStore.user?.profile_photo || '/assets/icons/profile.svg'"
                                                             alt="User Avatar"
-                                                            class="h-11 w-11 rounded-full object-cover ring-2 ring-primary/20 bg-white dark:bg-slate-700"
+                                                            class="h-10 w-10 rounded-full object-cover ring-2 ring-primary/20 bg-white dark:bg-slate-700"
                                                         />
-                                                        <span class="absolute -bottom-0.5 -right-0.5 block h-3 w-3 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-800" />
+                                                        <span class="absolute -bottom-0.5 -right-0.5 block h-2.5 w-2.5 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-800" />
                                                     </div>
                                                     <div class="min-w-0 flex-1">
-                                                        <div class="text-sm font-bold text-slate-900 dark:text-white truncate">
+                                                        <div class="text-sm font-bold text-slate-900 dark:text-white truncate group-hover:text-primary transition-colors">
                                                             {{ AuthStore.user?.name }}
                                                         </div>
-                                                        <div class="text-xs text-slate-500 dark:text-slate-400 truncate">
+                                                        <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate font-normal">
                                                             {{ AuthStore.user?.email || AuthStore.user?.phone || $t('Active Member') }}
                                                         </div>
                                                     </div>
                                                 </div>
 
-                                                <router-link
-                                                    to="/profile"
-                                                    @click="mobileMenuOpen = false"
-                                                    class="shrink-0 p-1.5 text-slate-400 hover:text-primary transition rounded-lg hover:bg-white dark:hover:bg-slate-700"
-                                                    :title="$t('Edit Profile')">
+                                                <div class="shrink-0 p-1 text-slate-400 group-hover:text-primary group-hover:translate-x-0.5 transition-all rounded-lg">
                                                     <ChevronRightIcon class="w-4 h-4" />
-                                                </router-link>
-                                            </div>
+                                                </div>
+                                            </router-link>
 
                                             <!-- Compact 4-Action Grid: Dashboard, Orders, Profile, Log Out -->
-                                            <div class="grid grid-cols-4 gap-1.5 pt-3 mt-3 border-t border-slate-200/70 dark:border-slate-700/60">
+                                            <div class="grid grid-cols-4 gap-1 pt-2.5 mt-2.5 border-t border-slate-200/60 dark:border-slate-700/50">
                                                 <router-link
                                                     to="/dashboard"
                                                     @click="mobileMenuOpen = false"
-                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
-                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
-                                                        <Squares2X2Icon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl hover:bg-white dark:hover:bg-slate-700/70 text-slate-700 dark:text-slate-200 transition group text-center active:scale-95">
+                                                    <div class="w-8 h-8 rounded-xl bg-white dark:bg-slate-700 shadow-xs border border-slate-200/60 dark:border-slate-600/50 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-primary group-hover:border-primary/40 transition">
+                                                        <Squares2X2Icon class="w-4 h-4 shrink-0" />
                                                     </div>
-                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Dashboard') }}</span>
+                                                    <span class="text-[10px] font-medium text-slate-600 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white mt-1 whitespace-nowrap">{{ $t('Dashboard') }}</span>
                                                 </router-link>
 
                                                 <router-link
                                                     to="/order-history"
                                                     @click="mobileMenuOpen = false"
-                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
-                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
-                                                        <ArchiveBoxIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl hover:bg-white dark:hover:bg-slate-700/70 text-slate-700 dark:text-slate-200 transition group text-center active:scale-95">
+                                                    <div class="w-8 h-8 rounded-xl bg-white dark:bg-slate-700 shadow-xs border border-slate-200/60 dark:border-slate-600/50 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-primary group-hover:border-primary/40 transition">
+                                                        <ArchiveBoxIcon class="w-4 h-4 shrink-0" />
                                                     </div>
-                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Orders') }}</span>
+                                                    <span class="text-[10px] font-medium text-slate-600 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white mt-1 whitespace-nowrap">{{ $t('Orders') }}</span>
                                                 </router-link>
 
                                                 <router-link
                                                     to="/profile"
                                                     @click="mobileMenuOpen = false"
-                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-white dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 transition group text-center">
-                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-slate-700 dark:text-slate-200 group-hover:text-primary group-hover:scale-105 transition">
-                                                        <UserIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl hover:bg-white dark:hover:bg-slate-700/70 text-slate-700 dark:text-slate-200 transition group text-center active:scale-95">
+                                                    <div class="w-8 h-8 rounded-xl bg-white dark:bg-slate-700 shadow-xs border border-slate-200/60 dark:border-slate-600/50 flex items-center justify-center text-slate-600 dark:text-slate-300 group-hover:text-primary group-hover:border-primary/40 transition">
+                                                        <UserIcon class="w-4 h-4 shrink-0" />
                                                     </div>
-                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Profile') }}</span>
+                                                    <span class="text-[10px] font-medium text-slate-600 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-white mt-1 whitespace-nowrap">{{ $t('Profile') }}</span>
                                                 </router-link>
 
                                                 <button
                                                     type="button"
                                                     @click="confirmLogout"
-                                                    class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-950/30 text-rose-600 dark:text-rose-400 transition group text-center">
-                                                    <div class="w-8 h-8 rounded-lg bg-white dark:bg-slate-700 shadow-xs flex items-center justify-center text-rose-500 group-hover:scale-105 transition">
-                                                        <ArrowRightOnRectangleIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                    class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl hover:bg-rose-50/80 dark:hover:bg-rose-950/30 text-rose-600 dark:text-rose-400 transition group text-center active:scale-95">
+                                                    <div class="w-8 h-8 rounded-xl bg-rose-50 dark:bg-rose-950/40 shadow-xs border border-rose-200/60 dark:border-rose-900/40 flex items-center justify-center text-rose-500 group-hover:bg-rose-100/90 dark:group-hover:bg-rose-900/60 transition">
+                                                        <ArrowRightOnRectangleIcon class="w-4 h-4 shrink-0" />
                                                     </div>
-                                                    <span class="text-[11px] font-medium mt-1 truncate max-w-full">{{ $t('Log Out') }}</span>
+                                                    <span class="text-[10px] font-medium text-rose-500 dark:text-rose-400 mt-1 whitespace-nowrap">{{ $t('Log Out') }}</span>
                                                 </button>
                                             </div>
                                         </div>
 
                                         <!-- Case 2: Guest / Unauthenticated Banner -->
-                                        <div v-else class="mt-3.5 rounded-2xl bg-gradient-to-br from-primary/10 via-primary/5 to-slate-50 dark:from-slate-800 dark:via-slate-800 dark:to-slate-800/50 border border-primary/20 dark:border-slate-700/60 p-4">
+                                        <div v-else class="mt-3.5 rounded-2xl bg-gradient-to-br from-primary/10 via-primary/5 to-slate-50 dark:from-slate-800 dark:via-slate-800 dark:to-slate-850 border border-primary/20 dark:border-slate-700/60 p-3.5 shadow-xs">
                                             <div class="flex items-center gap-3">
                                                 <div class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center shrink-0 shadow-sm shadow-primary/30">
                                                     <UserIcon class="w-5 h-5 shrink-0" />
@@ -370,49 +370,47 @@
                                         </div>
 
                                         <!-- Quick Action Chips: Wishlist & Cart -->
-                                        <div class="grid grid-cols-2 gap-2.5 mt-3">
+                                        <div class="grid grid-cols-2 gap-2 mt-3">
                                             <button
                                                 type="button"
-                                                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 hover:border-rose-300 dark:hover:border-rose-900/50 hover:bg-rose-50/40 dark:hover:bg-rose-950/20 transition-all text-left group"
+                                                class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60 hover:border-rose-300 dark:hover:border-rose-800 hover:bg-rose-50/30 transition-all text-left group active:scale-[0.98]"
                                                 @click="showWishlist()">
-                                                <div class="flex items-center gap-2.5 min-w-0">
-                                                    <div class="w-8 h-8 rounded-lg bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                                                        <HeartIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                <div class="flex items-center gap-2 min-w-0">
+                                                    <div class="w-7.5 h-7.5 rounded-lg bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform" style="width: 30px; height: 30px;">
+                                                        <HeartIcon class="w-4 h-4 shrink-0" />
                                                     </div>
                                                     <div class="min-w-0">
                                                         <div class="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate">{{ $t('Wishlist') }}</div>
-                                                        <div class="text-[11px] text-slate-500 dark:text-slate-400">{{ $t('Saved items') }}</div>
+                                                        <div class="text-[10px] text-slate-400 dark:text-slate-500">{{ $t('Saved items') }}</div>
                                                     </div>
                                                 </div>
-                                                <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-rose-100 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 shrink-0">
+                                                <span class="px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-rose-100 dark:bg-rose-900/40 text-rose-600 dark:text-rose-300 shrink-0">
                                                     {{ AuthStore.favoriteProducts || 0 }}
                                                 </span>
                                             </button>
 
                                             <button
                                                 type="button"
-                                                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 hover:border-primary/40 hover:bg-primary/5 transition-all text-left group"
+                                                class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60 hover:border-primary/40 hover:bg-primary/5 transition-all text-left group active:scale-[0.98]"
                                                 @click="showMyCart()">
-                                                <div class="flex items-center gap-2.5 min-w-0">
-                                                    <div class="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                                                        <ShoppingBagIcon class="w-4 h-4 shrink-0" style="width: 18px; height: 18px;" />
+                                                <div class="flex items-center gap-2 min-w-0">
+                                                    <div class="w-7.5 h-7.5 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform" style="width: 30px; height: 30px;">
+                                                        <ShoppingBagIcon class="w-4 h-4 shrink-0" />
                                                     </div>
                                                     <div class="min-w-0">
                                                         <div class="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate">{{ $t('My Cart') }}</div>
-                                                        <div class="text-[11px] text-slate-500 dark:text-slate-400">{{ $t('In your basket') }}</div>
+                                                        <div class="text-[10px] text-slate-400 dark:text-slate-500">{{ $t('In your basket') }}</div>
                                                     </div>
                                                 </div>
-                                                <span class="px-2 py-0.5 text-xs font-bold rounded-full bg-primary/10 text-primary shrink-0">
+                                                <span class="px-1.5 py-0.5 text-[11px] font-bold rounded-full bg-primary/10 text-primary shrink-0">
                                                     {{ basketStore.total || 0 }}
                                                 </span>
                                             </button>
                                         </div>
 
-
-
                                         <!-- Main Navigation Links -->
                                         <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-col space-y-1">
-                                            <div class="px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                                            <div class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                                                 {{ $t('Explore') }}
                                             </div>
                                             <div v-for="menu in master.menus" :key="menu.id">
@@ -420,78 +418,74 @@
                                                     v-if="!menu.is_external"
                                                     :to="menu.url"
                                                     @click="mobileMenuOpen = false"
-                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium transition"
+                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm transition-all"
                                                     :class="isRouteActive(menu.url)
-                                                        ? 'bg-primary/10 text-primary font-semibold'
-                                                        : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'">
+                                                        ? 'bg-primary/10 text-primary font-semibold dark:bg-primary/15'
+                                                        : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100/70 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white font-medium'">
                                                     <div
                                                         class="w-7 h-7 rounded-lg flex items-center justify-center shrink-0 transition-colors"
                                                         :class="isRouteActive(menu.url)
                                                             ? 'bg-primary text-white shadow-xs'
-                                                            : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:text-slate-800 dark:group-hover:text-white'">
+                                                            : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:bg-slate-200/80 dark:group-hover:bg-slate-700 group-hover:text-primary dark:group-hover:text-primary'">
                                                         <component
                                                             :is="getMenuIcon(menu.name, menu.url)"
                                                             class="w-4 h-4 shrink-0"
-                                                            style="width: 16px; height: 16px;"
                                                         />
                                                     </div>
                                                     <span class="truncate flex-1">{{ menu.name }}</span>
-                                                    <ChevronRightIcon
-                                                        class="w-4 h-4 shrink-0 transition-colors"
-                                                        :class="isRouteActive(menu.url) ? 'text-primary' : 'text-slate-300 dark:text-slate-600 group-hover:text-slate-400'"
-                                                    />
+                                                    <span v-if="isRouteActive(menu.url)" class="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
                                                 </router-link>
                                                 <a
                                                     v-else
                                                     :href="menu.url"
                                                     :target="menu.target"
-                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                                                    <div class="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center shrink-0 group-hover:text-slate-800 dark:group-hover:text-white">
+                                                    class="group flex items-center gap-3 rounded-xl px-2.5 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100/70 dark:hover:bg-slate-800/70 hover:text-slate-900 dark:hover:text-white transition-all">
+                                                    <div class="w-7 h-7 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center shrink-0 group-hover:bg-slate-200/80 dark:group-hover:bg-slate-700 group-hover:text-primary dark:group-hover:text-primary transition-colors">
                                                         <component
                                                             :is="getMenuIcon(menu.name, menu.url)"
                                                             class="w-4 h-4 shrink-0"
-                                                            style="width: 16px; height: 16px;"
                                                         />
                                                     </div>
                                                     <span class="truncate flex-1">{{ menu.name }}</span>
-                                                    <ChevronRightIcon class="w-4 h-4 text-slate-300 dark:text-slate-600 shrink-0 group-hover:text-slate-400" />
                                                 </a>
                                             </div>
                                         </div>
 
                                         <!-- Become a Seller Banner -->
-                                        <div class="mt-4 pt-2">
+                                        <div class="mt-4 pt-1">
                                             <a
                                                 href="/shop/register"
-                                                class="flex items-center gap-3 p-3 rounded-xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent dark:from-amber-500/20 dark:via-slate-800 dark:to-slate-800 border border-amber-500/20 dark:border-amber-500/30 hover:border-amber-500/40 transition group">
-                                                <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm shadow-amber-500/30 group-hover:scale-105 transition-transform">
+                                                class="flex items-center gap-3 p-3 rounded-2xl bg-gradient-to-r from-amber-500/10 via-amber-500/[0.04] to-transparent dark:from-amber-500/15 dark:via-slate-800/80 dark:to-slate-800/40 border border-amber-500/25 dark:border-amber-500/30 hover:border-amber-500/40 transition-all group active:scale-[0.99] shadow-xs">
+                                                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 text-white flex items-center justify-center shrink-0 shadow-sm shadow-amber-500/25 group-hover:scale-105 transition-transform">
                                                     <BuildingStorefrontIcon class="w-5 h-5" />
                                                 </div>
                                                 <div class="min-w-0 flex-1">
-                                                    <div class="text-xs font-bold text-slate-900 dark:text-white">
-                                                        {{ $t('Become a Seller') }}
+                                                    <div class="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
+                                                        <span>{{ $t('Become a Seller') }}</span>
+                                                        <span class="px-1.5 py-0.5 text-[9px] font-extrabold uppercase rounded bg-amber-500/20 text-amber-700 dark:text-amber-300">Earn</span>
                                                     </div>
-                                                    <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                                                    <div class="text-[10.5px] text-slate-500 dark:text-slate-400 truncate">
                                                         {{ $t('Start selling on Shopora today') }}
                                                     </div>
                                                 </div>
-                                                <ChevronRightIcon class="w-4 h-4 text-amber-600 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform" />
+                                                <ChevronRightIcon class="w-4 h-4 text-amber-600 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform shrink-0" />
                                             </a>
                                         </div>
 
-                                        <!-- Preferences: Language, Currency, Dark Mode -->
+                                        <!-- Preferences: Language, Currency, Dark Mode in One Row -->
                                         <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                                            <div class="px-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                                            <div class="px-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
                                                 {{ $t('Preferences') }}
                                             </div>
 
-                                            <div class="flex items-center justify-between gap-2">
+                                            <!-- Row: Language Selector, Currency Selector & Dark Mode Icon Button -->
+                                            <div class="flex items-center gap-2">
                                                 <!-- Language Selector -->
-                                                <Menu as="div" class="relative flex-1">
+                                                <Menu as="div" class="relative flex-1 min-w-0">
                                                     <MenuButton
-                                                        class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 transition">
+                                                        class="h-9 w-full flex items-center justify-between px-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 active:scale-[0.99] transition shadow-xs">
                                                         <span class="truncate">{{ currentLanguageTitle }}</span>
-                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0 ml-1" />
                                                     </MenuButton>
 
                                                     <transition
@@ -502,7 +496,7 @@
                                                         leave-from-class="transform scale-100 opacity-100"
                                                         leave-to-class="transform scale-95 opacity-0">
                                                         <MenuItems
-                                                            class="absolute bottom-full mb-1.5 z-30 w-full min-w-[130px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none">
+                                                            class="absolute bottom-full mb-1.5 left-0 z-30 w-full min-w-[120px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none origin-bottom-left">
                                                             <MenuItem
                                                                 v-for="language in master.languages"
                                                                 :key="language.id"
@@ -510,7 +504,7 @@
                                                                 <button
                                                                     type="button"
                                                                     @click="setCurrentLanguage(language.name)"
-                                                                    class="flex w-full items-center justify-between px-3 py-2 text-xs rounded-lg transition"
+                                                                    class="flex w-full items-center justify-between px-2.5 py-1.5 text-xs rounded-lg transition"
                                                                     :class="master.locale === language.name ? 'bg-primary/10 text-primary font-bold' : active ? 'bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-300'">
                                                                     <span>{{ language.title }}</span>
                                                                     <span v-if="master.locale === language.name" class="w-1.5 h-1.5 rounded-full bg-primary" />
@@ -521,11 +515,11 @@
                                                 </Menu>
 
                                                 <!-- Currency Selector -->
-                                                <Menu as="div" class="relative flex-1">
+                                                <Menu as="div" class="relative flex-1 min-w-0">
                                                     <MenuButton
-                                                        class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 transition">
+                                                        class="h-9 w-full flex items-center justify-between px-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 active:scale-[0.99] transition shadow-xs">
                                                         <span class="truncate">{{ (master.selectedCurrency?.symbol || '$') + ' ' + (master.selectedCurrency?.name || 'USD') }}</span>
-                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0 ml-1" />
                                                     </MenuButton>
 
                                                     <transition
@@ -536,7 +530,7 @@
                                                         leave-from-class="transform scale-100 opacity-100"
                                                         leave-to-class="transform scale-95 opacity-0">
                                                         <MenuItems
-                                                            class="absolute bottom-full mb-1.5 z-30 w-full min-w-[130px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none">
+                                                            class="absolute bottom-full mb-1.5 right-0 z-30 w-full min-w-[120px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none origin-bottom-right">
                                                             <MenuItem
                                                                 v-for="currency in master.currencies"
                                                                 :key="currency.id"
@@ -544,7 +538,7 @@
                                                                 <button
                                                                     type="button"
                                                                     @click="setCurrentCurrency(currency)"
-                                                                    class="flex w-full items-center justify-between px-3 py-2 text-xs rounded-lg transition"
+                                                                    class="flex w-full items-center justify-between px-2.5 py-1.5 text-xs rounded-lg transition"
                                                                     :class="master.selectedCurrency?.id === currency.id ? 'bg-primary/10 text-primary font-bold' : active ? 'bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-300'">
                                                                     <span>{{ currency.symbol }} {{ currency.name }}</span>
                                                                     <span v-if="master.selectedCurrency?.id === currency.id" class="w-1.5 h-1.5 rounded-full bg-primary" />
@@ -554,12 +548,13 @@
                                                     </transition>
                                                 </Menu>
 
-                                                <!-- Dark / Light Mode Toggle Button -->
+                                                <!-- Dark / Light Mode Simple Icon Button -->
                                                 <button
                                                     type="button"
                                                     @click="toggleTheme"
-                                                    class="flex items-center justify-center w-9 h-9 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition shrink-0 active:scale-95"
-                                                    :title="isDark ? $t('Switch to Light Mode') : $t('Switch to Dark Mode')">
+                                                    class="h-9 w-9 shrink-0 flex items-center justify-center rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary hover:border-primary/40 active:scale-95 transition shadow-xs"
+                                                    :title="isDark ? $t('Switch to Light Mode') : $t('Switch to Dark Mode')"
+                                                    :aria-label="isDark ? $t('Switch to Light Mode') : $t('Switch to Dark Mode')">
                                                     <SunIcon v-if="isDark" class="w-4 h-4 text-amber-400" />
                                                     <MoonIcon v-else class="w-4 h-4 text-slate-600 dark:text-slate-300" />
                                                 </button>
