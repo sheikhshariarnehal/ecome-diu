@@ -1,5 +1,5 @@
 <template>
-    <div class="border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900">
+    <div class="relative z-40 border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hidden md:block">
         <div class="main-container flex items-center justify-end sm:justify-between gap-3 py-2 text-slate-600 dark:text-slate-300 lg:grid lg:grid-cols-[auto_1fr_auto] lg:items-center lg:gap-6 lg:py-2.5">
             <div class="hidden sm:flex min-w-0 items-center gap-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300 truncate">
                     <TruckIcon class="h-4 w-4 text-primary shrink-0" />
@@ -36,7 +36,7 @@
                         leave-from-class="transform opacity-100 scale-100"
                         leave-to-class="transform opacity-0 scale-95">
                         <MenuItems
-                            class="absolute z-20 mt-2 w-32 origin-top-right rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-lg focus:outline-none"
+                            class="absolute z-50 mt-2 w-32 origin-top-right rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none"
                             :class="master.langDirection == 'rtl' ? 'left-0' : 'right-0'">
                             <MenuItem v-for="language in master.languages" v-slot="{ active }" :key="language.id">
                                 <button
@@ -68,7 +68,7 @@
                         leave-from-class="transform opacity-100 scale-100"
                         leave-to-class="transform opacity-0 scale-95">
                         <MenuItems
-                            class="absolute z-20 mt-2 w-28 origin-top-right rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-lg focus:outline-none"
+                            class="absolute z-50 mt-2 w-28 origin-top-right rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none"
                             :class="master.langDirection == 'rtl' ? 'left-0' : 'right-0'">
                             <MenuItem v-for="currency in master.currencies" v-slot="{ active }" :key="currency.id">
                                 <button

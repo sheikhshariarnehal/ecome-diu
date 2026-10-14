@@ -478,6 +478,93 @@
                                                 <ChevronRightIcon class="w-4 h-4 text-amber-600 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform" />
                                             </a>
                                         </div>
+
+                                        <!-- Preferences: Language, Currency, Dark Mode -->
+                                        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                                            <div class="px-1 text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                                                {{ $t('Preferences') }}
+                                            </div>
+
+                                            <div class="flex items-center justify-between gap-2">
+                                                <!-- Language Selector -->
+                                                <Menu as="div" class="relative flex-1">
+                                                    <MenuButton
+                                                        class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 transition">
+                                                        <span class="truncate">{{ currentLanguageTitle }}</span>
+                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                                    </MenuButton>
+
+                                                    <transition
+                                                        enter-active-class="transition duration-100 ease-out"
+                                                        enter-from-class="transform scale-95 opacity-0"
+                                                        enter-to-class="transform scale-100 opacity-100"
+                                                        leave-active-class="transition duration-75 ease-in"
+                                                        leave-from-class="transform scale-100 opacity-100"
+                                                        leave-to-class="transform scale-95 opacity-0">
+                                                        <MenuItems
+                                                            class="absolute bottom-full mb-1.5 z-30 w-full min-w-[130px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none">
+                                                            <MenuItem
+                                                                v-for="language in master.languages"
+                                                                :key="language.id"
+                                                                v-slot="{ active }">
+                                                                <button
+                                                                    type="button"
+                                                                    @click="setCurrentLanguage(language.name)"
+                                                                    class="flex w-full items-center justify-between px-3 py-2 text-xs rounded-lg transition"
+                                                                    :class="master.locale === language.name ? 'bg-primary/10 text-primary font-bold' : active ? 'bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-300'">
+                                                                    <span>{{ language.title }}</span>
+                                                                    <span v-if="master.locale === language.name" class="w-1.5 h-1.5 rounded-full bg-primary" />
+                                                                </button>
+                                                            </MenuItem>
+                                                        </MenuItems>
+                                                    </transition>
+                                                </Menu>
+
+                                                <!-- Currency Selector -->
+                                                <Menu as="div" class="relative flex-1">
+                                                    <MenuButton
+                                                        class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary/40 transition">
+                                                        <span class="truncate">{{ (master.selectedCurrency?.symbol || '$') + ' ' + (master.selectedCurrency?.name || 'USD') }}</span>
+                                                        <ChevronDownIcon class="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                                    </MenuButton>
+
+                                                    <transition
+                                                        enter-active-class="transition duration-100 ease-out"
+                                                        enter-from-class="transform scale-95 opacity-0"
+                                                        enter-to-class="transform scale-100 opacity-100"
+                                                        leave-active-class="transition duration-75 ease-in"
+                                                        leave-from-class="transform scale-100 opacity-100"
+                                                        leave-to-class="transform scale-95 opacity-0">
+                                                        <MenuItems
+                                                            class="absolute bottom-full mb-1.5 z-30 w-full min-w-[130px] rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-1 shadow-xl focus:outline-none">
+                                                            <MenuItem
+                                                                v-for="currency in master.currencies"
+                                                                :key="currency.id"
+                                                                v-slot="{ active }">
+                                                                <button
+                                                                    type="button"
+                                                                    @click="setCurrentCurrency(currency)"
+                                                                    class="flex w-full items-center justify-between px-3 py-2 text-xs rounded-lg transition"
+                                                                    :class="master.selectedCurrency?.id === currency.id ? 'bg-primary/10 text-primary font-bold' : active ? 'bg-slate-100 dark:bg-slate-700 text-slate-900 dark:text-white' : 'text-slate-600 dark:text-slate-300'">
+                                                                    <span>{{ currency.symbol }} {{ currency.name }}</span>
+                                                                    <span v-if="master.selectedCurrency?.id === currency.id" class="w-1.5 h-1.5 rounded-full bg-primary" />
+                                                                </button>
+                                                            </MenuItem>
+                                                        </MenuItems>
+                                                    </transition>
+                                                </Menu>
+
+                                                <!-- Dark / Light Mode Toggle Button -->
+                                                <button
+                                                    type="button"
+                                                    @click="toggleTheme"
+                                                    class="flex items-center justify-center w-9 h-9 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60 text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition shrink-0 active:scale-95"
+                                                    :title="isDark ? $t('Switch to Light Mode') : $t('Switch to Dark Mode')">
+                                                    <SunIcon v-if="isDark" class="w-4 h-4 text-amber-400" />
+                                                    <MoonIcon v-else class="w-4 h-4 text-slate-600 dark:text-slate-300" />
+                                                </button>
+                                            </div>
+                                        </div>
                                     </div>
                                 </DialogPanel>
                             </TransitionChild>
@@ -489,13 +576,13 @@
 
         <!-- Logout Confirmation Modal (Mobile Drawer) -->
         <TransitionRoot as="template" :show="logoutModal">
-            <Dialog as="div" class="relative z-60" @close="logoutModal = false">
+            <Dialog as="div" class="relative z-[100]" style="z-index: 9999;" @close="logoutModal = false">
                 <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0" enter-to="opacity-100"
                     leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
-                    <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity" />
+                    <div class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity" style="z-index: 9999;" />
                 </TransitionChild>
 
-                <div class="fixed inset-0 z-60 w-screen overflow-y-auto">
+                <div class="fixed inset-0 z-[100] w-screen overflow-y-auto" style="z-index: 9999;">
                     <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
                         <TransitionChild as="template" enter="ease-out duration-300"
                             enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
@@ -503,7 +590,8 @@
                             leave-from="opacity-100 translate-y-0 sm:scale-100"
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-2xl ring-1 ring-black/5 transition-all sm:my-8 w-full max-w-sm">
+                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-2xl ring-1 ring-black/5 transition-all sm:my-8 w-full max-w-sm"
+                                style="z-index: 10000;">
 
                                 <button type="button"
                                     class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors"
@@ -566,9 +654,11 @@ import {
     DocumentTextIcon,
     HeartIcon,
     HomeIcon,
+    MoonIcon,
     ShoppingBagIcon,
     ShoppingCartIcon,
     Squares2X2Icon,
+    SunIcon,
     TagIcon,
     UserIcon,
     XMarkIcon
@@ -593,8 +683,30 @@ const toast = useToast();
 
 const AuthStore = useAuth();
 const master = useMaster();
-const { isDark } = useTheme();
+const { isDark, toggleTheme } = useTheme();
 const t = localization.i18n.global.t;
+
+const currentLanguageTitle = computed(() => {
+    const lang = master.languages.find(l => l.name === master.locale);
+    return lang ? lang.title : 'English';
+});
+
+const setCurrentLanguage = (lang) => {
+    master.locale = lang;
+    localStorage.setItem('locale', lang);
+    window.axios.defaults.headers.common['Accept-Language'] = lang;
+
+    const language = master.languages.find(l => l.name === lang);
+    if (language) {
+        master.langDirection = language.direction || 'ltr';
+    }
+    localization.fetchLocalizationData();
+    window.location.reload();
+};
+
+const setCurrentCurrency = (currency) => {
+    master.selectedCurrency = currency;
+};
 
 const search = ref('');
 const selectedCategory = ref('all');
@@ -645,6 +757,7 @@ const goToCategory = (category) => {
 };
 
 const confirmLogout = () => {
+    mobileMenuOpen.value = false;
     logoutModal.value = true;
 };
 
