@@ -15,11 +15,11 @@
                 $url = $isAdmin ? route('admin.dashboard.index') : route('shop.dashboard.index');
             @endphp
             <a href="{{ $url }}">
-                <img src="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}" alt="logo" loading="lazy" />
+                <img src="{{ $generaleSetting?->logo ?? asset('assets/logo.svg') }}" alt="logo" loading="lazy" />
             </a>
         </div>
         <div class="branding-logo-forMobile">
-            <a href="{{ $generaleSetting?->logo ?? asset('assets/logoWhite.png') }}"></a>
+            <a href="{{ $generaleSetting?->logo ?? asset('assets/logo.svg') }}"></a>
         </div>
         <div class="app-sidebar-inner">
             <ul class="vertical-nav-menu">

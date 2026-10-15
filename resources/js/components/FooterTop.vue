@@ -152,10 +152,10 @@ const { isDark } = useTheme();
 
 const currentFooterLogo = computed(() => {
     if (isDark.value) {
-        return master.darkLogo || '/assets/logoBlack.png';
+        return master.darkLogo || '/assets/logo-dark.svg';
     }
 
-    return master.footerLogo || '/assets/logoWhite.png';
+    return master.footerLogo || '/assets/logo.svg';
 });
 
 const [item0, item1, item2, item3] = [ref(false), ref(false), ref(false), ref(false)];

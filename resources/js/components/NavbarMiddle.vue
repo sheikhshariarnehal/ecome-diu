@@ -3,8 +3,8 @@
         <!-- Desktop Navbar (md and up) -->
         <div class="hidden md:flex main-container items-center justify-between gap-6 py-5 lg:gap-8">
             <div class="flex min-w-0 flex-1 items-center lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[240px_minmax(0,1fr)] xl:gap-10">
-                <router-link to="/" class="shrink-0 lg:min-w-[220px]">
-                    <img :src="currentLogo" alt="" class="h-8 w-auto lg:h-12">
+                <router-link to="/" class="shrink-0 lg:min-w-[220px] flex items-center">
+                    <ShoporaLogo :custom-logo="currentLogo" class="h-9 w-auto lg:h-[50px] xl:h-[52px]" />
                 </router-link>
 
                 <div class="hidden min-w-0 lg:flex lg:justify-center">
@@ -136,10 +136,9 @@
                     </button>
 
                     <router-link to="/" class="flex items-center shrink-0 min-w-0">
-                        <img
-                            :src="currentLogo"
-                            alt="Logo"
-                            class="h-7 w-auto max-w-[150px] sm:max-w-[180px] object-contain"
+                        <ShoporaLogo
+                            :custom-logo="currentLogo"
+                            class="h-8 sm:h-9.5 w-auto max-w-[170px] sm:max-w-[200px]"
                         />
                     </router-link>
                 </div>
@@ -259,7 +258,7 @@
                                         <!-- Drawer Header -->
                                         <div class="flex justify-between items-center pb-3 border-b border-slate-100 dark:border-slate-800/80">
                                             <router-link to="/" class="flex items-center" @click="mobileMenuOpen = false">
-                                                <img :src="currentLogo" alt="Logo" class="h-6.5 w-auto max-w-[130px] object-contain" />
+                                                <ShoporaLogo :custom-logo="currentLogo" class="h-8 w-auto max-w-[155px]" />
                                             </router-link>
                                             <button
                                                 type="button"
@@ -664,6 +663,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { useToast } from 'vue-toastification'
 import AuthUserDropdown from './AuthUserDropdown.vue'
 import LoginModal from './LoginModal.vue'
+import ShoporaLogo from './ShoporaLogo.vue'
 
 import { useAuth } from '../stores/AuthStore'
 import { useBasketStore } from '../stores/BasketStore'
@@ -712,10 +712,10 @@ const logoutModal = ref(false);
 
 const currentLogo = computed(() => {
     if (isDark.value) {
-        return master.darkLogo || '/assets/logoBlack.png';
+        return master.darkLogo || '/assets/logo-dark.svg';
     }
 
-    return master.logo || '/assets/logoWhite.png';
+    return master.logo || '/assets/logo.svg';
 });
 const selectedCategoryLabel = computed(() => {
     if (selectedCategory.value === 'all') {
