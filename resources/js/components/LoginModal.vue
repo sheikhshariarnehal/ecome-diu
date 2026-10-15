@@ -2,34 +2,34 @@
     <div>
         <!-- login modal-->
         <TransitionRoot as="template" :show="AuthStore.loginModal">
-            <Dialog as="div" class="relative z-10" @close="AuthStore.hideLoginModal()">
+            <Dialog as="div" class="relative z-50" @close="AuthStore.hideLoginModal()">
                 <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
                     <div class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity" />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
-                    <div class="flex min-h-full justify-center p-4 text-center items-center sm:p-0">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
+                    <div class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center">
                         <TransitionChild as="template" enter="ease-out duration-300"
                             enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                             enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
                             leave-from="opacity-100 translate-y-0 sm:scale-100"
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg">
+                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg">
                                 <div class="bg-white dark:bg-slate-800 p-6 sm:p-9 relative" :class="master.langDirection==='rtl' ? 'text-right' : 'text-left'">
                                     <!-- close button -->
-                                    <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 transition rounded-full absolute top-4 flex justify-center items-center cursor-pointer" :class="master.langDirection==='rtl' ? 'left-3' : 'right-3'" @click="AuthStore.hideLoginModal()">
-                                        <XMarkIcon class="w-5 h-5 text-slate-600 dark:text-slate-400" />
+                                    <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 transition rounded-full absolute top-4 flex justify-center items-center cursor-pointer" :class="master.langDirection==='rtl' ? 'left-4' : 'right-4'" @click="AuthStore.hideLoginModal()">
+                                        <XMarkIcon class="w-5 h-5 text-slate-600 dark:text-slate-300" />
                                     </div>
                                     <!-- end close button -->
 
                                     <!-- icon badge -->
                                     <div class="flex justify-center">
-                                        <div class="relative w-20 h-20 rounded-full bg-primary-50 flex items-center justify-center">
+                                        <div class="relative w-20 h-20 rounded-full bg-primary-50 dark:bg-primary-950/40 flex items-center justify-center">
                                             <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-700 flex items-center justify-center shadow-lg">
                                                 <ShoppingBagIcon class="w-7 h-7 text-white" />
                                             </div>
-                                            <div class="absolute -bottom-0.5 right-0 w-6 h-6 rounded-full bg-white dark:bg-slate-800 flex items-center justify-center shadow">
+                                            <div class="absolute -bottom-0.5 right-0 w-6 h-6 rounded-full bg-white dark:bg-slate-700 flex items-center justify-center shadow">
                                                 <LockClosedIcon class="w-3.5 h-3.5 text-primary" />
                                             </div>
                                         </div>
@@ -39,7 +39,7 @@
                                         <div class="text-slate-900 dark:text-white text-2xl font-bold">
                                             {{ $t('Welcome back') }}! 👋
                                         </div>
-                                        <div class="text-slate-500 text-sm mt-1">
+                                        <div class="text-slate-500 dark:text-slate-400 text-sm mt-1">
                                             {{ $t('Please login to your account') }}
                                         </div>
                                     </div>
@@ -56,8 +56,8 @@
                                                 <UserIcon class="w-5 h-5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                                                 <input type="text" v-model="loginFormData.phone"
                                                     :placeholder="$t('Enter email or phone number')"
-                                                    class="text-base font-normal w-full py-3 pl-11 pr-3 placeholder:text-slate-400 rounded-xl border focus:border-primary outline-none"
-                                                    :class="errors && errors?.phone ? 'border-red-500' : 'border-slate-200 dark:border-slate-700'">
+                                                    class="text-base font-normal w-full py-3 pl-11 pr-3 placeholder:text-slate-400 dark:placeholder:text-slate-500 rounded-xl border focus:border-primary outline-none bg-white dark:bg-slate-700 dark:text-white"
+                                                    :class="errors && errors?.phone ? 'border-red-500' : 'border-slate-200 dark:border-slate-600'">
                                             </div>
                                             <span v-if="errors && errors?.phone" class="text-red-500 text-sm">
                                                 {{ errors?.phone[0] }}
@@ -75,8 +75,8 @@
                                                 <LockClosedIcon class="w-5 h-5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
                                                 <input :type="showLoginPassword ? 'text' : 'password'"
                                                     v-model="loginFormData.password" :placeholder="$t('Enter Password')"
-                                                    class="text-base font-normal w-full py-3 pl-11 pr-11 placeholder:text-slate-400 rounded-xl border focus:border-primary outline-none"
-                                                    :class="errors && errors?.password ? 'border-red-500' : 'border-slate-200 dark:border-slate-700'">
+                                                    class="text-base font-normal w-full py-3 pl-11 pr-11 placeholder:text-slate-400 dark:placeholder:text-slate-500 rounded-xl border focus:border-primary outline-none bg-white dark:bg-slate-700 dark:text-white"
+                                                    :class="errors && errors?.password ? 'border-red-500' : 'border-slate-200 dark:border-slate-600'">
                                                 <button @click="showLoginPassword = !showLoginPassword" type="button">
                                                     <EyeIcon v-if="showLoginPassword"
                                                         class="w-5 h-5 text-slate-400 absolute top-1/2 -translate-y-1/2" :class="master.langDirection==='rtl' ? 'left-3' : 'right-3'" />

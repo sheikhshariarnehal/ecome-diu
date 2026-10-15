@@ -2,35 +2,35 @@
     <div>
         <!-- Forget Password Dialog Modal -->
         <TransitionRoot as="template" :show="forgetPasswordDialog">
-            <Dialog as="div" class="relative z-10" @close="hideForgetPasswordDialog()">
+            <Dialog as="div" class="relative z-50" @close="hideForgetPasswordDialog()">
                 <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
                     <div class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity" />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
-                    <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
+                    <div class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center">
                         <TransitionChild as="template" enter="ease-out duration-300"
                             enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                             enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
                             leave-from="opacity-100 translate-y-0 sm:scale-100"
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
                             <DialogPanel
-                                class="relative transform rounded-3xl overflow-hidden bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg">
+                                class="relative transform rounded-3xl overflow-hidden bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg">
                                 <div class="bg-white dark:bg-slate-800 p-6 sm:p-9 relative" :class="master.langDirection === 'rtl' ? 'text-right' : 'text-left'">
                                     <!-- close button -->
-                                    <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 transition rounded-full absolute top-4 flex justify-center items-center cursor-pointer"
-                                        :class="master.langDirection === 'rtl' ? 'left-3' : 'right-3'"
+                                    <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 transition rounded-full absolute top-4 flex justify-center items-center cursor-pointer"
+                                        :class="master.langDirection === 'rtl' ? 'left-4' : 'right-4'"
                                         @click="hideForgetPasswordDialog()">
-                                        <XMarkIcon class="w-5 h-5 text-slate-600 dark:text-slate-400" />
+                                        <XMarkIcon class="w-5 h-5 text-slate-600 dark:text-slate-300" />
                                     </div>
                                     <!-- end close button -->
 
                                     <!-- icon badge -->
                                     <div class="flex justify-center">
                                         <div class="relative w-20 h-20 flex items-center justify-center">
-                                            <span class="absolute -left-3 top-2 w-2 h-2 rounded-full bg-primary-200"></span>
-                                            <span class="absolute -right-2 bottom-3 w-3 h-3 rounded-full border-2 border-primary-200"></span>
-                                            <div class="relative w-20 h-20 rounded-full bg-primary-50 flex items-center justify-center">
+                                            <span class="absolute -left-3 top-2 w-2 h-2 rounded-full bg-primary-200 dark:bg-primary-800/60"></span>
+                                            <span class="absolute -right-2 bottom-3 w-3 h-3 rounded-full border-2 border-primary-200 dark:border-primary-800/60"></span>
+                                            <div class="relative w-20 h-20 rounded-full bg-primary-50 dark:bg-primary-950/40 flex items-center justify-center">
                                                 <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-700 flex items-center justify-center shadow-lg">
                                                     <LockClosedIcon class="w-7 h-7 text-white" />
                                                 </div>
@@ -123,20 +123,20 @@
 
         <!-- OTP Dialog Modal -->
         <TransitionRoot as="template" :show="OTPDialog">
-            <Dialog as="div" class="relative z-10" @close="OTPDialog = false">
+            <Dialog as="div" class="relative z-50" @close="OTPDialog = false">
                 <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
                     <div class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity" />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
-                    <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
+                    <div class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center">
                         <TransitionChild as="template" enter="ease-out duration-300"
                             enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                             enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
                             leave-from="opacity-100 translate-y-0 sm:scale-100"
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg md:max-w-xl">
+                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg">
                                 <div class="bg-white dark:bg-slate-800 p-5 sm:p-8 relative" :class="master.langDirection === 'rtl' ? 'text-right' : 'text-left'">
                                     <!-- close button -->
                                     <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 rounded-[32px] absolute top-4 flex justify-center items-center cursor-pointer" :class="master.langDirection === 'rtl' ? 'left-4' : 'right-4'" @click="OTPDialog = false">
@@ -207,20 +207,20 @@
 
         <!-- Reset Password Dialog Modal -->
         <TransitionRoot as="template" :show="resetPasswordDialog">
-            <Dialog as="div" class="relative z-10" @close="resetPasswordDialog = false">
+            <Dialog as="div" class="relative z-50" @close="resetPasswordDialog = false">
                 <TransitionChild as="template" enter="ease-out duration-300" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in duration-200" leave-from="opacity-100" leave-to="opacity-0">
                     <div class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity" />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
-                    <div class="flex min-h-full items-center justify-center p-4 text-center sm:p-0">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
+                    <div class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center">
                         <TransitionChild as="template" enter="ease-out duration-300"
                             enter-from="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                             enter-to="opacity-100 translate-y-0 sm:scale-100" leave="ease-in duration-200"
                             leave-from="opacity-100 translate-y-0 sm:scale-100"
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95">
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg md:max-w-xl">
+                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg">
                                 <div class="bg-white dark:bg-slate-800 p-5 sm:p-8 relative" :class="master.langDirection === 'rtl' ? 'text-right' : 'text-left'">
                                     <!-- close button -->
                                     <div class="w-9 h-9 bg-slate-100 dark:bg-slate-700 rounded-[32px] absolute top-4 flex justify-center items-center cursor-pointer" :class="master.langDirection === 'rtl' ? 'left-4' : 'right-4'" @click="resetPasswordDialog = false">

@@ -4,7 +4,7 @@
         <TransitionRoot as="template" :show="registerDialog">
             <Dialog
                 as="div"
-                class="relative z-10"
+                class="relative z-50"
                 @close="closeRegisterDialog()"
             >
                 <TransitionChild
@@ -20,9 +20,9 @@
                         class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity"
                     />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
                     <div
-                        class="flex min-h-full items-center justify-center p-4 text-center sm:p-0"
+                        class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center"
                     >
                         <TransitionChild
                             as="template"
@@ -34,7 +34,7 @@
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                         >
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg md:max-w-xl lg:max-w-2xl"
+                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg"
                             >
                                 <div
                                     class="bg-white dark:bg-slate-800 p-6 sm:p-9 relative"
@@ -63,9 +63,9 @@
                                     <!-- icon badge -->
                                     <div class="flex justify-center">
                                         <div class="relative w-20 h-20 flex items-center justify-center">
-                                            <span class="absolute -left-3 top-2 w-2 h-2 rounded-full bg-primary-200"></span>
-                                            <span class="absolute -right-2 bottom-3 w-3 h-3 rounded-full border-2 border-primary-200"></span>
-                                            <div class="relative w-20 h-20 rounded-full bg-primary-50 flex items-center justify-center">
+                                            <span class="absolute -left-3 top-2 w-2 h-2 rounded-full bg-primary-200 dark:bg-primary-800/60"></span>
+                                            <span class="absolute -right-2 bottom-3 w-3 h-3 rounded-full border-2 border-primary-200 dark:border-primary-800/60"></span>
+                                            <div class="relative w-20 h-20 rounded-full bg-primary-50 dark:bg-primary-950/40 flex items-center justify-center">
                                                 <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-700 flex items-center justify-center shadow-lg">
                                                     <UserIcon class="w-7 h-7 text-white" />
                                                 </div>
@@ -375,7 +375,7 @@
 
         <!-- OTP Dialog Modal -->
         <TransitionRoot as="template" :show="OTPDialog">
-            <Dialog as="div" class="relative z-10">
+            <Dialog as="div" class="relative z-50">
                 <TransitionChild
                     as="template"
                     enter="ease-out duration-300"
@@ -389,9 +389,9 @@
                         class="fixed inset-0 bg-gray-500 bg-opacity-50 transition-opacity"
                     />
                 </TransitionChild>
-                <div class="fixed inset-0 z-10 w-screen overflow-y-auto">
+                <div class="fixed inset-0 z-50 w-screen overflow-y-auto">
                     <div
-                        class="flex min-h-full items-center justify-center p-4 text-center sm:p-0"
+                        class="flex min-h-full justify-center p-4 py-8 sm:p-6 sm:py-12 text-center"
                     >
                         <TransitionChild
                             as="template"
@@ -403,7 +403,7 @@
                             leave-to="opacity-0 translate-y-4 sm:translate-y-0 sm:scale-95"
                         >
                             <DialogPanel
-                                class="relative transform overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-left shadow-xl transition-all my-8 md:my-0 w-full sm:max-w-lg md:max-w-xl"
+                                class="relative transform overflow-hidden rounded-3xl bg-white dark:bg-slate-800 text-left shadow-2xl transition-all my-auto w-full sm:max-w-lg"
                             >
                                 <div
                                     class="bg-white dark:bg-slate-800 p-5 sm:p-8 relative"
