@@ -18,7 +18,7 @@
 
                     <div v-for="item in footer.items" :key="item.id">
                         <div v-if="item.type == 'logo'" class="mb-3">
-                            <img :src="currentFooterLogo" class="h-16" loading="lazy" />
+                            <ShoporaLogo :custom-logo="currentFooterLogo" class="h-10 w-auto lg:h-12" image-class="h-12 w-auto object-contain" />
                         </div>
 
                         <div v-if="item.type == 'text'" class="text-gray-600 dark:text-slate-300 py-3 text-base sm:text-base font-normal leading-relaxed max-w-[328px]">
@@ -110,6 +110,7 @@
 import { computed, onMounted, onBeforeUnmount, ref } from 'vue';
 import { ChevronDownIcon } from '@heroicons/vue/24/solid';
 import { Phone, Mail } from 'lucide-vue-next';
+import ShoporaLogo from './ShoporaLogo.vue';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 import { library } from '@fortawesome/fontawesome-svg-core';
 import { fas } from '@fortawesome/free-solid-svg-icons';

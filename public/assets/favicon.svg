@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 40 232 284" width="100%" height="100%">
+  <defs>
+    <!-- Cyan Bag Handle Gradient -->
+    <linearGradient id="shoporaHandleCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+
+    <!-- Deep Navy Base Gradient -->
+    <linearGradient id="shoporaNavyBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#052C52" />
+      <stop offset="100%" stop-color="#021B35" />
+    </linearGradient>
+
+    <!-- 3D Ribbon Navy Fold Gradient -->
+    <linearGradient id="shoporaNavyFold" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#0E467B" />
+      <stop offset="60%" stop-color="#07315A" />
+      <stop offset="100%" stop-color="#031D38" />
+    </linearGradient>
+
+    <!-- Radiant Pink/Red Base Gradient -->
+    <linearGradient id="shoporaPinkBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF124A" />
+      <stop offset="100%" stop-color="#D9043D" />
+    </linearGradient>
+
+    <!-- 3D Ribbon Pink Fold Gradient -->
+    <linearGradient id="shoporaPinkFold" x1="20%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FF2A5B" />
+      <stop offset="55%" stop-color="#E80943" />
+      <stop offset="100%" stop-color="#B50030" />
+    </linearGradient>
+
+    <!-- Clip Path for the 3D Shopping Bag Body -->
+    <clipPath id="shoporaBagBodyClip">
+      <path d="M 108,158 C 110,141 122,130 140,130 L 260,130 C 278,130 290,141 292,158 L 312,292 C 315,310 301,322 282,322 L 118,322 C 99,322 85,310 88,292 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Cyan Bag Handle -->
+  <path
+    d="M 155,145 L 155,108 C 155,80 175,62 200,62 C 225,62 245,80 245,108 L 245,145 L 263,145 L 263,108 C 263,70 235,44 200,44 C 165,44 137,70 137,108 L 137,145 Z"
+    fill="url(#shoporaHandleCyan)"
+  />
+
+  <!-- Clipped 3D Bag Body (Clean - No Sheen/Glass Effect) -->
+  <g clip-path="url(#shoporaBagBodyClip)">
+    <!-- Left Side Navy Base Fold -->
+    <path
+      d="M 70,120 L 246,130 C 195,156 138,176 138,208 C 138,240 214,252 214,274 C 214,292 172,308 134,322 L 70,330 Z"
+      fill="url(#shoporaNavyBase)"
+    />
+
+    <!-- Left Side 3D Ribbon Fold Highlight/Shadow -->
+    <path
+      d="M 246,130 C 195,156 138,176 138,208 C 138,240 214,252 214,274 C 214,284 198,294 176,304 C 122,286 98,236 105,180 C 110,148 165,134 246,130 Z"
+      fill="url(#shoporaNavyFold)"
+    />
+
+    <!-- Right Side Pink Base Fold -->
+    <path
+      d="M 330,120 L 246,130 C 235,148 186,170 186,192 C 186,214 264,228 264,258 C 264,290 214,306 172,322 L 330,330 Z"
+      fill="url(#shoporaPinkBase)"
+    />
+
+    <!-- Right Side 3D Ribbon Fold Shading -->
+    <path
+      d="M 226,154 C 202,166 186,178 186,192 C 186,214 264,228 264,258 C 264,290 214,306 172,322 L 262,322 C 296,294 300,240 278,198 C 264,172 245,160 226,154 Z"
+      fill="url(#shoporaPinkFold)"
+    />
+  </g>
+</svg>

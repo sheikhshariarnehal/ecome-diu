@@ -9,6 +9,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <!-- App favicon -->
+    @if(!$generaleSetting?->favicon)
+        <link rel="icon" type="image/svg+xml" href="{{ asset('assets/favicon.svg') }}" />
+    @endif
     <link rel="shortcut icon" type="image/png" href="{{ $generaleSetting?->favicon ?? asset('assets/favicon.png') }}" />
 
     <!-- App title -->

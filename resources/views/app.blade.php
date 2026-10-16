@@ -57,7 +57,11 @@
     <meta name="twitter:image" content="{{ $logo }}">
 
     <title>{{ $title }}</title>
-    <link rel="shortcut icon" href="{{ $favicon }}" type="image/x-icon">
+    @if(!$generaleSetting?->favicon)
+        <link rel="icon" type="image/svg+xml" href="{{ asset('assets/favicon.svg') }}">
+    @endif
+    <link rel="alternate icon" href="{{ $favicon }}" type="image/png">
+    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}" type="image/x-icon">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -1,5 +1,5 @@
 <template>
-    <div class="bg-white dark:bg-slate-900">
+    <div class="bg-white dark:bg-slate-900 rounded-b-3xl md:rounded-none">
         <!-- Desktop Navbar (md and up) -->
         <div class="hidden md:flex main-container items-center justify-between gap-6 py-5 lg:gap-8">
             <div class="flex min-w-0 flex-1 items-center lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[240px_minmax(0,1fr)] xl:gap-10">
@@ -122,38 +122,24 @@
         </div>
 
         <!--******=== Mobile View Header (md:hidden) ===********-->
-        <div class="block md:hidden px-3.5 sm:px-6 pt-2.5 pb-2.5 space-y-2">
-            <!-- Row 1: [Hamburger + Logo] on left, [Cart button with badge] on right -->
+        <div class="block md:hidden px-3.5 sm:px-6 pt-2.5 pb-3.5 space-y-2">
+            <!-- Row 1: [Brand Logo] on left, [Menu button] on right -->
             <div class="flex items-center justify-between gap-3">
-                <!-- Left: Hamburger Menu + Brand Logo -->
-                <div class="flex items-center gap-2.5 min-w-0">
-                    <button
-                        type="button"
-                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition active:scale-95 -ml-1 focus:outline-none"
-                        @click="mobileMenuOpen = true"
-                        aria-label="Open Navigation Menu">
-                        <Bars3Icon class="h-6 w-6" />
-                    </button>
+                <!-- Left: Brand Logo -->
+                <router-link to="/" class="flex items-center shrink-0 min-w-0">
+                    <ShoporaLogo
+                        :custom-logo="currentLogo"
+                        class="h-8 sm:h-9.5 w-auto max-w-[170px] sm:max-w-[200px]"
+                    />
+                </router-link>
 
-                    <router-link to="/" class="flex items-center shrink-0 min-w-0">
-                        <ShoporaLogo
-                            :custom-logo="currentLogo"
-                            class="h-8 sm:h-9.5 w-auto max-w-[170px] sm:max-w-[200px]"
-                        />
-                    </router-link>
-                </div>
-
-                <!-- Right: Cart button with circular styling and counter badge -->
+                <!-- Right: Clean Minimal Hamburger Menu Button -->
                 <button
                     type="button"
-                    class="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 shadow-xs hover:border-primary-300 dark:hover:border-primary-500 hover:text-primary transition active:scale-95 focus:outline-none"
-                    @click="master.basketCanvas = true"
-                    aria-label="Shopping Cart">
-                    <ShoppingCartIcon class="h-5 w-5" />
-                    <span
-                        class="absolute -right-1 -top-1 flex h-5 min-w-[20px] items-center justify-center rounded-full bg-primary px-1 text-[11px] font-bold text-white shadow-xs ring-2 ring-white dark:ring-slate-900">
-                        {{ basketStore.total }}
-                    </span>
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition active:scale-95 focus:outline-none -mr-1"
+                    @click="mobileMenuOpen = true"
+                    aria-label="Open Navigation Menu">
+                    <Bars3Icon class="h-6 w-6" />
                 </button>
             </div>
 
@@ -233,7 +219,7 @@
             </Dialog>
         </TransitionRoot>
 
-        <!-- Mobile Menu Canvas Drawer (Slides from Left) -->
+        <!-- Mobile Menu Canvas Drawer (Slides from Right) -->
         <TransitionRoot as="template" :show="mobileMenuOpen">
             <Dialog as="div" class="relative z-50" @close="mobileMenuOpen = false">
                 <TransitionChild as="template" enter="ease-in-out duration-300" enter-from="opacity-0"
@@ -245,14 +231,14 @@
                 <div class="fixed inset-0 overflow-hidden">
                     <div class="absolute inset-0 overflow-hidden">
                         <div class="pointer-events-none fixed inset-y-0 flex max-w-full w-full"
-                            :class="master.langDirection == 'rtl' ? 'right-0' : 'left-0'">
+                            :class="master.langDirection == 'rtl' ? 'left-0' : 'right-0'">
                             <TransitionChild as="template"
                                 enter="transform transition ease-in-out duration-300"
-                                :enter-from="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'"
+                                :enter-from="master.langDirection == 'rtl' ? '-translate-x-full' : 'translate-x-full'"
                                 enter-to="translate-x-0"
                                 leave="transform transition ease-in-out duration-300"
                                 leave-from="translate-x-0"
-                                :leave-to="master.langDirection == 'rtl' ? 'translate-x-full' : '-translate-x-full'">
+                                :leave-to="master.langDirection == 'rtl' ? '-translate-x-full' : 'translate-x-full'">
                                 <DialogPanel class="pointer-events-auto relative w-screen max-w-full">
                                     <div class="flex h-full flex-col overflow-y-auto bg-white dark:bg-slate-900 p-4 sm:p-6 pb-28">
                                         <!-- Drawer Header -->

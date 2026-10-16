@@ -1,5 +1,5 @@
 <template>
-    <div class="sticky top-0 bg-white dark:bg-slate-900 z-30 border-b border-slate-100 dark:border-slate-800 shadow-xs">
+    <div class="sticky top-0 bg-white dark:bg-slate-900 z-30 rounded-b-3xl md:rounded-none overflow-hidden md:overflow-visible border-b border-slate-100 dark:border-slate-800 shadow-[0_4px_16px_rgba(0,0,0,0.06)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.35)] md:shadow-xs">
         <NavbarMiddle />
         <div
             class="hidden md:block transition-[height] duration-300 ease-out"
