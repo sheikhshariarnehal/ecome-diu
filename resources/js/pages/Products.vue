@@ -156,7 +156,7 @@
 
         <!-- Filter Canvas Drawer (mobile) -->
         <TransitionRoot as="template" :show="showFilterCanvas">
-            <Dialog as="div" class="relative z-10 lg:hidden" @close="showFilterCanvas = false">
+            <Dialog as="div" class="relative z-50 lg:hidden" @close="showFilterCanvas = false">
                 <TransitionChild as="template" enter="ease-in-out duration-500" enter-from="opacity-0"
                     enter-to="opacity-100" leave="ease-in-out duration-500" leave-from="opacity-100"
                     leave-to="opacity-0">
