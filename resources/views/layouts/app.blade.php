@@ -836,11 +836,16 @@
 
     <!-- Pusher Scripts -->
     <script>
-        var pusher = new Pusher("{{ config('broadcasting.connections.pusher.key') }}", {
-            cluster: "{{ config('broadcasting.connections.pusher.options.cluster') }}",
-        });
+        @if (filled(config('broadcasting.connections.pusher.key')))
+            var pusher = new Pusher("{{ config('broadcasting.connections.pusher.key') }}", {
+                cluster: "{{ config('broadcasting.connections.pusher.options.cluster') }}",
+            });
 
-        var channel = pusher.subscribe('notification-channel');
+            var channel = pusher.subscribe('notification-channel');
+        @else
+            var pusher = null;
+            var channel = { bind: function() {} };
+        @endif
     </script>
 
     <!-- Show Notifications Using Pusher JS -->
@@ -1011,7 +1016,7 @@
             });
 
             // form submit loader
-            $('form').on('submit', function() {
+            $('form:not(.no-submit-loader)').on('submit', function() {
                 var submitButton = $(this).find('button[type="submit"]');
 
                 submitButton.prop('disabled', true);
@@ -1066,6 +1071,39 @@
 
     <script>
         var shopID = "{{ generaleSetting('shop')?->id }}";
+        var customerUnreadCount = 0;
+        var productChatUnreadCount = 0;
+        var lastKnownProductUnread = null;
+        @php
+            $layoutPcContext = \App\Models\ProductChat::resolveContextForUser(auth()->user());
+        @endphp
+        var layoutPcContext = @json($layoutPcContext);
+
+        const refreshCombinedUnreadBadge = () => {
+            const total = (customerUnreadCount || 0) + (productChatUnreadCount || 0);
+            if (total > 0) {
+                $('#unread-message-badge').text(total > 99 ? '99+' : total).removeClass('d-none');
+            } else {
+                $('#unread-message-badge').addClass('d-none');
+            }
+
+            if ($('#customer-tab-unread-badge').length) {
+                $('#customer-tab-unread-badge')
+                    .text(customerUnreadCount > 99 ? '99+' : customerUnreadCount)
+                    .toggleClass('d-none', customerUnreadCount <= 0);
+            }
+            if ($('#product-tab-unread-badge').length) {
+                $('#product-tab-unread-badge')
+                    .text(productChatUnreadCount > 99 ? '99+' : productChatUnreadCount)
+                    .toggleClass('d-none', productChatUnreadCount <= 0);
+            }
+        };
+
+        window.updateProductChatSidebarBadge = (count) => {
+            productChatUnreadCount = parseInt(count || 0, 10);
+            refreshCombinedUnreadBadge();
+        };
+
         const fetchUnreadMessageCount = () => {
             $.ajax({
                 url: "/api/unread-messages",
@@ -1075,16 +1113,8 @@
                 },
                 dataType: 'json',
                 success: function(response) {
-
-                    if (response.data.unread_messages > 0) {
-                        $('#unread-message-badge').text(response.data.unread_messages).removeClass(
-                            'd-none');
-                    } else {
-                        $('#unread-message-badge').addClass('d-none');
-                    }
-
-                    console.log(response);
-
+                    customerUnreadCount = parseInt(response?.data?.unread_messages || 0, 10);
+                    refreshCombinedUnreadBadge();
                 },
                 error: function(error) {
                     console.log(error);
@@ -1092,17 +1122,62 @@
             });
         }
 
+        window.fetchProductChatUnreadCount = (notifyOnIncrease = false) => {
+            if (!layoutPcContext) return;
+            $.ajax({
+                url: "{{ route('product-chats.unread') }}",
+                method: "GET",
+                dataType: 'json',
+                success: function(response) {
+                    const nextCount = parseInt(response?.data?.unread_count || 0, 10);
+                    if (notifyOnIncrease && lastKnownProductUnread !== null && nextCount > lastKnownProductUnread) {
+                        if (typeof toastr !== 'undefined') {
+                            toastr.info("{{ __('You have a new product chat message') }}");
+                        }
+                        if (typeof fetchAdminNotifications === 'function') {
+                            fetchAdminNotifications();
+                        }
+                        if (typeof fetchShopNotifications === 'function') {
+                            fetchShopNotifications();
+                        }
+                    }
+                    lastKnownProductUnread = nextCount;
+                    productChatUnreadCount = nextCount;
+                    refreshCombinedUnreadBadge();
+                }
+            });
+        };
+
         const connectPusher = () => {
+            if (typeof pusher === 'undefined' || !pusher || !pusher.key) {
+                return;
+            }
             var channel = pusher.subscribe(`chat_shop_${shopID}`);
             channel.bind('send-message-to-shop', function(data) {
                 if (!window.location.href.includes('user')) {
                     fetchUnreadMessageCount();
                 }
             });
+
+            if (layoutPcContext) {
+                const pcGlobalChannel = layoutPcContext.viewer_type === 'admin'
+                    ? 'product_chat_admin'
+                    : `product_chat_shop_${layoutPcContext.shop_id}`;
+                var pcCh = pusher.subscribe(pcGlobalChannel);
+                pcCh.bind('product-chat-message', function(data) {
+                    if (data && data.sender_type !== layoutPcContext.viewer_type) {
+                        window.fetchProductChatUnreadCount(true);
+                    }
+                });
+            }
         }
 
         connectPusher();
         fetchUnreadMessageCount();
+        window.fetchProductChatUnreadCount(false);
+        if (layoutPcContext) {
+            setInterval(() => window.fetchProductChatUnreadCount(true), 8000);
+        }
     </script>
 
 

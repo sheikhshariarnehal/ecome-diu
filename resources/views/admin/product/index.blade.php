@@ -87,7 +87,15 @@
 
                                 <td class="text-center">
                                     @if (!$product->is_approve)
-                                        <div class="d-flex gap-3 justify-content-center">
+                                        <div class="d-flex gap-2 justify-content-center align-items-center">
+                                            @hasPermission('admin.product.show')
+                                                <a href="{{ route('admin.product.show', $product->id) }}?open_chat=1"
+                                                    class="circleIcon btn-outline-success"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="{{ __('Chat with Owner') }}">
+                                                    <i class="bi bi-chat-dots"></i>
+                                                </a>
+                                            @endhasPermission
                                             @hasPermission('admin.product.approve')
                                                 <a href="{{ route('admin.product.approve', $product->id) }}"
                                                     class="btn btn-success btn-sm confirmApprove">{{ __('Approved') }}</a>
@@ -100,12 +108,20 @@
                                             @endhasPermission
                                         </div>
                                     @else
-                                        <div class="d-flex gap-3 justify-content-center">
+                                        <div class="d-flex gap-2 justify-content-center align-items-center">
                                             @hasPermission('admin.product.show')
                                                 <a href="{{ route('admin.product.show', $product->id) }}"
-                                                    class="circleIcon btn-outline-primary">
+                                                    class="circleIcon btn-outline-primary"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="{{ __('View Product') }}">
                                                     <img src="{{ asset('assets/icons-admin/eye.svg') }}" alt="icon"
                                                         loading="lazy" />
+                                                </a>
+                                                <a href="{{ route('admin.product.show', $product->id) }}?open_chat=1"
+                                                    class="circleIcon btn-outline-success"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="{{ __('Chat with Owner') }}">
+                                                    <i class="bi bi-chat-dots"></i>
                                                 </a>
                                             @endhasPermission
                                         </div>

@@ -14,6 +14,7 @@ use App\Http\Controllers\Gateway\PayPal\ProcessController as PayPalProcessContro
 use App\Http\Controllers\Gateway\PayTabs\ProcessController;
 use App\Http\Controllers\Gateway\PayU\ProcessController as PayUProcessController;
 use App\Http\Controllers\PassportStorageSupportController;
+use App\Http\Controllers\ProductChatController;
 use App\Http\Controllers\Shop\SubscriptionController;
 use App\Models\Product;
 use Illuminate\Http\Request;
@@ -117,6 +118,18 @@ Route::match(['get', 'post'], '/subscription/payment/{payment}/cancel', [Subscri
 
 // check user is online or not
 Route::post('/update/last/seen', [CheckOnlineUserController::class, 'checkOnlineStatus']);
+
+// Super Admin <-> Shop Owner per-product live chat endpoints
+Route::middleware(['auth'])
+    ->prefix('product-chats')
+    ->name('product-chats.')
+    ->controller(ProductChatController::class)
+    ->group(function () {
+        Route::get('/threads', 'threads')->name('threads');
+        Route::get('/unread-count', 'unreadCount')->name('unread');
+        Route::get('/product/{product}', 'show')->name('show');
+        Route::post('/product/{product}/messages', 'store')->name('store');
+    });
 
 
 // firebase messaging service worker

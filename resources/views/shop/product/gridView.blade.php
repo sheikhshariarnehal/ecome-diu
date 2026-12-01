@@ -20,6 +20,11 @@
                                     data-bs-placement="left" data-bs-title="{{ __('View Product') }}">
                                     <img src="{{ asset('assets/icons-admin/eye.svg') }}" alt="icon" loading="lazy" />
                                 </a>
+                                <a href="{{ route('shop.product.show', $product->id) }}?open_chat=1"
+                                    class="btn-outline-success circleIcon btn-sm" data-bs-toggle="tooltip"
+                                    data-bs-placement="top" data-bs-title="{{ __('Live Chat') }}">
+                                    <i class="bi bi-chat-dots"></i>
+                                </a>
                             @endhasPermission
                             @hasPermission('shop.product.barcode')
                                 <a href="{{ route('shop.product.barcode', $product->id) }}"

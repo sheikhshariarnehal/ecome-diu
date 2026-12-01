@@ -3,10 +3,11 @@
 @section('header-title', __('Product Details'))
 
 @section('content')
-    <div>
-        <h4>
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <h4 class="mb-0">
             {{ __('Product Details') }}
         </h4>
+        @include('components.product-live-chat-trigger', ['product' => $product])
     </div>
 
 
@@ -175,6 +176,8 @@
 
         </div>
     </div>
+
+    @include('components.product-live-chat', ['product' => $product])
 @endsection
 
 @push('css')
